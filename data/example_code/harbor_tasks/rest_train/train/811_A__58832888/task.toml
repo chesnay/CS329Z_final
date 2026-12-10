@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/811_A__58832888"
+description = "Repair Codeforces 811/A starting from submission 58832888"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "brute force", "implementation"]
+
+[metadata]
+difficulty = 800
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "811/A"
+faulty_submission_id = "58832888"
+faulty_verdict = "WRONG_ANSWER"
+split = "train"
+
+[verifier]
+timeout_sec = 252.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

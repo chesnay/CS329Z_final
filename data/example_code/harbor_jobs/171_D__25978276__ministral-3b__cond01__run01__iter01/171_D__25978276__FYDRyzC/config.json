@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_tasks/train/171_D__25978276"
+    },
+    "trial_name": "171_D__25978276__FYDRyzC",
+    "trials_dir": "data/example_code/harbor_jobs/171_D__25978276__ministral-3b__cond01__run01__iter01",
+    "agent": {
+        "name": "tagent.agents.rewrite_student:RewriteStudent",
+        "model_name": "openrouter/mistralai/ministral-3b-2512"
+    },
+    "job_id": "65ee84b3-bc7f-40e1-991c-9490e91252d1"
+}

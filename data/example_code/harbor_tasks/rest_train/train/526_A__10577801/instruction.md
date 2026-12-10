@@ -1,0 +1,56 @@
+# 526/A: King of Thieves
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 10577801 as WRONG_ANSWER. It passed 38 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+In this problem you will meet the simplified model of game King of Thieves.
+
+In a new ZeptoLab game called "King of Thieves" your aim is to reach a chest with gold by controlling your character, avoiding traps and obstacles on your way.
+
+An interesting feature of the game is that you can design your own levels that will be available to other players. Let's consider the following simple design of a level.
+
+A dungeon consists of n segments located at a same vertical level, each segment is either a platform that character can stand on, or a pit with a trap that makes player lose if he falls into it. All segments have the same length, platforms on the scheme of the level are represented as '*' and pits are represented as '.'.
+
+One of things that affects speedrun characteristics of the level is a possibility to perform a series of consecutive jumps of the same length. More formally, when the character is on the platform number i1, he can make a sequence of jumps through the platforms i1 < i2 < ... < ik, if i2 - i1 = i3 - i2 = ... = ik - ik - 1. Of course, all segments i1, i2, ... ik should be exactly the platforms, not pits.
+
+Let's call a level to be good if you can perform a sequence of four jumps of the same length or in the other words there must be a sequence i1, i2, ..., i5, consisting of five platforms so that the intervals between consecutive platforms are of the same length. Given the scheme of the level, check if it is good.
+
+## Input
+
+The first line contains integer n (1 ≤ n ≤ 100) — the number of segments on the level.
+
+Next line contains the scheme of the level represented as a string of n characters '*' and '.'.
+
+## Output
+
+If the level is good, print the word "yes" (without the quotes), otherwise print the word "no" (without the quotes).
+
+
+## Note
+
+In the first sample test you may perform a sequence of jumps through platforms 2, 5, 8, 11, 14.
+
+## Samples
+
+Sample 1 input:
+16
+.**.*..*.***.**.
+
+Sample 1 output:
+yes
+
+Sample 2 input:
+11
+.*.*...*.*.
+
+Sample 2 output:
+no
+
+## Teacher feedback
+
+try again

@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/682_A__170097969"
+description = "Repair Codeforces 682/A starting from submission 170097969"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "constructive algorithms", "math", "number theory"]
+
+[metadata]
+difficulty = 1100
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "682/A"
+faulty_submission_id = "170097969"
+faulty_verdict = "WRONG_ANSWER"
+split = "dev"
+
+[verifier]
+timeout_sec = 384.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

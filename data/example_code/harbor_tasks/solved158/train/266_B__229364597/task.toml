@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/266_B__229364597"
+description = "Repair Codeforces 266/B starting from submission 229364597"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "constructive algorithms", "graph matchings", "implementation", "shortest paths"]
+
+[metadata]
+difficulty = 800
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "266/B"
+faulty_submission_id = "229364597"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 264.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

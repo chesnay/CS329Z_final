@@ -1,0 +1,146 @@
+[
+  {
+    "input": "automaton\r\ntomat\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "array\r\narary\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "both\r\nhot\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "need\r\ntree\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "abacaba\r\naaaa\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "z\r\nzz\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "itwtyhhsdjjffmmoqkkhxjouypznewstyorotxhozlytndehmaxogrohccnqcgkrjrdmnuaogiwmnmsbdaizqkxnkqxxiihbwepc\r\nsnixfywvcntitcefsgqxjcodwtumurcglfmnamnowzbjzmfzspbfuldraiepeeiyasmrsneekydsbvazoqszyjxkjiotushsddet\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "y\r\nu\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "nbjigpsbammkuuqrxfnmhtimwpflrflehffykbylmnxgadldchdbqklqbremcmzlpxieozgpfgrhegmdcxxfyehzzelcwgkierrj\r\nbjbakuqrnhimwhffykylmngadhbqkqbrcziefredxxezcgkerj\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "gzvvawianfysfuxhruarhverinqsbrfxvkcsermuzowahevgskmpvfdljtcztnbkzftfhvnarvkfkqjgrzbrcfthqmspvpqcva\r\nwnm\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "dvzohfzgzdjavqwhjcrdphpdqjwtqijabbrhformstqaonlhbglmxugkwviigqaohwvqfhdwwcvdkjrcgxblhvtashhcxssbvpo\r\nzgvqhpjhforlugkwfwrchvhp\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "wkfoyetcjivofxaktmauapzeuhcpzjloszzxwydgavebgniiuzrscytsokjkjfkpylvxtlqlquzduywbhqdzmtwprfdohmwgmysy\r\ny\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "npeidcoiulxdxzjozsonkdwnoazsbntfclnpubgweaynuhfmrtybqtkuihxxfhwlnquslnhzvqznyofzcbdewnrisqzdhsiyhkxf\r\nnpeidcoiulxdxzjozsonkdwnoazsbntfclnpubgeaynuhfmrtybqtkuihxxfhwlnquslnhzvqznyofzcbdewnrisqzdhsiyhkxf\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "gahcqpgmypeahjcwkzahnhmsmxosnikucqwyzklbfwtujjlzvwklqzxakcrcqalhsvsgvknpxsoqkjnyjkypfsiogbcaxjyugeet\r\ngahcqpgmypeahjwwkzahnhmsmxopnikucacyzklbfwtujjlzvwkoqzxakcrcqqlhsvsgvknpxslgkjnyjkysfoisqbcaxjyuteeg\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "vwesbxsifsjqapwridrenumrukgemlldpbtdhxivsrmzbgprtkqgaryniudkjgpjndluwxuohwwysmyuxyrulwsodgunzirudgtx\r\nugeabdszfshqsksddireguvsukieqlluhngdpxjvwwnzdrtrtrdjiuxgadtgjpxrmlynspyyryngxuiibrmurwpmoxwwuklbwumo\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "kjnohlseyntrslfssrshjxclzlsbkfzfwwwgyxsysvmfkxugdwjodfyxhdsveruoioutwmtcbaljomaorvzjsbmglqckmsyieeiu\r\netihhycsjgdysowuljmaoksoecxawsgsljofkrjftuweidrkwtymyswdlilsozsxevfbformnbsumlxzqzykjvsnrlxufvgbmshc\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "ezbpsylkfztypqrefinexshtgglmkoinrktkloitqhfkivoabrfrivvqrcxkjckzvcozpchhiodrbbxuhnwcjigftnrjfiqyxakh\r\niacxghqffzdbsiqunhxbiooqvfohzticjpvrzykcrlrxklgknyrkrhjxcetmfocierekatfvkbslkkrbhftwngoijpipvqyznthi\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "smywwqeolrsytkthfgacnbufzaulgszikbhluzcdbafjclkqueepxbhoamrwswxherzhhuqqcttokbljfbppdinzqgdupkfevmke\r\nsmywwqeolrsytkthfgacnbufzaulgszikbhluzcdbafjclkqueepxbhoamrwswxherzhhufqcttokbljfbppdinzqgdupkqevmke\r\n",
+    "output": "array\r\n"
+  },
+  {
+    "input": "hxsvvydmzhxrswvhkvrbjrfqkazbkjabnrdghposgyfeslzumaovfkallszzumztftgpcilwfrzpvhhbgdzdvnmseqywlzmhhoxh\r\ndbelhtzgkssyfrqgzuurdjhwvmdbhylhmvphjgxpzhxbb\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "nppjzscfgcvdcnsjtiaudvutmgswqbewejlzibczzowgkdrjgxrpirfdaekvngcsonroheepdoeoeevaullbfwprcnhlxextbxpd\r\nifilrvacohnwcgzuleicucebrfxphosrgwnglxxkqrcorsxegjoppbb\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "ggzmtrhkpdswwqgcbtviahqrgzhyhzddtdekchrpjgngupitzyyuipwstgzewktcqpwezidwvvxgjixnflpjhfznokmpbyzczrzk\r\ngpgwhtzrcytstezmhettkppgmvxlxqnkjzibiqdtceczkbfhdziuajwjqzgwnhnkdzizprgzwud\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "iypjqiiqxhtinlmywpetgqqsdopxhghthjopgbodkwrdxzaaxmtaqcfuiarhrvasusanklzcqaytdyzndakcpljqupowompjjved\r\nhxeatriypptbhnokarhgqdrkqkypqzdttixphngmpqjodzjqlmcztyjfgoswjelwwdaqdjayavsdocuhqsluxaaopniviaumxip\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "ypyhyabmljukejpltkgunwuanhxblhiouyltdiczttndrhdprqtlpfanmzlyzbqanfwfyurxhepuzspdvehxnblhajczqcxlqebx\r\nlladxuucky\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "ddmgoarkuhknbtjggnomyxvvavobmylixwuxnnsdrrbibitoteaiydptnvtfblathihflefuggfnyayniragbtkommycpdyhft\r\ntejwybmyrhmalraptqwhghsckvnnaagtmzhnpwbhzzgfgritqwqqamgssllnicjqdkivrwaqyxngsqopwieljfxcdywjaal\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "kipjuscf\r\nkbwfqfwuvkyhmvnaznzsgdgdnpipikbicmlcwehjirmhgwpxwpgfztqjwfqfaapmsgskr\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "kobhhrqgwbgqkzcoacrhpkegyepzfds\r\nhlwcgbvvlegoyrcrjhsjywpdnccxtzgmeujxciuwjlnefllwldidlnjswmetkarxqjigokfvmpxpzfxarhkpdcia\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "lllolloloolllloolollololololollllooololoooloooolololloolloollllolloolloooooooololllolllolllloolllool\r\nlollollololololooooloooooooooolloolllololooollllol\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "lloloooolooollololloooloololooollooloollolllloolllllllloollollllolooloollloololollllooloooololooolol\r\nlooooollooolllololloollooooololollollloloollollolo\r\n",
+    "output": "both\r\n"
+  },
+  {
+    "input": "yyyyxxxxyxyyxxxyxxyxxxyyxxxxxyyxxxyxxyxxyyyxxxyxxxyxyxyyxyyxyxxyyyxyxxyxxyxxyyxyyyyxyyyyxxxyyxyxxyyx\r\nyyyyxxxxyxyyxxxyxxyxxxyyxxxxxyyxxxyxxyxxyyyxxxyxxxxxyxyyxyyxyxxyyyxyxxyxxyxxyyxyyyyxyyyyxxxyyxyxxyyx\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "automaton\r\n"
+  },
+  {
+    "input": "abracadabra\r\nlol\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "abc\r\naa\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "ba\r\naa\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "abbb\r\naaab\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "baaa\r\nbb\r\n",
+    "output": "need tree\r\n"
+  },
+  {
+    "input": "boosss\r\nosos\r\n",
+    "output": "both\r\n"
+  }
+]

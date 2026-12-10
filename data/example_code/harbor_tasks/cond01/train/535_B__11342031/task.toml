@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/535_B__11342031"
+description = "Repair Codeforces 535/B starting from submission 11342031"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "bitmasks", "brute force", "combinatorics", "implementation"]
+
+[metadata]
+difficulty = 1100
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "535/B"
+faulty_submission_id = "11342031"
+faulty_verdict = "RUNTIME_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 99.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

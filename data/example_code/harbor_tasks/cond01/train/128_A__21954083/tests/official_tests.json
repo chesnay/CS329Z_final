@@ -1,0 +1,186 @@
+[
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n........\r\n........\r\nSS......\r\nM.......\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n........\r\n.S......\r\nS.......\r\nMS......\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n........\r\n.SSSSSSS\r\nS.......\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\nS.......\r\n.SSSSSSS\r\nS.......\r\nM.......\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".SSSSSSA\r\n.SSSSSSS\r\n.SSSSSSS\r\n.SSSSSSS\r\n.SSSSSSS\r\n.SSSSSSS\r\n.SSSSSSS\r\nMSSSSSSS\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".......A\r\n..SSSSSS\r\n........\r\n........\r\nSSS.....\r\n........\r\n........\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nMSSSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n.S......\r\nS.......\r\n.S......\r\nM.......\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n........\r\nS.......\r\n.S......\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\n......SS\r\n.......S\r\n.......S\r\n.......S\r\n.......S\r\n.......S\r\nM......S\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\nS.S.S.S.\r\n........\r\n.S.S.S.S\r\n........\r\nS.S.S.S.\r\n........\r\nMS.S.S.S\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\n......S.\r\n......S.\r\n.....SS.\r\n....SS..\r\n...SS...\r\n..SS....\r\nMSS.....\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".S.....A\r\n..SS....\r\n.S......\r\nSS......\r\n..S.....\r\nS.......\r\n.S......\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "S..SSSSA\r\n...S.S.S\r\n.SS.SS.S\r\nSS....SS\r\n.S.SSSS.\r\n...S.S.S\r\n..S..S..\r\nMSSSSS.S\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSS.SSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nS..SS.SS\r\nSSSS.SSS\r\nSSSS.SSS\r\nM.SSS.SS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n....S...\r\n...S....\r\n........\r\nS..S..SS\r\n.S....S.\r\nS....S..\r\nM....S.S\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "S..SSSSA\r\n.S..S...\r\nS.S....S\r\nSS..S.S.\r\nSSSS.S..\r\n.SS..SS.\r\n....SS..\r\nMS..S...\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "...S.SSA\r\n.....S..\r\nSSS....S\r\n...S...S\r\n....SSSS\r\n.S.S...S\r\n..S....S\r\nM..SSSSS\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "S..SS.SA\r\n.SSS.S.S\r\nSS.SSS.S\r\nSSS.S.S.\r\nSS.SSSSS\r\nSSSSSSSS\r\nSSSS.SS.\r\nM.SSS.S.\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "...SSS.A\r\n.....S..\r\n..S.S.SS\r\n.S.S...S\r\nS.S...S.\r\n....S...\r\n........\r\nM..S.SSS\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".S.S..SA\r\n.S...S.S\r\nS....S..\r\n...S....\r\n.S.SSSSS\r\nS.....SS\r\n.S.S.SSS\r\nM....S.S\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n....S...\r\n........\r\n........\r\n........\r\n........\r\n.S......\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSS.SSA\r\nSSS.SSSS\r\nSSSSSS.S\r\nSS.SSS.S\r\nSS.S.SS.\r\nSSSS.SS.\r\nSSSS.SSS\r\nMSS.SSS.\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSSS.SSA\r\nSSSSS.SS\r\nSSSS.SSS\r\nSSSSSSSS\r\nSS.SSSSS\r\nSSS.SSSS\r\nSSSSSSSS\r\nMSSS..SS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "S.S.S..A\r\n...SSS.S\r\n.SSSSSS.\r\nSS.S..SS\r\nSSSS.SSS\r\n.S.SSS..\r\nSS.SSSSS\r\nMSSSS.S.\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSS.SSS.S\r\nSSSSSS.S\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSS.\r\nSSSSSSSS\r\nM.SSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "...S...A\r\n........\r\n..S..S.S\r\n.S....S.\r\nS.......\r\n..S.S..S\r\n......S.\r\nM..SS..S\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSSSSSSSS\r\n.SSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSS.SS\r\nSSSSSSSS\r\nMSSSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSSS.SSSS\r\nSSSSSSSS\r\nSSS.SSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nMSSSS.SS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "S.S..SSA\r\n...S.S..\r\n.SS.SSS.\r\n......S.\r\n.S...S..\r\n..S.S..S\r\n..SS..S.\r\nM.SS..SS\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nMSSSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".....S.A\r\n...S.S..\r\n.....S..\r\n........\r\n........\r\n........\r\n......S.\r\nM....S..\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".S.S.S.A\r\n.SS.S..S\r\n..S....S\r\n..S.....\r\nSSS.S...\r\n.S....S.\r\nSSSSSS..\r\nM..S....\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSSSS..A\r\nS.SS.SS.\r\n.S.SSS.S\r\n..SSSSS.\r\n.S..S.S.\r\n.SS.S..S\r\nSSS.S...\r\nM..S..S.\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\n........\r\n........\r\n..S....S\r\n........\r\n........\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".......A\r\n...S...S\r\n...S....\r\n....S..S\r\n........\r\nS.S...S.\r\nSS......\r\nMS......\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "S......A\r\n.SS..S..\r\nS....S..\r\nSSS...S.\r\n.SS.SSS.\r\n.S.SS...\r\n..S..S..\r\nM.SS....\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": ".SSSS.SA\r\n.SS.SSS.\r\n..S.SS..\r\nSSSS.SS.\r\nS.S.....\r\nS.S.SSSS\r\nS..SS..S\r\nMS.SS.SS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSS..SSA\r\nSSSSSSSS\r\n..SS..SS\r\n.S.S.SSS\r\n.SSS.SSS\r\nSSSS.S.S\r\n...SS..S\r\nMS..S.SS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "S..SSS.A\r\nS.S.SSSS\r\nSSSSSSSS\r\n...SS...\r\nS.SSSSSS\r\nSS..SS.S\r\nSS..S.S.\r\nMSS..SSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "S.SS.SSA\r\n.S..SSS.\r\nSSS.SSS.\r\nSSSS.SSS\r\nS.SSSSSS\r\nSSSSSSSS\r\nSSSSS.SS\r\nMS.SSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSS.SSSA\r\nSSS....S\r\nSS...SSS\r\n..SSS..S\r\nS..SS...\r\nSS.SS...\r\n.S..SSSS\r\nM.SSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSS.SSSA\r\nSSSSSSSS\r\nSSSSSSSS\r\nSS.SSS.S\r\nSSSSSSSS\r\nSSSSSSSS\r\nSSSSSSSS\r\nMSSSSSSS\r\n",
+    "output": "LOSE\r\n"
+  },
+  {
+    "input": "SSSSSSSA\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nM.......\r\n",
+    "output": "WIN\r\n"
+  },
+  {
+    "input": ".......A\r\n........\r\nSSS.....\r\n........\r\n........\r\n.S......\r\n.S......\r\nMS......\r\n",
+    "output": "WIN\r\n"
+  }
+]

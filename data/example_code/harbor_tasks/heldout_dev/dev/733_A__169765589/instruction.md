@@ -1,0 +1,44 @@
+# 733/A: Grasshopper And the String
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 169765589 as WRONG_ANSWER. It passed 14 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+One day, the Grasshopper was jumping on the lawn and found a piece of paper with a string. Grasshopper became interested what is the minimum jump ability he should have in order to be able to reach the far end of the string, jumping only on vowels of the English alphabet. Jump ability is the maximum possible length of his jump.
+
+Formally, consider that at the begginning the Grasshopper is located directly in front of the leftmost character of the string. His goal is to reach the position right after the rightmost character of the string. In one jump the Grasshopper could jump to the right any distance from 1 to the value of his jump ability.
+
+The picture corresponds to the first example.
+
+The following letters are vowels: 'A', 'E', 'I', 'O', 'U' and 'Y'.
+
+## Input
+
+The first line contains non-empty string consisting of capital English letters. It is guaranteed that the length of the string does not exceed 100.
+
+## Output
+
+Print single integer a — the minimum jump ability of the Grasshopper (in the number of symbols) that is needed to overcome the given string, jumping only on vowels.
+
+
+## Samples
+
+Sample 1 input:
+ABABBBACFEYUKOTT
+
+Sample 1 output:
+4
+
+Sample 2 input:
+AAA
+
+Sample 2 output:
+1
+
+## Teacher feedback
+
+try again

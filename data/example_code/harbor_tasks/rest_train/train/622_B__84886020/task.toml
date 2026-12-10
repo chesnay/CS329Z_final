@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/622_B__84886020"
+description = "Repair Codeforces 622/B starting from submission 84886020"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "implementation"]
+
+[metadata]
+difficulty = 900
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "622/B"
+faulty_submission_id = "84886020"
+faulty_verdict = "WRONG_ANSWER"
+split = "train"
+
+[verifier]
+timeout_sec = 177.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

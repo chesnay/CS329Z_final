@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/723_B__212966731"
+description = "Repair Codeforces 723/B starting from submission 212966731"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "expression parsing", "implementation", "strings"]
+
+[metadata]
+difficulty = 1100
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "723/B"
+faulty_submission_id = "212966731"
+faulty_verdict = "RUNTIME_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 123.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

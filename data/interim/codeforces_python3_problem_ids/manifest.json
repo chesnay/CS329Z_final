@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-10-14T11:02:56+00:00",
+  "script": "scripts/extract_codeforces_problem_ids.py",
+  "input": "data/raw/open-r1_codeforces-submissions",
+  "output": "data/interim/codeforces_python3_problem_ids/problem_ids.txt",
+  "source_dataset": "open-r1/codeforces-submissions",
+  "source_revision": null,
+  "input_submissions": 694032,
+  "problem_ids": 6049
+}

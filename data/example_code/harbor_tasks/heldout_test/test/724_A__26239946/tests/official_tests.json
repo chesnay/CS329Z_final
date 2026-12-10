@@ -1,0 +1,274 @@
+[
+  {
+    "input": "monday\r\ntuesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sunday\r\nsunday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\ntuesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "tuesday\r\nthursday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "friday\r\nwednesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sunday\r\nsaturday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "monday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "monday\r\nwednesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "monday\r\nthursday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "monday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "monday\r\nsaturday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "monday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "tuesday\r\nmonday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "tuesday\r\ntuesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "tuesday\r\nwednesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "tuesday\r\nfriday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "tuesday\r\nsaturday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "tuesday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\nmonday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\ntuesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\nwednesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wednesday\r\nthursday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\nfriday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wednesday\r\nsaturday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wednesday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nmonday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\ntuesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nwednesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nthursday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thursday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nsaturday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thursday\r\nsunday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "friday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "friday\r\ntuesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "friday\r\nthursday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "friday\r\nsaturday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "friday\r\nsunday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\nwednesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "saturday\r\nthursday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "saturday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "saturday\r\nsaturday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sunday\r\nmonday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sunday\r\ntuesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "sunday\r\nwednesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "sunday\r\nthursday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sunday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "friday\r\nfriday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "friday\r\nsunday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "monday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "friday\r\ntuesday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nsaturday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "tuesday\r\nfriday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "sunday\r\nwednesday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "monday\r\nthursday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "friday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thursday\r\nthursday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wednesday\r\nfriday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thursday\r\nmonday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\nsunday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "thursday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "monday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wednesday\r\nsaturday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thursday\r\nsunday\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "saturday\r\nfriday\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "saturday\r\nmonday\r\n",
+    "output": "YES\r\n"
+  }
+]

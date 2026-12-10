@@ -1,0 +1,17 @@
+{
+  "flagged": {
+    "messages": 932,
+    "mean_shared_5grams": 0.0070647077208086185,
+    "share_with_any_shared_5gram": 0.15128755364806867,
+    "share_over_20pct_5grams": 0.004291845493562232,
+    "mean_word_jaccard": 0.17806144939661284
+  },
+  "unflagged": {
+    "messages": 283,
+    "mean_shared_5grams": 0.01588025274982042,
+    "share_with_any_shared_5gram": 0.19081272084805653,
+    "share_over_20pct_5grams": 0.0176678445229682,
+    "mean_word_jaccard": 0.1972359342569476
+  },
+  "note": "descriptive; closeness to retrieved records' feedback (max over the round's records)"
+}

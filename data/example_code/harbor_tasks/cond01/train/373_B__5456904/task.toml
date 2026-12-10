@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/373_B__5456904"
+description = "Repair Codeforces 373/B starting from submission 5456904"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "binary search", "implementation", "math"]
+
+[metadata]
+difficulty = 1600
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "373/B"
+faulty_submission_id = "5456904"
+faulty_verdict = "WRONG_ANSWER"
+split = "train"
+
+[verifier]
+timeout_sec = 210.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

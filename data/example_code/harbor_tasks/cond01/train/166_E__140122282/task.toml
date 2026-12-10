@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/166_E__140122282"
+description = "Repair Codeforces 166/E starting from submission 140122282"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "dp", "math", "matrices"]
+
+[metadata]
+difficulty = 1500
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "166/E"
+faulty_submission_id = "140122282"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 216.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

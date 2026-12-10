@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/915_C__34185748"
+description = "Repair Codeforces 915/C starting from submission 34185748"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "dp", "greedy"]
+
+[metadata]
+difficulty = 1700
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "915/C"
+faulty_submission_id = "34185748"
+faulty_verdict = "WRONG_ANSWER"
+split = "dev"
+
+[verifier]
+timeout_sec = 471.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

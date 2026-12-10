@@ -1,0 +1,282 @@
+[
+  {
+    "input": "ABABBBACFEYUKOTT\r\n",
+    "output": "4"
+  },
+  {
+    "input": "AAA\r\n",
+    "output": "1"
+  },
+  {
+    "input": "A\r\n",
+    "output": "1"
+  },
+  {
+    "input": "B\r\n",
+    "output": "2"
+  },
+  {
+    "input": "AEYUIOAEIYAEOUIYOEIUYEAOIUEOEAYOEIUYAEOUIYEOIKLMJNHGTRWSDZXCVBNMHGFDSXVWRTPPPLKMNBXIUOIUOIUOIUOOIU\r\n",
+    "output": "39"
+  },
+  {
+    "input": "AEYUIOAEIYAEOUIYOEIUYEAOIUEOEAYOEIUYAEOUIYEOIAEYUIOAEIYAEOUIYOEIUYEAOIUEOEAYOEIUYAEOUIYEOI\r\n",
+    "output": "1"
+  },
+  {
+    "input": "KMLPTGFHNBVCDRFGHNMBVXWSQFDCVBNHTJKLPMNFVCKMLPTGFHNBVCDRFGHNMBVXWSQFDCVBNHTJKLPMNFVC\r\n",
+    "output": "85"
+  },
+  {
+    "input": "QWERTYUIOPASDFGHJKLZXCVBNMQWERTYUIOPASDFGHJKLZXCVBNMQWERTYUIOPASDFGHJKLZXCVBNMQWERTYUIOPASDFGHJKLZ\r\n",
+    "output": "18"
+  },
+  {
+    "input": "PKLKBWTXVJ\r\n",
+    "output": "11"
+  },
+  {
+    "input": "CFHFPTGMOKXVLJJZJDQW\r\n",
+    "output": "12"
+  },
+  {
+    "input": "TXULTFSBUBFLRNQORMMULWNVLPWTYJXZBPBGAWNX\r\n",
+    "output": "9"
+  },
+  {
+    "input": "DAIUSEAUEUYUWEIOOEIOUYVYYOPEEWEBZOOOAOXUOIEUKYYOJOYAUYUUIYUXOUJLGIYEIIYUOCUAACRY\r\n",
+    "output": "4"
+  },
+  {
+    "input": "VRPHBNWNWVWBWMFJJDCTJQJDJBKSJRZLVQRVVFLTZFSGCGDXCWQVWWWMFVCQHPKXXVRKTGWGPSMQTPKNDQJHNSKLXPCXDJDQDZZD\r\n",
+    "output": "101"
+  },
+  {
+    "input": "SGDDFCDRDWGPNNFBBZZJSPXFYMZKPRXTCHVJSJJBWZXXQMDZBNKDHRGSRLGLRKPMWXNSXJPNJLDPXBSRCQMHJKPZNTPNTZXNPCJC\r\n",
+    "output": "76"
+  },
+  {
+    "input": "NVTQVNLGWFDBCBKSDLTBGWBMNQZWZQJWNGVCTCQBGWNTYJRDBPZJHXCXFMIXNRGSTXHQPCHNFQPCMDZWJGLJZWMRRFCVLBKDTDSC\r\n",
+    "output": "45"
+  },
+  {
+    "input": "SREZXQFVPQCLRCQGMKXCBRWKYZKWKRMZGXPMKWNMFZTRDPHJFCSXVPPXWKZMZTBFXGNLPLHZIPLFXNRRQFDTLFPKBGCXKTMCFKKT\r\n",
+    "output": "48"
+  },
+  {
+    "input": "ICKJKMVPDNZPLKDSLTPZNRLSQSGHQJQQPJJSNHNWVDLJRLZEJSXZDPHYXGGWXHLCTVQSKWNWGTLJMOZVJNZPVXGVPJKHFVZTGCCX\r\n",
+    "output": "47"
+  },
+  {
+    "input": "XXFPZDRPXLNHGDVCBDKJMKLGUQZXLLWYLOKFZVGXVNPJWZZZNRMQBRJCZTSDRHSNCVDMHKVXCXPCRBWSJCJWDRDPVZZLCZRTDRYA\r\n",
+    "output": "65"
+  },
+  {
+    "input": "HDDRZDKCHHHEDKHZMXQSNQGSGNNSCCPVJFGXGNCEKJMRKSGKAPQWPCWXXWHLSMRGSJWEHWQCSJJSGLQJXGVTBYALWMLKTTJMFPFS\r\n",
+    "output": "28"
+  },
+  {
+    "input": "PXVKJHXVDPWGLHWFWMJPMCCNHCKSHCPZXGIHHNMYNFQBUCKJJTXXJGKRNVRTQFDFMLLGPQKFOVNNLTNDIEXSARRJKGSCZKGGJCBW\r\n",
+    "output": "35"
+  },
+  {
+    "input": "EXNMTTFPJLDHXDQBJJRDRYBZVFFHUDCHCPNFZWXSMZXNFVJGHZWXVBRQFNUIDVLZOVPXQNVMFNBTJDSCKRLNGXPSADTGCAHCBJKL\r\n",
+    "output": "30"
+  },
+  {
+    "input": "NRNLSQQJGIJBCZFTNKJCXMGPARGWXPSHZXOBNSFOLDQVXTVAGJZNLXULHBRDGMNQKQGWMRRDPYCSNFVPUFTFBUBRXVJGNGSPJKLL\r\n",
+    "output": "19"
+  },
+  {
+    "input": "SRHOKCHQQMVZKTCVQXJJCFGYFXGMBZSZFNAFETXILZHPGHBWZRZQFMGSEYRUDVMCIQTXTBTSGFTHRRNGNTHHWWHCTDFHSVARMCMB\r\n",
+    "output": "30"
+  },
+  {
+    "input": "HBSVZHDKGNIRQUBYKYHUPJCEETGFMVBZJTHYHFQPFBVBSMQACYAVWZXSBGNKWXFNMQJFMSCHJVWBZXZGSNBRUHTHAJKVLEXFBOFB\r\n",
+    "output": "34"
+  },
+  {
+    "input": "NXKMUGOPTUQNSRYTKUKSCWCRQSZKKFPYUMDIBJAHJCEKZJVWZAWOLOEFBFXLQDDPNNZKCQHUPBFVDSXSUCVLMZXQROYQYIKPQPWR\r\n",
+    "output": "17"
+  },
+  {
+    "input": "TEHJDICFNOLQVQOAREVAGUAWODOCXJXIHYXFAEPEXRHPKEIIRCRIVASKNTVYUYDMUQKSTSSBYCDVZKDDHTSDWJWACPCLYYOXGCLT\r\n",
+    "output": "15"
+  },
+  {
+    "input": "LCJJUZZFEIUTMSEXEYNOOAIZMORQDOANAMUCYTFRARDCYHOYOPHGGYUNOGNXUAOYSEMXAZOOOFAVHQUBRNGORSPNQWZJYQQUNPEB\r\n",
+    "output": "9"
+  },
+  {
+    "input": "UUOKAOOJBXUTSMOLOOOOSUYYFTAVBNUXYFVOOGCGZYQEOYISIYOUULUAIJUYVVOENJDOCLHOSOHIHDEJOIGZNIXEMEGZACHUAQFW\r\n",
+    "output": "5"
+  },
+  {
+    "input": "OUUBEHXOOURMOAIAEHXCUOIYHUJEVAWYRCIIAGDRIPUIPAIUYAIWJEVYEYYUYBYOGVYESUJCFOJNUAHIOOKBUUHEJFEWPOEOUHYA\r\n",
+    "output": "4"
+  },
+  {
+    "input": "EMNOYEEUIOUHEWZITIAEZNCJUOUAOQEAUYEIHYUSUYUUUIAEDIOOERAEIRBOJIEVOMECOGAIAIUIYYUWYIHIOWVIJEYUEAFYULSE\r\n",
+    "output": "5"
+  },
+  {
+    "input": "BVOYEAYOIEYOREJUYEUOEOYIISYAEOUYAAOIOEOYOOOIEFUAEAAESUOOIIEUAAGAEISIAPYAHOOEYUJHUECGOYEIDAIRTBHOYOYA\r\n",
+    "output": "5"
+  },
+  {
+    "input": "GOIEOAYIEYYOOEOAIAEOOUWYEIOTNYAANAYOOXEEOEAVIOIAAIEOIAUIAIAAUEUAOIAEUOUUZYIYAIEUEGOOOOUEIYAEOSYAEYIO\r\n",
+    "output": "3"
+  },
+  {
+    "input": "AUEAOAYIAOYYIUIOAULIOEUEYAIEYYIUOEOEIEYRIYAYEYAEIIMMAAEAYAAAAEOUICAUAYOUIAOUIAIUOYEOEEYAEYEYAAEAOYIY\r\n",
+    "output": "3"
+  },
+  {
+    "input": "OAIIYEYYAOOEIUOEEIOUOIAEFIOAYETUYIOAAAEYYOYEYOEAUIIUEYAYYIIAOIEEYGYIEAAOOWYAIEYYYIAOUUOAIAYAYYOEUEOY\r\n",
+    "output": "2"
+  },
+  {
+    "input": "EEEAOEOEEIOUUUEUEAAOEOIUYJEYAIYIEIYYEAUOIIYIUOOEUCYEOOOYYYIUUAYIAOEUEIEAOUOIAACAOOUAUIYYEAAAOOUYIAAE\r\n",
+    "output": "2"
+  },
+  {
+    "input": "AYEYIIEUIYOYAYEUEIIIEUYUUAUEUIYAIAAUYONIEYIUIAEUUOUOYYOUUUIUIAEYEOUIIUOUUEOAIUUYAAEOAAEOYUUIYAYRAIII\r\n",
+    "output": "2"
+  },
+  {
+    "input": "YOOAAUUAAAYEUYIUIUYIUOUAEIEEIAUEOAUIIAAIUYEUUOYUIYEAYAAAYUEEOEEAEOEEYYOUAEUYEEAIIYEUEYJOIIYUIOIUOIEE\r\n",
+    "output": "2"
+  },
+  {
+    "input": "UYOIIIAYOOAIUUOOEEUYIOUAEOOEIOUIAIEYOAEAIOOEOOOIUYYUYIAAUIOUYYOOUAUIEYYUOAAUUEAAIEUIAUEUUIAUUOYOAYIU\r\n",
+    "output": "1"
+  },
+  {
+    "input": "ABBABBB\r\n",
+    "output": "4"
+  },
+  {
+    "input": "ABCD\r\n",
+    "output": "4"
+  },
+  {
+    "input": "XXYC\r\n",
+    "output": "3"
+  },
+  {
+    "input": "YYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "ABABBBBBBB\r\n",
+    "output": "8"
+  },
+  {
+    "input": "YYYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "YYYYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "AXXX\r\n",
+    "output": "4"
+  },
+  {
+    "input": "YYYYYYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "BYYBBB\r\n",
+    "output": "4"
+  },
+  {
+    "input": "YYYYYYYYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "CAAAAA\r\n",
+    "output": "2"
+  },
+  {
+    "input": "CCCACCCC\r\n",
+    "output": "5"
+  },
+  {
+    "input": "ABABBBACFEYUKOTTTT\r\n",
+    "output": "5"
+  },
+  {
+    "input": "AABBYYYYYYYY\r\n",
+    "output": "3"
+  },
+  {
+    "input": "BYBACYC\r\n",
+    "output": "2"
+  },
+  {
+    "input": "Y\r\n",
+    "output": "1"
+  },
+  {
+    "input": "ABBBBBB\r\n",
+    "output": "7"
+  },
+  {
+    "input": "BACDYDI\r\n",
+    "output": "3"
+  },
+  {
+    "input": "XEXXXXXXXXXXXXXXX\r\n",
+    "output": "16"
+  },
+  {
+    "input": "TTYTT\r\n",
+    "output": "3"
+  },
+  {
+    "input": "AAYBC\r\n",
+    "output": "3"
+  },
+  {
+    "input": "ABABBBACFEYUKOTTTTT\r\n",
+    "output": "6"
+  },
+  {
+    "input": "YYAYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "YZZY\r\n",
+    "output": "3"
+  },
+  {
+    "input": "YY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "ZZYZZ\r\n",
+    "output": "3"
+  },
+  {
+    "input": "YBBBY\r\n",
+    "output": "4"
+  },
+  {
+    "input": "BBBACCCCCCC\r\n",
+    "output": "8"
+  },
+  {
+    "input": "YBBBBY\r\n",
+    "output": "5"
+  },
+  {
+    "input": "YYYYYYYYYY\r\n",
+    "output": "1"
+  },
+  {
+    "input": "ABABBBBBBBBBBBB\r\n",
+    "output": "13"
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "input": "4 10 4\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "5 10 4\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "1 10 10\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3 10 20\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 20 11\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "6 9 3\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1 999 1000\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "1 1000 999\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 1000 500\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 1000 499\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "10 1000 236\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "10 1000 237\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "6 999 334\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100 1000 1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "100 1000 50\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "13 927 179\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "13 145 28\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "37 307 24\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "37 857 67\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100 821 25\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "100 197 6\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "93 704 23\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "93 857 28\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "85 870 31\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "85 449 16\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "29 10 1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 10 5\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 4 2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 10 5\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4 2 1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 2 1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "59 486 43\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 997 413\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100 100 5\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 100 50\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 2 1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1 100 45\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 20 10\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "36 474 38\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "6 996 333\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "23 100 12\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100 886 27\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "7 997 332\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "10 72 17\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "85 449 16\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 10 10\r\n",
+    "output": "NO\r\n"
+  }
+]

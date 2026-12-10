@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Unpacked from the shipped .gz files by scripts/unpack_outputs.sh
+outputs/runs/*/trace.jsonl
+outputs/leakage_judge/test_tier1/calls/
+# New runs and Harbor jobs written locally
+outputs/episodes/

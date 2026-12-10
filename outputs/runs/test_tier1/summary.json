@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "skipped_finished": 0,
+    "finished": 1527,
+    "failed": 0,
+    "retries": 1,
+    "seconds": 24311.4
+  },
+  "by_condition": {
+    "A1-0": {
+      "episodes": 509,
+      "solved": 175,
+      "rounds": 1970,
+      "fallback_rounds": 0,
+      "teacher_attempts": 0,
+      "timeout_rounds": 132,
+      "cost_usd": 0.1053,
+      "solved_rate": 0.344,
+      "timeout_rate": 0.067
+    },
+    "A1-1": {
+      "episodes": 509,
+      "solved": 422,
+      "rounds": 1261,
+      "fallback_rounds": 1,
+      "teacher_attempts": 1301,
+      "timeout_rounds": 67,
+      "cost_usd": 9.7355,
+      "solved_rate": 0.829,
+      "timeout_rate": 0.053
+    },
+    "A1-2": {
+      "episodes": 509,
+      "solved": 434,
+      "rounds": 1217,
+      "fallback_rounds": 2,
+      "teacher_attempts": 1267,
+      "timeout_rounds": 53,
+      "cost_usd": 11.1319,
+      "solved_rate": 0.853,
+      "timeout_rate": 0.044
+    }
+  }
+}

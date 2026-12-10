@@ -1,0 +1,130 @@
+[
+  {
+    "input": "1 1 2\r\n",
+    "output": "0 1 1\r\n"
+  },
+  {
+    "input": "3 4 5\r\n",
+    "output": "1 3 2\r\n"
+  },
+  {
+    "input": "4 1 1\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "1 1 1\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "1000000 1000000 1000000\r\n",
+    "output": "500000 500000 500000\r\n"
+  },
+  {
+    "input": "3 11 8\r\n",
+    "output": "3 8 0\r\n"
+  },
+  {
+    "input": "8 5 12\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "1000000 500000 1\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "1000000 500000 2\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "2 2 2\r\n",
+    "output": "1 1 1\r\n"
+  },
+  {
+    "input": "3 3 3\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "4 4 4\r\n",
+    "output": "2 2 2\r\n"
+  },
+  {
+    "input": "2 4 2\r\n",
+    "output": "2 2 0\r\n"
+  },
+  {
+    "input": "10 5 14\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "10 5 15\r\n",
+    "output": "0 5 10\r\n"
+  },
+  {
+    "input": "10 4 16\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "3 3 6\r\n",
+    "output": "0 3 3\r\n"
+  },
+  {
+    "input": "9 95 90\r\n",
+    "output": "7 88 2\r\n"
+  },
+  {
+    "input": "3 5 8\r\n",
+    "output": "0 5 3\r\n"
+  },
+  {
+    "input": "5 8 13\r\n",
+    "output": "0 8 5\r\n"
+  },
+  {
+    "input": "6 1 5\r\n",
+    "output": "1 0 5\r\n"
+  },
+  {
+    "input": "59 54 56\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "246 137 940\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "7357 3578 9123\r\n",
+    "output": "906 2672 6451\r\n"
+  },
+  {
+    "input": "93952 49553 83405\r\n",
+    "output": "30050 19503 63902\r\n"
+  },
+  {
+    "input": "688348 726472 442198\r\n",
+    "output": "486311 240161 202037\r\n"
+  },
+  {
+    "input": "602752 645534 784262\r\n",
+    "output": "232012 413522 370740\r\n"
+  },
+  {
+    "input": "741349 48244 642678\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "655754 418251 468390\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "310703 820961 326806\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "1 1 3\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "5 1 4\r\n",
+    "output": "1 0 4\r\n"
+  }
+]

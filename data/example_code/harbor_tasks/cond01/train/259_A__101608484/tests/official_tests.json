@@ -1,0 +1,134 @@
+[
+  {
+    "input": "WBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nBBWBWWWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWWW\r\nBWBWBWBW\r\nBWBWBWBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWWWBWBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BBBBBWWW\r\nWBBWBWWB\r\nWWWWWBWW\r\nBWBWWBWW\r\nBBBWWBWW\r\nBBBBBWBW\r\nWBBBWBWB\r\nWBWBWWWB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBWBWBW\r\nBWWWWWBB\r\nBBWBWBWB\r\nWBWBWBWB\r\nWWBWWBWW\r\nBWBWBWBW\r\nWBWWBBBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWWBWBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WWWWBWWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWWBWBBBB\r\nBBWWBBBB\r\nBBBWWBBW\r\nBWWWWWWB\r\nBWWBBBWW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBBWWBWB\r\nBBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBBW\r\nWBWBBBBW\r\nBWWWWBWB\r\nBBBBBBBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBWBWBW\r\nBBWWWBBB\r\nWBBBBBWW\r\nWBBBBWBB\r\nWBWBWBWB\r\nWBWWBWWB\r\nWBBWBBWW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBBBBBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBBBBBWBB\r\nWBBWWBWB\r\nBWBWBWBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBBWWBWB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWWWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "WWBBWWBB\r\nBWWBBWWB\r\nBWBWBWBW\r\nWWBBWWWB\r\nWBWWWWBB\r\nWBWWBBWB\r\nBWBBWBWW\r\nBWBWWWWW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nWBWBWBWB\r\nWWBBWBBB\r\nWBWBWBWB\r\nWWWWBWWB\r\nWBBBBWWW\r\nBWBWWWBW\r\nWWWBWBBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WBWBWBWB\r\nBWWBWWWW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nWWBBBBBW\r\nWWWBWWBW\r\nWWBBBBWW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBBBWWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "BBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nWWWWWWWW\r\nWWWWWWWW\r\nWWWWWWWW\r\nWWWWWWWW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\nBBBBBBBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\nBWBWBWBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WWBWWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "WWWWWWWW\r\nBBBBBBBB\r\nWWWWWWWW\r\nBBBBBBBB\r\nWWWWWWWW\r\nBBBBBBBB\r\nWWWWWWWW\r\nBBBBBBBB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BBBBBBBB\r\nBWBWBWBW\r\nBWBWBWBW\r\nBWBWBWBW\r\nWBWBWBWB\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\nBBBBBBBW\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BBBWWWWW\r\nWWWBBBBB\r\nBBBWWWWW\r\nWWWBBBBB\r\nBWBWBWBW\r\nWBWBWBWB\r\nBWBWBWBW\r\nWBWBWBWB\r\n",
+    "output": "NO\r\n"
+  }
+]

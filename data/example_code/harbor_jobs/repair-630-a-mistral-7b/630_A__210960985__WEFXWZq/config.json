@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_trial/train/630_A__210960985"
+    },
+    "trial_name": "630_A__210960985__WEFXWZq",
+    "trials_dir": "data/example_code/harbor_jobs/repair-630-a-mistral-7b",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openrouter/mistralai/mistral-7b-instruct"
+    },
+    "job_id": "085109d4-a944-499a-928a-fe99b76844a6"
+}

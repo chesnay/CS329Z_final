@@ -1,0 +1,229 @@
+{
+  "note": "descriptive, exploratory; DECISIONS 2026-12-04 error-analysis entry",
+  "starters": 509,
+  "failure_profile": {
+    "B": {
+      "unsolved": {
+        "episodes": 87,
+        "fallback_any_round": 0.0,
+        "gatekeeper_reject_any_round": 0.172,
+        "no_progress": 0.713,
+        "regression": 0.828,
+        "same_failure_kind_every_round": 0.632,
+        "student_unchanged_any_round": 0.046,
+        "final_failure_kind": {
+          "wrong_answer": 81,
+          "timeout": 5,
+          "runtime_error": 1
+        }
+      },
+      "solved": {
+        "episodes": 422,
+        "fallback_any_round": 0.002,
+        "gatekeeper_reject_any_round": 0.031,
+        "no_progress": 0.0,
+        "regression": 0.334,
+        "same_failure_kind_every_round": 0.0,
+        "student_unchanged_any_round": 0.012,
+        "final_failure_kind": {}
+      }
+    },
+    "C": {
+      "unsolved": {
+        "episodes": 75,
+        "fallback_any_round": 0.013,
+        "gatekeeper_reject_any_round": 0.213,
+        "no_progress": 0.72,
+        "regression": 0.773,
+        "same_failure_kind_every_round": 0.64,
+        "student_unchanged_any_round": 0.08,
+        "final_failure_kind": {
+          "wrong_answer": 69,
+          "timeout": 5,
+          "runtime_error": 1
+        }
+      },
+      "solved": {
+        "episodes": 434,
+        "fallback_any_round": 0.002,
+        "gatekeeper_reject_any_round": 0.03,
+        "no_progress": 0.0,
+        "regression": 0.32,
+        "same_failure_kind_every_round": 0.0,
+        "student_unchanged_any_round": 0.0,
+        "final_failure_kind": {}
+      }
+    },
+    "unsolved_in_both_B_and_C": {
+      "starters": 44,
+      "problems": 21,
+      "of_which_unsolved_in_A": 44
+    }
+  },
+  "by_rating_band": {
+    "1100-1400": {
+      "starters": 161,
+      "problems": 33,
+      "solved_A": 0.205,
+      "solved_B": 0.82,
+      "solved_C": 0.832,
+      "C_minus_B": {
+        "difference": 0.012422360248447204,
+        "low": -0.06097560975609756,
+        "high": 0.0875,
+        "p": 0.807,
+        "discordant": {
+          "left_only": 14,
+          "right_only": 16
+        }
+      }
+    },
+    "<= 1000": {
+      "starters": 250,
+      "problems": 50,
+      "solved_A": 0.492,
+      "solved_B": 0.924,
+      "solved_C": 0.932,
+      "C_minus_B": {
+        "difference": 0.008,
+        "low": -0.024,
+        "high": 0.04,
+        "p": 0.713,
+        "discordant": {
+          "left_only": 9,
+          "right_only": 11
+        }
+      }
+    },
+    ">= 1500": {
+      "starters": 98,
+      "problems": 21,
+      "solved_A": 0.194,
+      "solved_B": 0.602,
+      "solved_C": 0.684,
+      "C_minus_B": {
+        "difference": 0.08163265306122448,
+        "low": -0.030612244897959183,
+        "high": 0.19230769230769232,
+        "p": 0.206,
+        "discordant": {
+          "left_only": 8,
+          "right_only": 16
+        }
+      }
+    }
+  },
+  "by_starter_failure_kind": {
+    "runtime_error": {
+      "starters": 102,
+      "problems": 66,
+      "solved_A": 0.382,
+      "solved_B": 0.804,
+      "solved_C": 0.784,
+      "C_minus_B": {
+        "difference": -0.0196078431372549,
+        "low": -0.10526315789473684,
+        "high": 0.06796116504854369,
+        "p": 0.748,
+        "discordant": {
+          "left_only": 11,
+          "right_only": 9
+        }
+      }
+    },
+    "timeout": {
+      "starters": 43,
+      "problems": 22,
+      "solved_A": 0.116,
+      "solved_B": 0.767,
+      "solved_C": 0.767,
+      "C_minus_B": {
+        "difference": 0.0,
+        "low": -0.11904761904761904,
+        "high": 0.15217391304347827,
+        "p": 1.0,
+        "discordant": {
+          "left_only": 3,
+          "right_only": 3
+        }
+      }
+    },
+    "wrong_answer": {
+      "starters": 364,
+      "problems": 100,
+      "solved_A": 0.36,
+      "solved_B": 0.843,
+      "solved_C": 0.882,
+      "C_minus_B": {
+        "difference": 0.038461538461538464,
+        "low": 0.0,
+        "high": 0.07989690721649484,
+        "p": 0.065,
+        "discordant": {
+          "left_only": 17,
+          "right_only": 31
+        }
+      }
+    }
+  },
+  "retrieval_relevance": {
+    "only_C_solved": {
+      "starters": 43,
+      "rounds": 136,
+      "records_retrieved": 272,
+      "records_not_found": 0,
+      "mean_tag_jaccard": 0.235,
+      "share_records_sharing_a_tag": 0.621,
+      "mean_rating_gap": 342.322,
+      "share_records_same_failure_kind": 1.0,
+      "lessons_shown": 364,
+      "share_lessons_tag_specific": 0.929
+    },
+    "only_B_solved": {
+      "starters": 31,
+      "rounds": 155,
+      "records_retrieved": 310,
+      "records_not_found": 0,
+      "mean_tag_jaccard": 0.309,
+      "share_records_sharing_a_tag": 0.635,
+      "mean_rating_gap": 341.639,
+      "share_records_same_failure_kind": 1.0,
+      "lessons_shown": 357,
+      "share_lessons_tag_specific": 0.916
+    },
+    "both_solved": {
+      "starters": 391,
+      "rounds": 706,
+      "records_retrieved": 1412,
+      "records_not_found": 0,
+      "mean_tag_jaccard": 0.293,
+      "share_records_sharing_a_tag": 0.621,
+      "mean_rating_gap": 323.652,
+      "share_records_same_failure_kind": 1.0,
+      "lessons_shown": 1653,
+      "share_lessons_tag_specific": 0.92
+    },
+    "neither_solved": {
+      "starters": 44,
+      "rounds": 220,
+      "records_retrieved": 440,
+      "records_not_found": 0,
+      "mean_tag_jaccard": 0.219,
+      "share_records_sharing_a_tag": 0.568,
+      "mean_rating_gap": 468.864,
+      "share_records_same_failure_kind": 1.0,
+      "lessons_shown": 651,
+      "share_lessons_tag_specific": 0.923
+    }
+  },
+  "qualitative_examples": {
+    "only_C_solved": {
+      "problem_id": "779/B",
+      "starter_id": "25069863"
+    },
+    "only_B_solved": {
+      "problem_id": "118/B",
+      "starter_id": "223615924"
+    }
+  }
+}

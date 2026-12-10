@@ -1,0 +1,118 @@
+[
+  {
+    "input": "7\r\nNonZERO\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "24\r\nthis is zero answer text\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "24\r\nHarbour Space University\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\nWM\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "200\r\nLBmJKQLCKUgtTxMoDsEerwvLOXsxASSydOqWyULsRcjMYDWdDCgaDvBfATIWPVSXlbcCLHPYahhxMEYUiaxoCebghJqvmRnaNHYTKLeOiaLDnATPZAOgSNfBzaxLymTGjfzvTegbXsAthTxyDTcmBUkqyGlVGZhoazQzVSoKbTFcCRvYsgSCwjGMxBfWEwMHuagTBxkz\r\n",
+    "output": "105\r\n"
+  },
+  {
+    "input": "199\r\no A r v H e J q k J k v w Q F p O R y R Z o a K R L Z E H t X y X N y y p b x B m r R S q i A x V S u i c L y M n N X c C W Z m S j e w C w T r I S X T D F l w o k f t X u n W w p Z r A k I Y E h s g\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "200\r\nhCyIdivIiISmmYIsCLbpKcTyHaOgTUQEwnQACXnrLdHAVFLtvliTEMlzBVzTesQbhXmcqvwPDeojglBMIjOXANfyQxCSjOJyO SIqOTnRzVzseGIDDYNtrwIusScWSuEhPyEmgQIVEzXofRptjeMzzhtUQxJgcUWILUhEaaRmYRBVsjoqgmyPIKwSajdlNPccOOtWrez\r\n",
+    "output": "50\r\n"
+  },
+  {
+    "input": "1\r\ne\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\nA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "200\r\nABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ ABCDEFGHIJ KLMNOPRSTU KLMNOPRSTU KLMNOPRSTU VWXYZABCDE KLMNOPRSTU KLMNOPRSTU KLMNOPRSTU KLMNOPRSTU KZ\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "200\r\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r\n",
+    "output": "200\r\n"
+  },
+  {
+    "input": "200\r\nffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "24\r\nHarbour Space UniversitY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "5\r\naA AA\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "10\r\nas AS ASDA\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "10\r\nas AS ASDZ\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "3\r\na A\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "24\r\nHarbour space UniversitY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "10\r\nas AS ASAa\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "15\r\naAb ABCDFGRHTJS\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "53\r\nsdfAZEZR AZE dfdf dsdRFGSDF ZZDZSD dfsd ERBGF dsfsdfR\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "10\r\nABC ABc AB\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "10\r\nA c de CDE\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "4\r\nA AB\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "18\r\nHARbour Space UNIV\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "13\r\na b c d e f A\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "6\r\nA B CA\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "4\r\naa A\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nA a\r\n",
+    "output": "1\r\n"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "input": "3\r\n1\r\n1\r\n2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2\r\n1\r\n2\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100\r\n2\r\n3\r\n1\r\n2\r\n3\r\n3\r\n3\r\n1\r\n1\r\n1\r\n1\r\n3\r\n3\r\n3\r\n3\r\n1\r\n2\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n1\r\n2\r\n2\r\n2\r\n3\r\n1\r\n1\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n1\r\n2\r\n3\r\n3\r\n3\r\n1\r\n1\r\n1\r\n1\r\n3\r\n3\r\n3\r\n3\r\n1\r\n2\r\n3\r\n1\r\n2\r\n2\r\n2\r\n3\r\n3\r\n2\r\n1\r\n3\r\n3\r\n1\r\n2\r\n3\r\n1\r\n1\r\n1\r\n2\r\n2\r\n2\r\n3\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n3\r\n2\r\n2\r\n2\r\n2\r\n2\r\n2\r\n3\r\n1\r\n2\r\n2\r\n2\r\n2\r\n2\r\n3\r\n3\r\n2\r\n1\r\n1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "99\r\n1\r\n3\r\n2\r\n2\r\n3\r\n1\r\n1\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n1\r\n1\r\n3\r\n3\r\n3\r\n3\r\n1\r\n1\r\n3\r\n2\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n3\r\n2\r\n2\r\n2\r\n1\r\n3\r\n3\r\n1\r\n1\r\n3\r\n2\r\n1\r\n3\r\n3\r\n1\r\n2\r\n3\r\n3\r\n3\r\n1\r\n2\r\n2\r\n2\r\n3\r\n3\r\n3\r\n3\r\n3\r\n3\r\n2\r\n2\r\n2\r\n2\r\n3\r\n3\r\n3\r\n1\r\n1\r\n3\r\n2\r\n1\r\n1\r\n2\r\n2\r\n2\r\n3\r\n3\r\n2\r\n1\r\n1\r\n2\r\n2\r\n1\r\n3\r\n2\r\n1\r\n1\r\n2\r\n3\r\n3\r\n3\r\n3\r\n2\r\n2\r\n2\r\n2\r\n2\r\n1\r\n3\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "100\r\n2\r\n2\r\n1\r\n3\r\n1\r\n3\r\n3\r\n1\r\n1\r\n3\r\n1\r\n1\r\n3\r\n2\r\n1\r\n3\r\n1\r\n1\r\n3\r\n3\r\n2\r\n2\r\n3\r\n1\r\n1\r\n2\r\n3\r\n2\r\n2\r\n3\r\n1\r\n1\r\n2\r\n3\r\n2\r\n1\r\n2\r\n2\r\n3\r\n3\r\n1\r\n1\r\n3\r\n1\r\n2\r\n1\r\n3\r\n1\r\n1\r\n3\r\n2\r\n2\r\n2\r\n1\r\n1\r\n1\r\n3\r\n1\r\n3\r\n2\r\n1\r\n2\r\n2\r\n2\r\n3\r\n3\r\n2\r\n1\r\n1\r\n3\r\n3\r\n2\r\n1\r\n2\r\n1\r\n1\r\n3\r\n1\r\n2\r\n3\r\n2\r\n3\r\n3\r\n3\r\n2\r\n2\r\n1\r\n3\r\n1\r\n2\r\n3\r\n1\r\n2\r\n3\r\n3\r\n1\r\n2\r\n1\r\n3\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "10\r\n2\r\n3\r\n3\r\n3\r\n3\r\n2\r\n2\r\n2\r\n3\r\n2\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "1\r\n2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "42\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4\r\n2\r\n3\r\n3\r\n3\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3\r\n1\r\n2\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "5\r\n1\r\n1\r\n1\r\n1\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "5\r\n2\r\n3\r\n3\r\n3\r\n3\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2\r\n3\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4\r\n1\r\n2\r\n2\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n2\r\n2\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "5\r\n2\r\n3\r\n3\r\n1\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n3\r\n1\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n3\r\n3\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n2\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n1\r\n1\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "6\r\n2\r\n2\r\n2\r\n3\r\n1\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n3\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n3\r\n2\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n1\r\n3\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3\r\n1\r\n3\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "5\r\n1\r\n1\r\n2\r\n2\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n2\r\n1\r\n1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n2\r\n2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3\r\n2\r\n2\r\n1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "5\r\n2\r\n2\r\n2\r\n2\r\n2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "8\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n1\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3\r\n3\r\n2\r\n2\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n3\r\n2\r\n3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "7\r\n2\r\n2\r\n2\r\n2\r\n2\r\n2\r\n2\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3\r\n2\r\n2\r\n2\r\n",
+    "output": "YES\r\n"
+  }
+]

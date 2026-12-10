@@ -1,0 +1,238 @@
+[
+  {
+    "input": "23:59\r\n10\r\n",
+    "output": "00:09\r\n"
+  },
+  {
+    "input": "20:20\r\n121\r\n",
+    "output": "22:21\r\n"
+  },
+  {
+    "input": "10:10\r\n0\r\n",
+    "output": "10:10\r\n"
+  },
+  {
+    "input": "12:34\r\n10000\r\n",
+    "output": "11:14\r\n"
+  },
+  {
+    "input": "00:00\r\n10000\r\n",
+    "output": "22:40\r\n"
+  },
+  {
+    "input": "00:00\r\n1440\r\n",
+    "output": "00:00\r\n"
+  },
+  {
+    "input": "23:59\r\n8640\r\n",
+    "output": "23:59\r\n"
+  },
+  {
+    "input": "10:01\r\n0\r\n",
+    "output": "10:01\r\n"
+  },
+  {
+    "input": "04:05\r\n0\r\n",
+    "output": "04:05\r\n"
+  },
+  {
+    "input": "02:59\r\n1\r\n",
+    "output": "03:00\r\n"
+  },
+  {
+    "input": "05:15\r\n10\r\n",
+    "output": "05:25\r\n"
+  },
+  {
+    "input": "03:10\r\n20\r\n",
+    "output": "03:30\r\n"
+  },
+  {
+    "input": "09:11\r\n0\r\n",
+    "output": "09:11\r\n"
+  },
+  {
+    "input": "19:00\r\n0\r\n",
+    "output": "19:00\r\n"
+  },
+  {
+    "input": "23:59\r\n1\r\n",
+    "output": "00:00\r\n"
+  },
+  {
+    "input": "11:59\r\n1\r\n",
+    "output": "12:00\r\n"
+  },
+  {
+    "input": "19:34\r\n566\r\n",
+    "output": "05:00\r\n"
+  },
+  {
+    "input": "00:01\r\n59\r\n",
+    "output": "01:00\r\n"
+  },
+  {
+    "input": "03:30\r\n0\r\n",
+    "output": "03:30\r\n"
+  },
+  {
+    "input": "22:30\r\n30\r\n",
+    "output": "23:00\r\n"
+  },
+  {
+    "input": "22:50\r\n70\r\n",
+    "output": "00:00\r\n"
+  },
+  {
+    "input": "05:12\r\n0\r\n",
+    "output": "05:12\r\n"
+  },
+  {
+    "input": "09:20\r\n40\r\n",
+    "output": "10:00\r\n"
+  },
+  {
+    "input": "15:04\r\n36\r\n",
+    "output": "15:40\r\n"
+  },
+  {
+    "input": "05:37\r\n23\r\n",
+    "output": "06:00\r\n"
+  },
+  {
+    "input": "23:59\r\n59\r\n",
+    "output": "00:58\r\n"
+  },
+  {
+    "input": "21:09\r\n9997\r\n",
+    "output": "19:46\r\n"
+  },
+  {
+    "input": "11:00\r\n1\r\n",
+    "output": "11:01\r\n"
+  },
+  {
+    "input": "20:01\r\n2699\r\n",
+    "output": "17:00\r\n"
+  },
+  {
+    "input": "01:00\r\n59\r\n",
+    "output": "01:59\r\n"
+  },
+  {
+    "input": "07:09\r\n6538\r\n",
+    "output": "20:07\r\n"
+  },
+  {
+    "input": "00:00\r\n10\r\n",
+    "output": "00:10\r\n"
+  },
+  {
+    "input": "02:09\r\n2074\r\n",
+    "output": "12:43\r\n"
+  },
+  {
+    "input": "01:10\r\n1\r\n",
+    "output": "01:11\r\n"
+  },
+  {
+    "input": "23:01\r\n59\r\n",
+    "output": "00:00\r\n"
+  },
+  {
+    "input": "08:50\r\n20\r\n",
+    "output": "09:10\r\n"
+  },
+  {
+    "input": "13:18\r\n5121\r\n",
+    "output": "02:39\r\n"
+  },
+  {
+    "input": "18:31\r\n2677\r\n",
+    "output": "15:08\r\n"
+  },
+  {
+    "input": "14:17\r\n108\r\n",
+    "output": "16:05\r\n"
+  },
+  {
+    "input": "02:45\r\n5617\r\n",
+    "output": "00:22\r\n"
+  },
+  {
+    "input": "00:00\r\n3600\r\n",
+    "output": "12:00\r\n"
+  },
+  {
+    "input": "19:01\r\n59\r\n",
+    "output": "20:00\r\n"
+  },
+  {
+    "input": "19:02\r\n59\r\n",
+    "output": "20:01\r\n"
+  },
+  {
+    "input": "14:00\r\n2880\r\n",
+    "output": "14:00\r\n"
+  },
+  {
+    "input": "01:10\r\n44\r\n",
+    "output": "01:54\r\n"
+  },
+  {
+    "input": "02:01\r\n59\r\n",
+    "output": "03:00\r\n"
+  },
+  {
+    "input": "07:02\r\n121\r\n",
+    "output": "09:03\r\n"
+  },
+  {
+    "input": "10:00\r\n61\r\n",
+    "output": "11:01\r\n"
+  },
+  {
+    "input": "23:59\r\n61\r\n",
+    "output": "01:00\r\n"
+  },
+  {
+    "input": "00:00\r\n0\r\n",
+    "output": "00:00\r\n"
+  },
+  {
+    "input": "23:59\r\n121\r\n",
+    "output": "02:00\r\n"
+  },
+  {
+    "input": "00:00\r\n60\r\n",
+    "output": "01:00\r\n"
+  },
+  {
+    "input": "15:52\r\n60\r\n",
+    "output": "16:52\r\n"
+  },
+  {
+    "input": "00:39\r\n6525\r\n",
+    "output": "13:24\r\n"
+  },
+  {
+    "input": "00:30\r\n30\r\n",
+    "output": "01:00\r\n"
+  },
+  {
+    "input": "00:59\r\n1\r\n",
+    "output": "01:00\r\n"
+  },
+  {
+    "input": "00:55\r\n4321\r\n",
+    "output": "00:56\r\n"
+  },
+  {
+    "input": "10:05\r\n1\r\n",
+    "output": "10:06\r\n"
+  },
+  {
+    "input": "23:00\r\n60\r\n",
+    "output": "00:00\r\n"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "input": "27 2\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "45 7\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "2 0\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "15 1\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "17 1\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "34 5\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "37 4\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "43 5\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "47 7\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "50 5\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "57 6\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "60 8\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "62 7\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "76 9\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "69 7\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "113 10\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "141 11\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "207 16\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "231 18\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "296 19\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "332 20\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "378 24\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "428 23\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "497 27\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "640 32\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "798 35\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "802 35\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "864 40\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "953 44\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "995 44\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "1000 44\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "1000 0\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "1000 1000\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "2 1000\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "2 0\r\n",
+    "output": "YES"
+  }
+]

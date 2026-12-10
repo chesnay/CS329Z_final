@@ -1,0 +1,278 @@
+[
+  {
+    "input": "3\r\n3 5\r\n2 1\r\n4 2\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "2\r\n6 1\r\n1 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "3\r\n1 5\r\n3 3\r\n2 2\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "6\r\n4 1\r\n4 2\r\n5 3\r\n5 1\r\n5 3\r\n4 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "8\r\n2 4\r\n1 4\r\n1 5\r\n2 6\r\n2 5\r\n2 5\r\n2 4\r\n2 5\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "8\r\n4 1\r\n2 6\r\n4 2\r\n2 5\r\n5 2\r\n3 5\r\n5 2\r\n1 5\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "9\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n1 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "9\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "9\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "9\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "10\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n1 4\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "10\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "10\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "10\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n2 4\r\n6 6\r\n3 2\r\n1 5\r\n5 2\r\n1 5\r\n1 5\r\n3 1\r\n6 5\r\n4 3\r\n1 1\r\n5 1\r\n3 3\r\n2 4\r\n1 5\r\n3 4\r\n5 1\r\n5 5\r\n2 5\r\n2 1\r\n4 3\r\n6 5\r\n1 1\r\n2 1\r\n1 3\r\n1 1\r\n6 4\r\n4 6\r\n6 4\r\n2 1\r\n2 5\r\n6 2\r\n3 4\r\n5 5\r\n1 4\r\n4 6\r\n3 4\r\n1 6\r\n5 1\r\n4 3\r\n3 4\r\n2 2\r\n1 2\r\n2 3\r\n1 3\r\n4 4\r\n5 5\r\n4 5\r\n4 4\r\n3 1\r\n4 5\r\n2 3\r\n2 6\r\n6 5\r\n6 1\r\n6 6\r\n2 3\r\n6 4\r\n3 3\r\n2 5\r\n4 4\r\n3 1\r\n2 4\r\n6 1\r\n3 2\r\n1 3\r\n5 4\r\n6 6\r\n2 5\r\n5 1\r\n1 1\r\n2 5\r\n6 5\r\n3 6\r\n5 6\r\n4 3\r\n3 4\r\n3 4\r\n6 5\r\n5 2\r\n4 2\r\n1 1\r\n3 1\r\n2 6\r\n1 6\r\n1 2\r\n6 1\r\n3 4\r\n1 6\r\n3 1\r\n5 3\r\n1 3\r\n5 6\r\n2 1\r\n6 4\r\n3 1\r\n1 6\r\n6 3\r\n3 3\r\n4 3\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "100\r\n4 1\r\n3 4\r\n4 6\r\n4 5\r\n6 5\r\n5 3\r\n6 2\r\n6 3\r\n5 2\r\n4 5\r\n1 5\r\n5 4\r\n1 4\r\n4 5\r\n4 6\r\n1 6\r\n4 4\r\n5 1\r\n6 4\r\n6 4\r\n4 6\r\n2 3\r\n6 2\r\n4 6\r\n1 4\r\n2 3\r\n4 3\r\n1 3\r\n6 2\r\n3 1\r\n3 4\r\n2 6\r\n4 5\r\n5 4\r\n2 2\r\n2 5\r\n4 1\r\n2 2\r\n3 3\r\n1 4\r\n5 6\r\n6 4\r\n4 2\r\n6 1\r\n5 5\r\n4 1\r\n2 1\r\n6 4\r\n4 4\r\n4 3\r\n5 3\r\n4 5\r\n5 3\r\n3 5\r\n6 3\r\n1 1\r\n3 4\r\n6 3\r\n6 1\r\n5 1\r\n2 4\r\n4 3\r\n2 2\r\n5 5\r\n1 5\r\n5 3\r\n4 6\r\n1 4\r\n6 3\r\n4 3\r\n2 4\r\n3 2\r\n2 4\r\n3 4\r\n6 2\r\n5 6\r\n1 2\r\n1 5\r\n5 5\r\n2 6\r\n5 1\r\n1 6\r\n5 3\r\n3 5\r\n2 6\r\n4 6\r\n6 2\r\n3 1\r\n5 5\r\n6 1\r\n3 6\r\n4 4\r\n1 1\r\n4 6\r\n5 3\r\n4 2\r\n5 1\r\n3 3\r\n2 1\r\n1 4\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n6 3\r\n4 5\r\n4 3\r\n5 4\r\n5 1\r\n6 3\r\n4 2\r\n4 6\r\n3 1\r\n2 4\r\n2 2\r\n4 6\r\n5 3\r\n5 5\r\n4 2\r\n6 2\r\n2 3\r\n4 4\r\n6 4\r\n3 5\r\n2 4\r\n2 2\r\n5 2\r\n3 5\r\n2 4\r\n4 4\r\n3 5\r\n6 5\r\n1 3\r\n1 6\r\n2 2\r\n2 4\r\n3 2\r\n5 4\r\n1 6\r\n3 4\r\n4 1\r\n1 5\r\n1 4\r\n5 3\r\n2 2\r\n4 5\r\n6 3\r\n4 4\r\n1 1\r\n4 1\r\n2 4\r\n4 1\r\n4 5\r\n5 3\r\n1 1\r\n1 6\r\n5 6\r\n6 6\r\n4 2\r\n4 3\r\n3 4\r\n3 6\r\n3 4\r\n6 5\r\n3 4\r\n5 4\r\n5 1\r\n5 3\r\n5 1\r\n1 2\r\n2 6\r\n3 4\r\n6 5\r\n4 3\r\n1 1\r\n5 5\r\n5 1\r\n3 3\r\n5 2\r\n1 3\r\n6 6\r\n5 6\r\n1 4\r\n4 4\r\n1 4\r\n3 6\r\n6 5\r\n3 3\r\n3 6\r\n1 5\r\n1 2\r\n3 6\r\n3 6\r\n4 1\r\n5 2\r\n1 2\r\n5 2\r\n3 3\r\n4 4\r\n4 2\r\n6 2\r\n5 4\r\n6 1\r\n6 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "8\r\n4 1\r\n6 2\r\n4 1\r\n5 3\r\n4 1\r\n5 3\r\n6 2\r\n5 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "5\r\n3 6\r\n3 5\r\n3 5\r\n1 6\r\n3 5\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "4\r\n4 1\r\n2 4\r\n5 3\r\n3 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "6\r\n6 3\r\n5 1\r\n6 3\r\n4 3\r\n4 3\r\n5 2\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "7\r\n3 4\r\n1 4\r\n2 5\r\n1 6\r\n1 6\r\n1 5\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "6\r\n6 2\r\n2 5\r\n5 2\r\n3 6\r\n4 3\r\n1 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "8\r\n6 1\r\n5 3\r\n4 3\r\n4 1\r\n5 1\r\n4 2\r\n4 2\r\n4 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "9\r\n2 5\r\n2 5\r\n1 4\r\n2 6\r\n2 4\r\n2 5\r\n2 6\r\n1 5\r\n2 5\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "4\r\n6 2\r\n2 4\r\n4 2\r\n3 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "9\r\n5 2\r\n4 1\r\n4 1\r\n5 1\r\n6 2\r\n6 1\r\n5 3\r\n6 1\r\n6 2\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "8\r\n2 4\r\n3 6\r\n1 6\r\n1 6\r\n2 4\r\n3 4\r\n3 6\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "6\r\n5 3\r\n3 6\r\n6 2\r\n1 6\r\n5 1\r\n3 5\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "6\r\n5 2\r\n5 1\r\n6 1\r\n5 2\r\n4 2\r\n5 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "5\r\n1 4\r\n2 5\r\n3 4\r\n2 6\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "4\r\n6 2\r\n3 4\r\n5 1\r\n1 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "93\r\n4 3\r\n4 1\r\n4 2\r\n5 2\r\n5 3\r\n6 3\r\n4 3\r\n6 2\r\n6 3\r\n5 1\r\n4 2\r\n4 2\r\n5 1\r\n6 2\r\n6 3\r\n6 1\r\n4 1\r\n6 2\r\n5 3\r\n4 3\r\n4 1\r\n4 2\r\n5 2\r\n6 3\r\n5 2\r\n5 2\r\n6 3\r\n5 1\r\n6 2\r\n5 2\r\n4 1\r\n5 2\r\n5 1\r\n4 1\r\n6 1\r\n5 2\r\n4 3\r\n5 3\r\n5 3\r\n5 1\r\n4 3\r\n4 3\r\n4 2\r\n4 1\r\n6 2\r\n6 1\r\n4 1\r\n5 2\r\n5 2\r\n6 2\r\n5 3\r\n5 1\r\n6 2\r\n5 1\r\n6 3\r\n5 2\r\n6 2\r\n6 2\r\n4 2\r\n5 2\r\n6 1\r\n6 3\r\n6 3\r\n5 1\r\n5 1\r\n4 1\r\n5 1\r\n4 3\r\n5 3\r\n6 3\r\n4 1\r\n4 3\r\n6 1\r\n6 1\r\n4 2\r\n6 2\r\n4 2\r\n5 2\r\n4 1\r\n5 2\r\n4 1\r\n5 1\r\n5 2\r\n5 1\r\n4 1\r\n6 3\r\n6 2\r\n4 3\r\n4 1\r\n5 2\r\n4 3\r\n5 2\r\n5 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "11\r\n1 6\r\n1 6\r\n2 4\r\n2 5\r\n3 4\r\n1 5\r\n1 6\r\n1 5\r\n1 6\r\n2 6\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "70\r\n6 1\r\n3 6\r\n4 3\r\n2 5\r\n5 2\r\n1 4\r\n6 2\r\n1 6\r\n4 3\r\n1 4\r\n5 3\r\n2 4\r\n5 3\r\n1 6\r\n5 1\r\n3 5\r\n4 2\r\n2 4\r\n5 1\r\n3 5\r\n6 2\r\n1 5\r\n4 2\r\n2 5\r\n5 3\r\n1 5\r\n4 2\r\n1 4\r\n5 2\r\n2 6\r\n4 3\r\n1 5\r\n6 2\r\n3 4\r\n4 2\r\n3 5\r\n6 3\r\n3 4\r\n5 1\r\n1 4\r\n4 2\r\n1 4\r\n6 3\r\n2 6\r\n5 2\r\n1 6\r\n6 1\r\n2 6\r\n5 3\r\n1 5\r\n5 1\r\n1 6\r\n4 1\r\n1 5\r\n4 2\r\n2 4\r\n5 1\r\n2 5\r\n6 3\r\n1 4\r\n6 3\r\n3 6\r\n5 1\r\n1 4\r\n5 3\r\n3 5\r\n4 2\r\n3 4\r\n6 2\r\n1 4\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "59\r\n4 1\r\n5 3\r\n6 1\r\n4 2\r\n5 1\r\n4 3\r\n6 1\r\n5 1\r\n4 3\r\n4 3\r\n5 2\r\n5 3\r\n4 1\r\n6 2\r\n5 1\r\n6 3\r\n6 3\r\n5 2\r\n5 2\r\n6 1\r\n4 1\r\n6 1\r\n4 3\r\n5 3\r\n5 3\r\n4 3\r\n4 2\r\n4 2\r\n6 3\r\n6 3\r\n6 1\r\n4 3\r\n5 1\r\n6 2\r\n6 1\r\n4 1\r\n6 1\r\n5 3\r\n4 2\r\n5 1\r\n6 2\r\n6 2\r\n4 3\r\n5 3\r\n4 3\r\n6 3\r\n5 2\r\n5 2\r\n4 3\r\n5 1\r\n5 3\r\n6 1\r\n6 3\r\n6 3\r\n4 3\r\n5 2\r\n5 2\r\n5 2\r\n4 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "42\r\n1 5\r\n1 6\r\n1 6\r\n1 4\r\n2 5\r\n3 6\r\n1 6\r\n3 4\r\n2 5\r\n2 5\r\n2 4\r\n1 4\r\n3 4\r\n2 4\r\n2 6\r\n1 5\r\n3 6\r\n2 6\r\n2 6\r\n3 5\r\n1 4\r\n1 5\r\n2 6\r\n3 6\r\n1 4\r\n3 4\r\n2 4\r\n1 6\r\n3 4\r\n2 4\r\n2 6\r\n1 6\r\n1 4\r\n1 6\r\n1 6\r\n2 4\r\n1 5\r\n1 6\r\n2 5\r\n3 6\r\n3 5\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "78\r\n4 3\r\n3 5\r\n4 3\r\n1 5\r\n5 1\r\n1 5\r\n4 3\r\n1 4\r\n6 3\r\n1 5\r\n4 1\r\n2 4\r\n4 3\r\n2 4\r\n5 1\r\n3 6\r\n4 2\r\n3 6\r\n6 3\r\n3 4\r\n4 3\r\n3 6\r\n5 3\r\n1 5\r\n4 1\r\n2 6\r\n4 2\r\n2 4\r\n4 1\r\n3 5\r\n5 2\r\n3 6\r\n4 3\r\n2 4\r\n6 3\r\n1 6\r\n4 3\r\n3 5\r\n6 3\r\n2 6\r\n4 1\r\n2 4\r\n6 2\r\n1 6\r\n4 2\r\n1 4\r\n4 3\r\n1 4\r\n4 3\r\n2 4\r\n6 2\r\n3 5\r\n6 1\r\n3 6\r\n5 3\r\n1 6\r\n6 1\r\n2 6\r\n4 2\r\n1 5\r\n6 2\r\n2 6\r\n6 3\r\n2 4\r\n4 2\r\n3 5\r\n6 1\r\n2 5\r\n5 3\r\n2 6\r\n5 1\r\n3 6\r\n4 3\r\n3 6\r\n6 3\r\n2 5\r\n6 1\r\n2 6\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "76\r\n4 1\r\n5 2\r\n4 3\r\n5 2\r\n5 3\r\n5 2\r\n6 1\r\n4 2\r\n6 2\r\n5 3\r\n4 2\r\n6 2\r\n4 1\r\n4 2\r\n5 1\r\n5 1\r\n6 2\r\n5 2\r\n5 3\r\n6 3\r\n5 2\r\n4 3\r\n6 3\r\n6 1\r\n4 3\r\n6 2\r\n6 1\r\n4 1\r\n6 1\r\n5 3\r\n4 1\r\n5 3\r\n4 2\r\n5 2\r\n4 3\r\n6 1\r\n6 2\r\n5 2\r\n6 1\r\n5 3\r\n4 3\r\n5 1\r\n5 3\r\n4 3\r\n5 1\r\n5 1\r\n4 1\r\n4 1\r\n4 1\r\n4 3\r\n5 3\r\n6 3\r\n6 3\r\n5 2\r\n6 2\r\n6 3\r\n5 1\r\n6 3\r\n5 3\r\n6 1\r\n5 3\r\n4 1\r\n5 3\r\n6 1\r\n4 2\r\n6 2\r\n4 3\r\n4 1\r\n6 2\r\n4 3\r\n5 3\r\n5 2\r\n5 3\r\n5 1\r\n6 3\r\n5 2\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "84\r\n3 6\r\n3 4\r\n2 5\r\n2 4\r\n1 6\r\n3 4\r\n1 5\r\n1 6\r\n3 5\r\n1 6\r\n2 4\r\n2 6\r\n2 6\r\n2 4\r\n3 5\r\n1 5\r\n3 6\r\n3 6\r\n3 4\r\n3 4\r\n2 6\r\n1 6\r\n1 6\r\n3 5\r\n3 4\r\n1 6\r\n3 4\r\n3 5\r\n2 4\r\n2 5\r\n2 5\r\n3 5\r\n1 6\r\n3 4\r\n2 6\r\n2 6\r\n3 4\r\n3 4\r\n2 5\r\n2 5\r\n2 4\r\n3 4\r\n2 5\r\n3 4\r\n3 4\r\n2 6\r\n2 6\r\n1 6\r\n2 4\r\n1 5\r\n3 4\r\n2 5\r\n2 5\r\n3 4\r\n2 4\r\n2 6\r\n2 6\r\n1 4\r\n3 5\r\n3 5\r\n2 4\r\n2 5\r\n3 4\r\n1 5\r\n1 5\r\n2 6\r\n1 5\r\n3 5\r\n2 4\r\n2 5\r\n3 4\r\n2 6\r\n1 6\r\n2 5\r\n3 5\r\n3 5\r\n3 4\r\n2 5\r\n2 6\r\n3 4\r\n1 6\r\n2 5\r\n2 6\r\n1 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "44\r\n6 1\r\n1 6\r\n5 2\r\n1 4\r\n6 2\r\n2 5\r\n5 3\r\n3 6\r\n5 2\r\n1 6\r\n4 1\r\n2 4\r\n6 1\r\n3 4\r\n6 3\r\n3 6\r\n4 3\r\n2 4\r\n6 1\r\n3 4\r\n6 1\r\n1 6\r\n4 1\r\n3 5\r\n6 1\r\n3 6\r\n4 1\r\n1 4\r\n4 2\r\n2 6\r\n6 1\r\n2 4\r\n6 2\r\n1 4\r\n6 2\r\n2 4\r\n5 2\r\n3 6\r\n6 3\r\n2 6\r\n5 3\r\n3 4\r\n5 3\r\n2 4\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "42\r\n5 3\r\n5 1\r\n5 2\r\n4 1\r\n6 3\r\n6 1\r\n6 2\r\n4 1\r\n4 3\r\n4 1\r\n5 1\r\n5 3\r\n5 1\r\n4 1\r\n4 2\r\n6 1\r\n6 3\r\n5 1\r\n4 1\r\n4 1\r\n6 3\r\n4 3\r\n6 3\r\n5 2\r\n6 1\r\n4 1\r\n5 3\r\n4 3\r\n5 2\r\n6 3\r\n6 1\r\n5 1\r\n4 2\r\n4 3\r\n5 2\r\n5 3\r\n6 3\r\n5 2\r\n5 1\r\n5 3\r\n6 2\r\n6 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "50\r\n3 6\r\n2 6\r\n1 4\r\n1 4\r\n1 4\r\n2 5\r\n3 4\r\n3 5\r\n2 6\r\n1 6\r\n3 5\r\n1 5\r\n2 6\r\n2 4\r\n2 4\r\n3 5\r\n1 6\r\n1 5\r\n1 5\r\n1 4\r\n3 5\r\n1 6\r\n3 5\r\n1 4\r\n1 5\r\n1 4\r\n3 6\r\n1 6\r\n1 4\r\n1 4\r\n1 4\r\n1 5\r\n3 6\r\n1 6\r\n1 6\r\n2 4\r\n1 5\r\n2 6\r\n2 5\r\n3 5\r\n3 6\r\n3 4\r\n2 4\r\n2 6\r\n3 4\r\n2 5\r\n3 6\r\n3 5\r\n2 4\r\n2 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "86\r\n6 3\r\n2 4\r\n6 3\r\n3 5\r\n6 3\r\n1 5\r\n5 2\r\n2 4\r\n4 3\r\n2 6\r\n4 1\r\n2 6\r\n5 2\r\n1 4\r\n5 1\r\n2 4\r\n4 1\r\n1 4\r\n6 2\r\n3 5\r\n4 2\r\n2 4\r\n6 2\r\n1 5\r\n5 3\r\n2 5\r\n5 1\r\n1 6\r\n6 1\r\n1 4\r\n4 3\r\n3 4\r\n5 2\r\n2 4\r\n5 3\r\n2 5\r\n4 3\r\n3 4\r\n4 1\r\n1 5\r\n6 3\r\n3 4\r\n4 3\r\n3 4\r\n4 1\r\n3 4\r\n5 1\r\n1 6\r\n4 2\r\n1 6\r\n5 1\r\n2 4\r\n5 1\r\n3 6\r\n4 1\r\n1 5\r\n5 2\r\n1 4\r\n4 3\r\n2 5\r\n5 1\r\n1 5\r\n6 2\r\n2 6\r\n4 2\r\n2 4\r\n4 1\r\n2 5\r\n5 3\r\n3 4\r\n5 1\r\n3 4\r\n6 3\r\n3 4\r\n4 3\r\n2 6\r\n6 2\r\n2 5\r\n5 2\r\n3 5\r\n4 2\r\n3 6\r\n6 2\r\n3 4\r\n4 2\r\n2 4\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "84\r\n6 1\r\n6 3\r\n6 3\r\n4 1\r\n4 3\r\n4 2\r\n6 3\r\n5 3\r\n6 1\r\n6 3\r\n4 3\r\n5 2\r\n5 3\r\n5 1\r\n6 2\r\n6 2\r\n6 1\r\n4 1\r\n6 3\r\n5 2\r\n4 1\r\n5 3\r\n6 3\r\n4 2\r\n6 2\r\n6 3\r\n4 3\r\n4 1\r\n4 3\r\n5 1\r\n5 1\r\n5 1\r\n4 1\r\n6 1\r\n4 3\r\n6 2\r\n5 1\r\n5 1\r\n6 2\r\n5 2\r\n4 1\r\n6 1\r\n6 1\r\n6 3\r\n6 2\r\n4 3\r\n6 3\r\n6 2\r\n5 2\r\n5 1\r\n4 3\r\n6 2\r\n4 1\r\n6 2\r\n6 1\r\n5 2\r\n5 1\r\n6 2\r\n6 1\r\n5 3\r\n5 2\r\n6 1\r\n6 3\r\n5 2\r\n6 1\r\n6 3\r\n4 3\r\n5 1\r\n6 3\r\n6 1\r\n5 3\r\n4 3\r\n5 2\r\n5 1\r\n6 2\r\n5 3\r\n6 1\r\n5 1\r\n4 1\r\n5 1\r\n5 1\r\n5 2\r\n5 2\r\n5 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "92\r\n1 5\r\n2 4\r\n3 5\r\n1 6\r\n2 5\r\n1 6\r\n3 6\r\n1 6\r\n2 4\r\n3 4\r\n3 4\r\n3 6\r\n1 5\r\n2 5\r\n1 5\r\n1 5\r\n2 6\r\n2 4\r\n3 6\r\n1 4\r\n1 6\r\n2 6\r\n3 4\r\n2 6\r\n2 6\r\n1 4\r\n3 5\r\n2 5\r\n2 6\r\n1 5\r\n1 4\r\n1 5\r\n3 6\r\n3 5\r\n2 5\r\n1 5\r\n3 5\r\n3 6\r\n2 6\r\n2 6\r\n1 5\r\n3 4\r\n2 4\r\n3 6\r\n2 5\r\n1 5\r\n2 4\r\n1 4\r\n2 6\r\n2 6\r\n2 6\r\n1 5\r\n3 6\r\n3 6\r\n2 5\r\n1 4\r\n2 4\r\n3 4\r\n1 5\r\n2 5\r\n2 4\r\n2 5\r\n3 5\r\n3 4\r\n3 6\r\n2 6\r\n3 5\r\n1 4\r\n3 4\r\n1 6\r\n3 6\r\n2 6\r\n1 4\r\n3 6\r\n3 6\r\n2 5\r\n2 6\r\n1 6\r\n2 6\r\n3 5\r\n2 5\r\n3 6\r\n2 5\r\n2 6\r\n1 5\r\n2 4\r\n1 4\r\n2 4\r\n1 5\r\n2 5\r\n2 5\r\n2 6\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "20\r\n5 1\r\n1 4\r\n4 3\r\n1 5\r\n4 2\r\n3 6\r\n6 2\r\n1 6\r\n4 1\r\n1 4\r\n5 2\r\n3 4\r\n5 1\r\n1 6\r\n5 1\r\n2 6\r\n6 3\r\n2 5\r\n6 2\r\n2 4\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "100\r\n4 3\r\n4 3\r\n4 2\r\n4 3\r\n4 1\r\n4 3\r\n5 2\r\n5 2\r\n6 2\r\n4 2\r\n5 1\r\n4 2\r\n5 2\r\n6 1\r\n4 1\r\n6 3\r\n5 3\r\n5 1\r\n5 1\r\n5 1\r\n5 3\r\n6 1\r\n6 1\r\n4 1\r\n5 2\r\n5 2\r\n6 1\r\n6 3\r\n4 2\r\n4 1\r\n5 3\r\n4 1\r\n5 3\r\n5 1\r\n6 3\r\n6 3\r\n6 1\r\n5 2\r\n5 3\r\n5 3\r\n6 1\r\n4 1\r\n6 2\r\n6 1\r\n6 2\r\n6 3\r\n4 3\r\n4 3\r\n6 3\r\n4 2\r\n4 2\r\n5 3\r\n5 2\r\n5 2\r\n4 3\r\n5 3\r\n5 2\r\n4 2\r\n5 1\r\n4 2\r\n5 1\r\n5 3\r\n6 3\r\n5 3\r\n5 3\r\n4 2\r\n4 1\r\n4 2\r\n4 3\r\n6 3\r\n4 3\r\n6 2\r\n6 1\r\n5 3\r\n5 2\r\n4 1\r\n6 1\r\n5 2\r\n6 2\r\n4 2\r\n6 3\r\n4 3\r\n5 1\r\n6 3\r\n5 2\r\n4 3\r\n5 3\r\n5 3\r\n4 3\r\n6 3\r\n4 3\r\n4 1\r\n5 1\r\n6 2\r\n6 3\r\n5 3\r\n6 1\r\n6 3\r\n5 3\r\n6 1\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n1 5\r\n1 4\r\n1 5\r\n2 4\r\n2 6\r\n3 6\r\n3 5\r\n1 5\r\n2 5\r\n3 6\r\n3 5\r\n1 6\r\n1 4\r\n1 5\r\n1 6\r\n2 6\r\n1 5\r\n3 5\r\n3 4\r\n2 6\r\n2 6\r\n2 5\r\n3 4\r\n1 6\r\n1 4\r\n2 4\r\n1 5\r\n1 6\r\n3 5\r\n1 6\r\n2 6\r\n3 5\r\n1 6\r\n3 4\r\n3 5\r\n1 6\r\n3 6\r\n2 4\r\n2 4\r\n3 5\r\n2 6\r\n1 5\r\n3 5\r\n3 6\r\n2 4\r\n2 4\r\n2 6\r\n3 4\r\n3 4\r\n1 5\r\n1 4\r\n2 5\r\n3 4\r\n1 4\r\n2 6\r\n2 5\r\n2 4\r\n2 4\r\n2 5\r\n1 5\r\n1 6\r\n1 5\r\n1 5\r\n1 5\r\n1 6\r\n3 4\r\n2 4\r\n3 5\r\n3 5\r\n1 6\r\n3 5\r\n1 5\r\n1 6\r\n3 6\r\n3 4\r\n1 5\r\n3 5\r\n3 6\r\n1 4\r\n3 6\r\n1 5\r\n3 5\r\n3 6\r\n3 5\r\n1 4\r\n3 4\r\n2 4\r\n2 4\r\n2 5\r\n3 6\r\n3 5\r\n1 5\r\n2 4\r\n1 4\r\n3 4\r\n1 5\r\n3 4\r\n3 6\r\n3 5\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "100\r\n4 3\r\n3 4\r\n5 1\r\n2 5\r\n5 3\r\n1 5\r\n6 3\r\n2 4\r\n5 2\r\n2 6\r\n5 2\r\n1 5\r\n6 3\r\n1 5\r\n6 3\r\n3 4\r\n5 2\r\n1 5\r\n6 1\r\n1 5\r\n4 2\r\n3 5\r\n6 3\r\n2 6\r\n6 3\r\n1 4\r\n6 2\r\n3 4\r\n4 1\r\n3 6\r\n5 1\r\n2 4\r\n5 1\r\n3 4\r\n6 2\r\n3 5\r\n4 1\r\n2 6\r\n4 3\r\n2 6\r\n5 2\r\n3 6\r\n6 2\r\n3 5\r\n4 3\r\n1 5\r\n5 3\r\n3 6\r\n4 2\r\n3 4\r\n6 1\r\n3 4\r\n5 2\r\n2 6\r\n5 2\r\n2 4\r\n6 2\r\n3 6\r\n4 3\r\n2 4\r\n4 3\r\n2 6\r\n4 2\r\n3 4\r\n6 3\r\n2 4\r\n6 3\r\n3 5\r\n5 2\r\n1 5\r\n6 3\r\n3 6\r\n4 3\r\n1 4\r\n5 2\r\n1 6\r\n4 1\r\n2 5\r\n4 1\r\n2 4\r\n4 2\r\n2 5\r\n6 1\r\n2 4\r\n6 3\r\n1 5\r\n4 3\r\n2 6\r\n6 3\r\n2 6\r\n5 3\r\n1 5\r\n4 1\r\n1 5\r\n6 2\r\n2 5\r\n5 1\r\n3 6\r\n4 3\r\n3 4\r\n",
+    "output": "Friendship is magic!^^"
+  },
+  {
+    "input": "99\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n1 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "99\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "99\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "99\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n2 1\r\n2 1\r\n2 1\r\n1 4\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "100\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n1 2\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n6 1\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "100\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n2 1\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n1 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "84\r\n6 2\r\n1 5\r\n6 2\r\n2 3\r\n5 5\r\n1 2\r\n3 4\r\n3 4\r\n6 5\r\n6 4\r\n2 5\r\n4 1\r\n1 2\r\n1 1\r\n1 4\r\n2 5\r\n5 6\r\n6 3\r\n2 4\r\n5 5\r\n2 6\r\n3 4\r\n5 1\r\n3 3\r\n5 5\r\n4 6\r\n4 6\r\n2 4\r\n4 1\r\n5 2\r\n2 2\r\n3 6\r\n3 3\r\n4 6\r\n1 1\r\n2 4\r\n6 5\r\n5 2\r\n6 5\r\n5 5\r\n2 5\r\n6 4\r\n1 1\r\n6 2\r\n3 6\r\n6 5\r\n4 4\r\n1 5\r\n5 6\r\n4 4\r\n3 5\r\n6 1\r\n3 4\r\n1 5\r\n4 6\r\n4 6\r\n4 1\r\n3 6\r\n6 2\r\n1 1\r\n4 5\r\n5 4\r\n5 3\r\n3 4\r\n6 4\r\n1 1\r\n5 2\r\n6 5\r\n6 1\r\n2 2\r\n2 4\r\n3 3\r\n4 6\r\n1 3\r\n6 6\r\n5 2\r\n1 6\r\n6 2\r\n6 6\r\n4 1\r\n3 6\r\n6 4\r\n2 3\r\n3 4\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "70\r\n3 4\r\n2 3\r\n2 3\r\n6 5\r\n6 6\r\n4 3\r\n2 3\r\n3 1\r\n3 5\r\n5 6\r\n1 6\r\n2 5\r\n5 3\r\n2 5\r\n4 6\r\n5 1\r\n6 1\r\n3 1\r\n3 3\r\n5 3\r\n2 1\r\n3 3\r\n6 4\r\n6 3\r\n4 3\r\n4 5\r\n3 5\r\n5 5\r\n5 2\r\n1 6\r\n3 4\r\n5 2\r\n2 4\r\n1 6\r\n4 3\r\n4 3\r\n6 2\r\n1 3\r\n1 5\r\n6 1\r\n3 1\r\n1 1\r\n1 3\r\n2 2\r\n3 2\r\n6 4\r\n1 1\r\n4 4\r\n3 1\r\n4 5\r\n4 2\r\n6 3\r\n4 4\r\n3 2\r\n1 2\r\n2 6\r\n3 3\r\n1 5\r\n1 1\r\n6 5\r\n2 2\r\n3 1\r\n5 4\r\n5 2\r\n6 4\r\n6 3\r\n6 6\r\n6 3\r\n3 3\r\n5 4\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "56\r\n6 4\r\n3 4\r\n6 1\r\n3 3\r\n1 4\r\n2 3\r\n1 5\r\n2 5\r\n1 5\r\n5 5\r\n2 3\r\n1 1\r\n3 2\r\n3 5\r\n4 6\r\n4 4\r\n5 2\r\n4 3\r\n3 1\r\n3 6\r\n2 3\r\n3 4\r\n5 6\r\n5 2\r\n5 6\r\n1 5\r\n1 5\r\n4 1\r\n6 3\r\n2 2\r\n2 1\r\n5 5\r\n2 1\r\n4 1\r\n5 4\r\n2 5\r\n4 1\r\n6 2\r\n3 4\r\n4 2\r\n6 4\r\n5 4\r\n4 2\r\n4 3\r\n6 2\r\n6 2\r\n3 1\r\n1 4\r\n3 6\r\n5 1\r\n5 5\r\n3 6\r\n6 4\r\n2 3\r\n6 5\r\n3 3\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "94\r\n2 4\r\n6 4\r\n1 6\r\n1 4\r\n5 1\r\n3 3\r\n4 3\r\n6 1\r\n6 5\r\n3 2\r\n2 3\r\n5 1\r\n5 3\r\n1 2\r\n4 3\r\n3 2\r\n2 3\r\n4 6\r\n1 3\r\n6 3\r\n1 1\r\n3 2\r\n4 3\r\n1 5\r\n4 6\r\n3 2\r\n6 3\r\n1 6\r\n1 1\r\n1 2\r\n3 5\r\n1 3\r\n3 5\r\n4 4\r\n4 2\r\n1 4\r\n4 5\r\n1 3\r\n1 2\r\n1 1\r\n5 4\r\n5 5\r\n6 1\r\n2 1\r\n2 6\r\n6 6\r\n4 2\r\n3 6\r\n1 6\r\n6 6\r\n1 5\r\n3 2\r\n1 2\r\n4 4\r\n6 4\r\n4 1\r\n1 5\r\n3 3\r\n1 3\r\n3 4\r\n4 4\r\n1 1\r\n2 5\r\n4 5\r\n3 1\r\n3 1\r\n3 6\r\n3 2\r\n1 4\r\n1 6\r\n6 3\r\n2 4\r\n1 1\r\n2 2\r\n2 2\r\n2 1\r\n5 4\r\n1 2\r\n6 6\r\n2 2\r\n3 3\r\n6 3\r\n6 3\r\n1 6\r\n2 3\r\n2 4\r\n2 3\r\n6 6\r\n2 6\r\n6 3\r\n3 5\r\n1 4\r\n1 1\r\n3 5\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "81\r\n4 2\r\n1 2\r\n2 3\r\n4 5\r\n6 2\r\n1 6\r\n3 6\r\n3 4\r\n4 6\r\n4 4\r\n3 5\r\n4 6\r\n3 6\r\n3 5\r\n3 1\r\n1 3\r\n5 3\r\n3 4\r\n1 1\r\n4 1\r\n1 2\r\n6 1\r\n1 3\r\n6 5\r\n4 5\r\n4 2\r\n4 5\r\n6 2\r\n1 2\r\n2 6\r\n5 2\r\n1 5\r\n2 4\r\n4 3\r\n5 4\r\n1 2\r\n5 3\r\n2 6\r\n6 4\r\n1 1\r\n1 3\r\n3 1\r\n3 1\r\n6 5\r\n5 5\r\n6 1\r\n6 6\r\n5 2\r\n1 3\r\n1 4\r\n2 3\r\n5 5\r\n3 1\r\n3 1\r\n4 4\r\n1 6\r\n6 4\r\n2 2\r\n4 6\r\n4 4\r\n2 6\r\n2 4\r\n2 4\r\n4 1\r\n1 6\r\n1 4\r\n1 3\r\n6 5\r\n5 1\r\n1 3\r\n5 1\r\n1 4\r\n3 5\r\n2 6\r\n1 3\r\n5 6\r\n3 5\r\n4 4\r\n5 5\r\n5 6\r\n4 3\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "67\r\n6 5\r\n3 6\r\n1 6\r\n5 3\r\n5 4\r\n5 1\r\n1 6\r\n1 1\r\n3 2\r\n4 4\r\n3 1\r\n4 1\r\n1 5\r\n5 3\r\n3 3\r\n6 4\r\n2 4\r\n2 2\r\n4 3\r\n1 4\r\n1 4\r\n6 1\r\n1 2\r\n2 2\r\n5 1\r\n6 2\r\n3 5\r\n5 5\r\n2 2\r\n6 5\r\n6 2\r\n4 4\r\n3 1\r\n4 2\r\n6 6\r\n6 4\r\n5 1\r\n2 2\r\n4 5\r\n5 5\r\n4 6\r\n1 5\r\n6 3\r\n4 4\r\n1 5\r\n6 4\r\n3 6\r\n3 4\r\n1 6\r\n2 4\r\n2 1\r\n2 5\r\n6 5\r\n6 4\r\n4 1\r\n3 2\r\n1 2\r\n5 1\r\n5 6\r\n1 5\r\n3 5\r\n3 1\r\n5 3\r\n3 2\r\n5 1\r\n4 6\r\n6 6\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "55\r\n6 6\r\n6 5\r\n2 2\r\n2 2\r\n6 4\r\n5 5\r\n6 5\r\n5 3\r\n1 3\r\n2 2\r\n5 6\r\n3 3\r\n3 3\r\n6 5\r\n3 5\r\n5 5\r\n1 2\r\n1 1\r\n4 6\r\n1 2\r\n5 5\r\n6 2\r\n6 3\r\n1 2\r\n5 1\r\n1 3\r\n3 3\r\n4 4\r\n2 5\r\n1 1\r\n5 3\r\n4 3\r\n2 2\r\n4 5\r\n5 6\r\n4 5\r\n6 3\r\n1 6\r\n6 4\r\n3 6\r\n1 6\r\n5 2\r\n6 3\r\n2 3\r\n5 5\r\n4 3\r\n3 1\r\n4 2\r\n1 1\r\n2 5\r\n5 3\r\n2 2\r\n6 3\r\n4 5\r\n2 2\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "92\r\n2 3\r\n1 3\r\n2 6\r\n5 1\r\n5 5\r\n3 2\r\n5 6\r\n2 5\r\n3 1\r\n3 6\r\n4 5\r\n2 5\r\n1 2\r\n2 3\r\n6 5\r\n3 6\r\n4 4\r\n6 2\r\n4 5\r\n4 4\r\n5 1\r\n6 1\r\n3 4\r\n3 5\r\n6 6\r\n3 2\r\n6 4\r\n2 2\r\n3 5\r\n6 4\r\n6 3\r\n6 6\r\n3 4\r\n3 3\r\n6 1\r\n5 4\r\n6 2\r\n2 6\r\n5 6\r\n1 4\r\n4 6\r\n6 3\r\n3 1\r\n4 1\r\n6 6\r\n3 5\r\n6 3\r\n6 1\r\n1 6\r\n3 2\r\n6 6\r\n4 3\r\n3 4\r\n1 3\r\n3 5\r\n5 3\r\n6 5\r\n4 3\r\n5 5\r\n4 1\r\n1 5\r\n6 4\r\n2 3\r\n2 3\r\n1 5\r\n1 2\r\n5 2\r\n4 3\r\n3 6\r\n5 5\r\n5 4\r\n1 4\r\n3 3\r\n1 6\r\n5 6\r\n5 4\r\n5 3\r\n1 1\r\n6 2\r\n5 5\r\n2 5\r\n4 3\r\n6 6\r\n5 1\r\n1 1\r\n4 6\r\n4 6\r\n3 1\r\n6 4\r\n2 4\r\n2 2\r\n2 1\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "79\r\n5 3\r\n4 6\r\n3 6\r\n2 1\r\n5 2\r\n2 3\r\n4 4\r\n6 2\r\n2 5\r\n1 6\r\n6 6\r\n2 6\r\n3 3\r\n4 5\r\n6 2\r\n2 1\r\n1 5\r\n5 1\r\n2 1\r\n2 6\r\n5 3\r\n6 2\r\n2 6\r\n2 3\r\n1 5\r\n4 4\r\n6 3\r\n5 2\r\n3 2\r\n1 3\r\n1 3\r\n6 3\r\n2 6\r\n3 6\r\n5 3\r\n4 5\r\n6 1\r\n3 5\r\n3 5\r\n6 5\r\n1 5\r\n4 2\r\n6 2\r\n2 3\r\n4 6\r\n3 6\r\n2 5\r\n4 4\r\n1 1\r\n4 6\r\n2 6\r\n6 4\r\n3 2\r\n4 1\r\n1 2\r\n6 4\r\n5 6\r\n1 4\r\n2 2\r\n5 4\r\n3 2\r\n1 2\r\n2 4\r\n2 5\r\n2 1\r\n3 6\r\n3 3\r\n1 1\r\n2 2\r\n4 4\r\n4 5\r\n3 3\r\n5 3\r\n6 2\r\n4 5\r\n6 5\r\n2 5\r\n5 6\r\n2 2\r\n",
+    "output": "Chris"
+  },
+  {
+    "input": "65\r\n1 1\r\n5 1\r\n2 2\r\n5 4\r\n4 5\r\n2 5\r\n3 2\r\n5 6\r\n6 3\r\n1 1\r\n6 1\r\n1 5\r\n1 1\r\n5 2\r\n6 4\r\n1 6\r\n1 1\r\n4 3\r\n2 3\r\n5 6\r\n4 4\r\n6 2\r\n1 3\r\n4 3\r\n1 3\r\n6 3\r\n3 5\r\n4 2\r\n4 1\r\n6 1\r\n3 2\r\n2 6\r\n3 2\r\n3 5\r\n6 3\r\n4 3\r\n1 5\r\n2 6\r\n1 3\r\n4 1\r\n4 1\r\n2 5\r\n2 5\r\n6 2\r\n5 3\r\n3 1\r\n3 3\r\n5 1\r\n2 4\r\n5 3\r\n3 3\r\n1 1\r\n6 3\r\n3 3\r\n5 1\r\n1 6\r\n4 5\r\n6 6\r\n5 5\r\n2 5\r\n4 1\r\n2 2\r\n1 4\r\n1 6\r\n6 5\r\n",
+    "output": "Mishka"
+  },
+  {
+    "input": "1\r\n1 1\r\n",
+    "output": "Friendship is magic!^^"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "split": "dev",
+  "seed": 20261130,
+  "quota": 2,
+  "rule": {
+    "eligible_verdicts": [
+      "CHALLENGED",
+      "MEMORY_LIMIT_EXCEEDED",
+      "RUNTIME_ERROR",
+      "TIME_LIMIT_EXCEEDED",
+      "WRONG_ANSWER"
+    ],
+    "min_nonempty_lines": 3,
+    "near_duplicate_similarity": 0.9,
+    "checks": "two Harbor runs (nop agent, network none); kept if both fail with the same kind",
+    "excluded_seen_test_starters": 0,
+    "junk_rules": "notebook pasted as code; filler (one code line is more than half the code)",
+    "attempt_label": {
+      "model": "openrouter/openai/gpt-oss-120b",
+      "temperature": 0.0,
+      "prompt": "Problem: {title}\n\nStatement:\n{statement}\n\nInput:\n{input_format}\n\nOutput:\n{output_format}\n\nSubmitted Python program:\n<program>\n{source}\n</program>\n\nClassify the program:\n- \"genuine\": an attempt to solve THIS problem: it reads input in this problem's format and tries to produce this problem's output, even if the formula, idea, or approach is wrong, incomplete, or inefficient. A wrong formula is still \"genuine\".\n- \"different_problem\": the program was written for another problem: it reads input that does not match this problem's input format, or clearly solves a different task.\n- \"not_an_attempt\": not a real attempt, for example only printing a fixed answer without using the input.\n\nReply as JSON with \"verdict\" (one of the three values) and \"reason\" (one sentence)."
+    }
+  },
+  "junk_submissions_excluded": {
+    "notebook": 8,
+    "filler": 3
+  },
+  "attempt_labels": {
+    "genuine": 224,
+    "different_problem": 17,
+    "not_an_attempt": 4
+  },
+  "attempt_label_cost_usd": 0.0168,
+  "problems": 123,
+  "starters_kept": 245,
+  "problems_short": {
+    "546/C": 1
+  },
+  "problems_without_candidates": [],
+  "rejected": {
+    "passes": 4
+  },
+  "near_duplicates_skipped": 1,
+  "failure_kinds": {
+    "wrong_answer": 181,
+    "runtime_error": 45,
+    "timeout": 19
+  },
+  "harbor_jobs": [
+    "starters_dev_r01",
+    "starters_dev_r02"
+  ],
+  "harbor_seconds": 1511.3,
+  "work_dir": "outputs/starter_selection/20261130-145237",
+  "hardened_reverification": {
+    "split": "dev",
+    "starters": 245,
+    "status": {
+      "agrees": 245
+    },
+    "seconds": 1045.1,
+    "work_dir": "outputs/starter_reverify/20261130-180922"
+  }
+}

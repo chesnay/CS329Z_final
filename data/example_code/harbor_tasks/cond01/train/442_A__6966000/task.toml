@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/442_A__6966000"
+description = "Repair Codeforces 442/A starting from submission 6966000"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "bitmasks", "brute force", "implementation"]
+
+[metadata]
+difficulty = 1700
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "442/A"
+faulty_submission_id = "6966000"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 324.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

@@ -1,0 +1,330 @@
+[
+  {
+    "input": "01.01.98\r\n01.01.80\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20.10.20\r\n10.02.30\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "28.02.74\r\n28.02.64\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "05.05.25\r\n06.02.71\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "19.11.54\r\n29.11.53\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "01.06.84\r\n24.04.87\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30.06.43\r\n14.09.27\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "09.05.55\r\n25.09.42\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "14.05.21\r\n02.01.88\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "27.12.51\r\n26.06.22\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "12.10.81\r\n18.11.04\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26.04.11\r\n11.07.38\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "17.01.94\r\n17.03.58\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "15.01.93\r\n23.04.97\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "14.04.92\r\n27.05.35\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "13.08.91\r\n01.05.26\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "14.08.89\r\n05.06.65\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "13.11.88\r\n09.07.03\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "12.11.87\r\n14.08.42\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "11.03.86\r\n20.08.81\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "10.02.37\r\n25.09.71\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "11.06.36\r\n24.01.25\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "02.05.90\r\n08.03.50\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "15.01.15\r\n01.08.58\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "31.10.41\r\n27.12.13\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "14.06.18\r\n21.04.20\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "15.12.62\r\n17.12.21\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "13.03.69\r\n09.01.83\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26.11.46\r\n03.05.90\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "11.12.72\r\n29.06.97\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "25.08.49\r\n22.10.05\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "08.04.74\r\n18.03.60\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "03.11.79\r\n10.09.61\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "29.03.20\r\n12.01.09\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "13.09.67\r\n07.09.48\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "23.05.53\r\n31.10.34\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "08.07.20\r\n27.01.01\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "10.05.64\r\n10.05.45\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "19.09.93\r\n17.05.74\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "14.06.61\r\n01.11.42\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "29.02.80\r\n29.02.60\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "21.02.59\r\n24.04.40\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "05.04.99\r\n19.08.80\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "02.06.59\r\n30.01.40\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "23.09.93\r\n12.11.74\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "09.08.65\r\n21.06.46\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "29.09.35\r\n21.07.17\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "30.06.58\r\n21.05.39\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "06.08.91\r\n05.12.73\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "08.07.88\r\n15.01.69\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "07.10.55\r\n13.05.36\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "22.03.79\r\n04.03.61\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "30.06.76\r\n03.10.57\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "03.03.70\r\n18.01.51\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "08.07.79\r\n25.08.60\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.09.92\r\n10.05.74\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "05.04.73\r\n28.09.54\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "30.08.83\r\n13.04.65\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "08.04.64\r\n27.01.45\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "10.11.95\r\n09.04.77\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "19.11.36\r\n17.02.21\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "28.02.20\r\n11.01.29\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.01.35\r\n16.02.29\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.01.47\r\n28.02.29\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "06.08.34\r\n16.02.29\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "30.09.46\r\n24.02.29\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.03.19\r\n01.02.29\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30.08.32\r\n02.02.29\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30.10.46\r\n25.02.29\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "06.03.20\r\n06.02.03\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.05.19\r\n08.01.04\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "31.05.19\r\n12.01.04\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "31.03.50\r\n02.11.32\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "03.12.98\r\n11.12.80\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "04.02.19\r\n01.03.02\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.05.21\r\n03.11.04\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "31.05.20\r\n02.12.04\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "31.03.36\r\n10.11.31\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "01.05.19\r\n03.01.28\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "30.12.68\r\n31.12.50\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30.08.55\r\n31.08.37\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30.08.41\r\n23.08.31\r\n",
+    "output": "NO\r\n"
+  }
+]

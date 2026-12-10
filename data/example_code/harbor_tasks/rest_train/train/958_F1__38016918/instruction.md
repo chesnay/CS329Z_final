@@ -1,0 +1,36 @@
+# 958/F1: Lightsabers (easy)
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 38016918 as WRONG_ANSWER. It passed 60 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+There is unrest in the Galactic Senate. Several thousand solar systems have declared their intentions to leave the Republic. Master Heidi needs to select the Jedi Knights who will go on peacekeeping missions throughout the galaxy. It is well-known that the success of any peacekeeping mission depends on the colors of the lightsabers of the Jedi who will go on that mission.
+
+Heidi has n Jedi Knights standing in front of her, each one with a lightsaber of one of m possible colors. She knows that for the mission to be the most effective, she needs to select some contiguous interval of knights such that there are exactly k1 knights with lightsabers of the first color, k2 knights with lightsabers of the second color, ..., km knights with lightsabers of the m-th color. Help her find out if this is possible.
+
+## Input
+
+The first line of the input contains n (1 ≤ n ≤ 100) and m (1 ≤ m ≤ n). The second line contains n integers in the range {1, 2, ..., m} representing colors of the lightsabers of the subsequent Jedi Knights. The third line contains m integers k1, k2, ..., km (with $$1 \leq \sum_{i=1}^{m} k_i \leq n$$) – the desired counts of lightsabers of each color from 1 to m.
+
+## Output
+
+Output YES if an interval with prescribed color counts exists, or output NO if there is none.
+
+
+## Samples
+
+Sample 1 input:
+5 2
+1 1 2 2 1
+1 2
+
+Sample 1 output:
+YES
+
+## Teacher feedback
+
+try again

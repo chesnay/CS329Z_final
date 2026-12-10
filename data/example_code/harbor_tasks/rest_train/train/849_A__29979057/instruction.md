@@ -1,0 +1,72 @@
+# 849/A: Odds and Ends
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 29979057 as WRONG_ANSWER. It passed 23 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+Where do odds begin, and where do they end? Where does hope emerge, and will they ever break?
+
+Given an integer sequence a1, a2, ..., an of length n. Decide whether it is possible to divide it into an odd number of non-empty subsegments, the each of which has an odd length and begins and ends with odd numbers.
+
+A subsegment is a contiguous slice of the whole sequence. For example, {3, 4, 5} and {1} are subsegments of sequence {1, 2, 3, 4, 5, 6}, while {1, 2, 4} and {7} are not.
+
+## Input
+
+The first line of input contains a non-negative integer n (1 ≤ n ≤ 100) — the length of the sequence.
+
+The second line contains n space-separated non-negative integers a1, a2, ..., an (0 ≤ ai ≤ 100) — the elements of the sequence.
+
+## Output
+
+Output "Yes" if it's possible to fulfill the requirements, and "No" otherwise.
+
+You can output each letter in any case (upper or lower).
+
+
+## Note
+
+In the first example, divide the sequence into 1 subsegment: {1, 3, 5} and the requirements will be met.
+
+In the second example, divide the sequence into 3 subsegments: {1, 0, 1}, {5}, {1}.
+
+In the third example, one of the subsegments must start with 4 which is an even number, thus the requirements cannot be met.
+
+In the fourth example, the sequence can be divided into 2 subsegments: {3, 9, 9}, {3}, but this is not a valid solution because 2 is an even number.
+
+## Samples
+
+Sample 1 input:
+3
+1 3 5
+
+Sample 1 output:
+Yes
+
+Sample 2 input:
+5
+1 0 1 5 1
+
+Sample 2 output:
+Yes
+
+Sample 3 input:
+3
+4 3 1
+
+Sample 3 output:
+No
+
+Sample 4 input:
+4
+3 9 9 3
+
+Sample 4 output:
+No
+
+## Teacher feedback
+
+try again

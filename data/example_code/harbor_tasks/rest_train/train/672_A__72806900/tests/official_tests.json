@@ -1,0 +1,150 @@
+[
+  {
+    "input": "3\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "11\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "12\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "13\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "29\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "30\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "1000\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "999\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "100\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "123\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "8\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "157\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "289\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "179\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "942\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "879\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "394\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "423\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "952\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "121\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "613\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "945\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "270\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "781\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "453\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "171\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "643\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "570\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "750\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "500\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "108\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "500\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "189\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "491\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "191\r\n",
+    "output": "0\r\n"
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "status": "exploratory (declared 2026-12-03 before the run, after primary results were known)",
+  "runs": [
+    "outputs/runs/test_tier1",
+    "outputs/runs/test_tier3_pool_b"
+  ],
+  "pool_b_manifest_pool": "b",
+  "conditions": {
+    "A1-1": {
+      "episodes": 509,
+      "solved_within_r": 0.8290766208251473,
+      "mean_rounds": 2.6483300589390963,
+      "solved_by_round": [
+        0.3948919449901768,
+        0.6070726915520629,
+        0.7170923379174853,
+        0.8035363457760314,
+        0.8290766208251473
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.3948919449901768
+        },
+        {
+          "round": 2,
+          "at_risk": 308,
+          "success": 0.35064935064935066
+        },
+        {
+          "round": 3,
+          "at_risk": 200,
+          "success": 0.28
+        },
+        {
+          "round": 4,
+          "at_risk": 144,
+          "success": 0.3055555555555556
+        },
+        {
+          "round": 5,
+          "at_risk": 100,
+          "success": 0.13
+        }
+      ]
+    },
+    "A1-2(a)": {
+      "episodes": 509,
+      "solved_within_r": 0.8526522593320236,
+      "mean_rounds": 2.538310412573674,
+      "solved_by_round": [
+        0.4086444007858546,
+        0.6483300589390962,
+        0.7387033398821218,
+        0.8133595284872298,
+        0.8526522593320236
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.4086444007858546
+        },
+        {
+          "round": 2,
+          "at_risk": 301,
+          "success": 0.4053156146179402
+        },
+        {
+          "round": 3,
+          "at_risk": 179,
+          "success": 0.2569832402234637
+        },
+        {
+          "round": 4,
+          "at_risk": 133,
+          "success": 0.2857142857142857
+        },
+        {
+          "round": 5,
+          "at_risk": 95,
+          "success": 0.21052631578947367
+        }
+      ]
+    },
+    "A1-2(b)": {
+      "episodes": 509,
+      "solved_within_r": 0.8585461689587426,
+      "mean_rounds": 2.5284872298624754,
+      "solved_by_round": [
+        0.41846758349705304,
+        0.6227897838899804,
+        0.756385068762279,
+        0.8153241650294696,
+        0.8585461689587426
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.41846758349705304
+        },
+        {
+          "round": 2,
+          "at_risk": 296,
+          "success": 0.35135135135135137
+        },
+        {
+          "round": 3,
+          "at_risk": 192,
+          "success": 0.3541666666666667
+        },
+        {
+          "round": 4,
+          "at_risk": 124,
+          "success": 0.24193548387096775
+        },
+        {
+          "round": 5,
+          "at_risk": 94,
+          "success": 0.23404255319148937
+        }
+      ],
+      "cost_usd": 10.9945
+    }
+  },
+  "A1-2(b)_minus_A1-1": {
+    "solved": {
+      "difference": 0.029469548133595286,
+      "low": 0.0,
+      "high": 0.05917159763313609,
+      "p": 0.062,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.47464115794449435,
+      "discordant": {
+        "left_only": 28,
+        "right_only": 43
+      }
+    },
+    "rounds": {
+      "difference": -0.11984282907662082,
+      "low": -0.2587548638132296,
+      "high": 0.017475728155339806,
+      "p": 0.092,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.6067002603160853
+    }
+  },
+  "A1-2(b)_minus_A1-2(a)": {
+    "solved": {
+      "difference": 0.005893909626719057,
+      "low": -0.023952095808383235,
+      "high": 0.036893203883495145,
+      "p": 0.758,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.43565491218925084,
+      "discordant": {
+        "left_only": 34,
+        "right_only": 37
+      }
+    },
+    "rounds": {
+      "difference": -0.009823182711198428,
+      "low": -0.14087301587301587,
+      "high": 0.11287128712871287,
+      "p": 0.891,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.6338957336260713
+    }
+  }
+}

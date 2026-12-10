@@ -1,0 +1,258 @@
+{
+  "split": "test",
+  "seed": 20261130,
+  "quota": 5,
+  "rule": {
+    "eligible_verdicts": [
+      "CHALLENGED",
+      "MEMORY_LIMIT_EXCEEDED",
+      "RUNTIME_ERROR",
+      "TIME_LIMIT_EXCEEDED",
+      "WRONG_ANSWER"
+    ],
+    "min_nonempty_lines": 3,
+    "near_duplicate_similarity": 0.9,
+    "checks": "two Harbor runs (nop agent, network none); kept if both fail with the same kind",
+    "excluded_seen_test_starters": 106,
+    "junk_rules": "notebook pasted as code; filler (one code line is more than half the code)",
+    "attempt_label": {
+      "model": "openrouter/openai/gpt-oss-120b",
+      "temperature": 0.0,
+      "prompt": "Problem: {title}\n\nStatement:\n{statement}\n\nInput:\n{input_format}\n\nOutput:\n{output_format}\n\nSubmitted Python program:\n<program>\n{source}\n</program>\n\nClassify the program:\n- \"genuine\": an attempt to solve THIS problem: it reads input in this problem's format and tries to produce this problem's output, even if the formula, idea, or approach is wrong, incomplete, or inefficient. A wrong formula is still \"genuine\".\n- \"different_problem\": the program was written for another problem: it reads input that does not match this problem's input format, or clearly solves a different task.\n- \"not_an_attempt\": not a real attempt, for example only printing a fixed answer without using the input.\n\nReply as JSON with \"verdict\" (one of the three values) and \"reason\" (one sentence)."
+    }
+  },
+  "junk_submissions_excluded": {
+    "notebook": 4,
+    "filler": 2
+  },
+  "attempt_labels": {
+    "genuine": 463,
+    "different_problem": 30,
+    "not_an_attempt": 16
+  },
+  "attempt_label_cost_usd": 0.0337,
+  "problems": 107,
+  "starters_kept": 509,
+  "problems_short": {
+    "118/D": 1,
+    "124/B": 4,
+    "133/B": 0,
+    "136/B": 0,
+    "180/B": 3,
+    "431/B": 2,
+    "571/A": 4,
+    "758/B": 0
+  },
+  "problems_without_candidates": [
+    "133/B",
+    "136/B",
+    "758/B"
+  ],
+  "rejected": {
+    "passes": 42
+  },
+  "near_duplicates_skipped": 4,
+  "failure_kinds": {
+    "wrong_answer": 365,
+    "runtime_error": 97,
+    "timeout": 47
+  },
+  "harbor_jobs": [
+    "starters_test_r01",
+    "starters_test_r02",
+    "starters_test_r03",
+    "starters_test_r04",
+    "starters_test_r05",
+    "starters_test_r06",
+    "starters_test_r07",
+    "starters_test_r08"
+  ],
+  "harbor_seconds": 3321.6,
+  "work_dir": "outputs/starter_selection/20261130-171211",
+  "hardened_reverification": {
+    "split": "test",
+    "starters": 509,
+    "status": {
+      "agrees": 15
+    },
+    "seconds": 104.0,
+    "work_dir": "outputs/starter_reverify/20261201-120941"
+  },
+  "language_replacement": {
+    "at": "20261201-120654",
+    "rules_version": "1.1",
+    "policy_version": "1.0",
+    "policy": "eligible only (strict)",
+    "check_dir": "outputs/starter_check/20261201-115035",
+    "replaced": [
+      {
+        "problem_id": "118/A",
+        "submission_id": "224309537",
+        "rank": 3,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "208/A",
+        "submission_id": "215759691",
+        "rank": 2,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "328/B",
+        "submission_id": "155396225",
+        "rank": 5,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "405/A",
+        "submission_id": "223038110",
+        "rank": 4,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "431/C",
+        "submission_id": "171618329",
+        "rank": 1,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "537/A",
+        "submission_id": "62225625",
+        "rank": 2,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "602/A",
+        "submission_id": "15404492",
+        "rank": 4,
+        "classification": "python_version_ambiguous",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "602/A",
+        "submission_id": "14495767",
+        "rank": 5,
+        "classification": "python_version_ambiguous",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "656/E",
+        "submission_id": "17117903",
+        "rank": 4,
+        "classification": "python_version_ambiguous",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "670/A",
+        "submission_id": "123135017",
+        "rank": 3,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "768/B",
+        "submission_id": "199796049",
+        "rank": 1,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "768/B",
+        "submission_id": "228626319",
+        "rank": 4,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "845/B",
+        "submission_id": "29655932",
+        "rank": 3,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "877/A",
+        "submission_id": "31832870",
+        "rank": 3,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      },
+      {
+        "problem_id": "946/A",
+        "submission_id": "36189508",
+        "rank": 1,
+        "classification": "python3_questionable",
+        "status": "review_required"
+      }
+    ],
+    "added": [
+      {
+        "problem_id": "118/A",
+        "submission_id": "221688560"
+      },
+      {
+        "problem_id": "208/A",
+        "submission_id": "216603163"
+      },
+      {
+        "problem_id": "328/B",
+        "submission_id": "190763522"
+      },
+      {
+        "problem_id": "405/A",
+        "submission_id": "232215101"
+      },
+      {
+        "problem_id": "431/C",
+        "submission_id": "207880478"
+      },
+      {
+        "problem_id": "537/A",
+        "submission_id": "39718377"
+      },
+      {
+        "problem_id": "602/A",
+        "submission_id": "14446001"
+      },
+      {
+        "problem_id": "602/A",
+        "submission_id": "153296076"
+      },
+      {
+        "problem_id": "656/E",
+        "submission_id": "17115388"
+      },
+      {
+        "problem_id": "670/A",
+        "submission_id": "126072352"
+      },
+      {
+        "problem_id": "768/B",
+        "submission_id": "228314023"
+      },
+      {
+        "problem_id": "768/B",
+        "submission_id": "228621888"
+      },
+      {
+        "problem_id": "845/B",
+        "submission_id": "29683907"
+      },
+      {
+        "problem_id": "877/A",
+        "submission_id": "36996370"
+      },
+      {
+        "problem_id": "946/A",
+        "submission_id": "37843048"
+      }
+    ],
+    "problems_short_after": []
+  }
+}

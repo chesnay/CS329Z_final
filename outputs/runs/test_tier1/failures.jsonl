@@ -1,0 +1,1 @@
+{"job": {"problem_id": "118/B", "starter_id": "228189188", "condition": "A1-1", "repetition": 1}, "attempt": 1, "error": "InfrastructureError: trial 118_B__228189188__KL8wUiE raised ModelCallError", "at": 1796237532.6686158}

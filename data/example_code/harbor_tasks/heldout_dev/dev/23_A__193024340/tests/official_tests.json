@@ -1,0 +1,182 @@
+[
+  {
+    "input": "abcd\r\n",
+    "output": "0"
+  },
+  {
+    "input": "ababa\r\n",
+    "output": "3"
+  },
+  {
+    "input": "zzz\r\n",
+    "output": "2"
+  },
+  {
+    "input": "kmmm\r\n",
+    "output": "2"
+  },
+  {
+    "input": "wzznz\r\n",
+    "output": "1"
+  },
+  {
+    "input": "qlzazaaqll\r\n",
+    "output": "2"
+  },
+  {
+    "input": "lzggglgpep\r\n",
+    "output": "2"
+  },
+  {
+    "input": "iegdlraaidefgegiagrdfhihe\r\n",
+    "output": "2"
+  },
+  {
+    "input": "esxpqmdrtidgtkxojuxyrcwxlycywtzbjzpxvbngnlepgzcaeg\r\n",
+    "output": "1"
+  },
+  {
+    "input": "garvpaimjdjiivamusjdwfcaoswuhxyyxvrxzajoyihggvuxumaadycfphrzbprraicvjjlsdhojihaw\r\n",
+    "output": "2"
+  },
+  {
+    "input": "ckvfndqgkmhcyojaqgdkenmbexufryhqejdhctxujmtrwkpbqxufxamgoeigzfyzbhevpbkvviwntdhqscvkmphnkkljizndnbjt\r\n",
+    "output": "3"
+  },
+  {
+    "input": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n",
+    "output": "99"
+  },
+  {
+    "input": "ikiikiikikiiikkkkkikkkkiiiiikkiiikkiikiikkkkikkkikikkikiiikkikikiiikikkkiiikkkikkikkikkkkiiikkiiiiii\r\n",
+    "output": "10"
+  },
+  {
+    "input": "ovovhoovvhohhhvhhvhhvhovoohovhhoooooovohvooooohvvoooohvvovhhvhovhhvoovhvhvoovovvhooovhhooovohvhhovhv\r\n",
+    "output": "8"
+  },
+  {
+    "input": "ccwckkkycccccckwckwkwkwkkkkyycykcccycyckwywcckwykcycykkkwcycwwcykcwkwkwwykwkwcykywwwyyykckkyycckwcwk\r\n",
+    "output": "5"
+  },
+  {
+    "input": "ttketfkefktfztezzkzfkkeetkkfktftzktezekkeezkeeetteeteefetefkzzzetekfftkeffzkktffzkzzeftfeezfefzffeef\r\n",
+    "output": "4"
+  },
+  {
+    "input": "rtharczpfznrgdnkltchafduydgbgkdjqrmjqyfmpwjwphrtsjbmswkanjlprbnduaqbcjqxlxmkspkhkcnzbqwxonzxxdmoigti\r\n",
+    "output": "2"
+  },
+  {
+    "input": "fplrkfklvwdeiynbjgaypekambmbjfnoknlhczhkdmljicookdywdgpnlnqlpunnkebnikgcgcjefeqhknvlynmvjcegvcdgvvdb\r\n",
+    "output": "2"
+  },
+  {
+    "input": "txbciieycswqpniwvzipwlottivvnfsysgzvzxwbctcchfpvlbcjikdofhpvsknptpjdbxemtmjcimetkemdbettqnbvzzbdyxxb\r\n",
+    "output": "2"
+  },
+  {
+    "input": "fmubmfwefikoxtqvmaavwjxmoqltapexkqxcsztpezfcltqavuicefxovuswmqimuikoppgqpiapqutkczgcvxzutavkujxvpklv\r\n",
+    "output": "3"
+  },
+  {
+    "input": "ipsrjylhpkjvlzncfixipstwcicxqygqcfrawpzzvckoveyqhathglblhpkjvlzncfixipfajaqobtzvthmhgbuawoxoknirclxg\r\n",
+    "output": "15"
+  },
+  {
+    "input": "kcnjsntjzcbgzjscrsrjkrbytqsrptzspzctjrorsyggrtkcnjsntjzcbgzjscrsrjyqbrtpcgqirsrrjbbbrnyqstnrozcoztt\r\n",
+    "output": "20"
+  },
+  {
+    "input": "unhcfnrhsqetuerjqcetrhlsqgfnqfntvkgxsscquolxxroqgtchffyccetrhlsqgfnqfntvkgxsscquolxxroqgtchffhfqvx\r\n",
+    "output": "37"
+  },
+  {
+    "input": "kkcckkccckkcckcccckcckkkkcckkkkckkkcckckkkkkckkkkkcckkccckkcckcccckcckkkkcckkkkckkkcckckkkkkckckckkc\r\n",
+    "output": "46"
+  },
+  {
+    "input": "mlhsyijxeydqxhtkmpdeqwzogjvxahmssyhfhqessbxzvydbrxdmlhsyijxeydqxhtkmpdeqwzogjvxahmssyhfhqessbxzvydik\r\n",
+    "output": "47"
+  },
+  {
+    "input": "abcdefghijklmnopqrstuvwxyz\r\n",
+    "output": "0"
+  },
+  {
+    "input": "tttttbttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttmttttttt\r\n",
+    "output": "85"
+  },
+  {
+    "input": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffff\r\n",
+    "output": "61"
+  },
+  {
+    "input": "cccccccccccccccccccccccwcccccccccccccccccccccuccccccccccccccnccccccccccccccccccccccccccccccccccccccc\r\n",
+    "output": "38"
+  },
+  {
+    "input": "ffffffffffffffffffffffffffufffgfffffffffffffffffffffffffffffffffffffffgffffffftffffffgffffffffffffff\r\n",
+    "output": "38"
+  },
+  {
+    "input": "rrrrrrrrrrrrrrrrrrrlhbrrrrrrrrurrrrrrrfrrqrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrewrrrrrrryrrxrrrrrrrrrrr\r\n",
+    "output": "33"
+  },
+  {
+    "input": "vyvvvvvvvvzvvvvvzvvvwvvvvrvvvvvvvvvvvvvvvrvvvvvvvvvpkvvpvgvvvvvvvvvvvvvgvvvvvvvvvvvvvvvvvvysvvvbvvvv\r\n",
+    "output": "17"
+  },
+  {
+    "input": "cbubbbbbbbbbbfbbbbbbbbjbobbbbbbbbbbibbubbbbjbbbnzgbbzbbfbbbbbbbbbbbfbpbbbbbbbbbbygbbbgbabbbbbbbhibbb\r\n",
+    "output": "12"
+  },
+  {
+    "input": "lrqrrrrrrrjrrrrrcdrrgrrmwvrrrrrrrrrxfzrmrmrryrrrurrrdrrrrrrrrrrererrrsrrrrrrrrrrrqrrrrcrrwjsrrlrrrrr\r\n",
+    "output": "10"
+  },
+  {
+    "input": "ssssusisisosscssssztzessssyspskjssvosiissussszsosssslsssdsssvssvsssslsssmsfjasjsssssowscsjsssszsspss\r\n",
+    "output": "8"
+  },
+  {
+    "input": "uukuuuumueuuuujuukgdhbztuuuubbguuocuozfaunqufjujuguyuuvkuuauubuubuucuvtjuuuuuusduduuuuuuuueunuuuuuzu\r\n",
+    "output": "7"
+  },
+  {
+    "input": "jpkkgwklngwqcfzmwkkpcwkkkkkekkkekkkdsykqwjkkkhkkkxdnukkkkkkmkqykkkxqklkskkrkkkkkqqjikkkkkkpknkkkkkoh\r\n",
+    "output": "7"
+  },
+  {
+    "input": "bmzbbfbbhqxwthtbbisbbbbbtbbfbbpbfbbpbkbjfbcbbbbzbbbdwmbbbrnvqdbbtbbuglrnbbbbvmbyblebbabibrevaxbbjbqb\r\n",
+    "output": "6"
+  },
+  {
+    "input": "qqqmqqqsbteqqopsuqiqumrqzpqnqgqeniqqkyqqyqqqpxzqeqqquhdqquhqqqfqjirqaqqaquxqoqqjqqqqbjbgqcqqqqicnkqc\r\n",
+    "output": "4"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasaaaavaaaaaaauaaeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "44"
+  },
+  {
+    "input": "a\r\n",
+    "output": "0"
+  },
+  {
+    "input": "fg\r\n",
+    "output": "0"
+  },
+  {
+    "input": "yy\r\n",
+    "output": "1"
+  },
+  {
+    "input": "abcabcabc\r\n",
+    "output": "6"
+  },
+  {
+    "input": "qwerqwedqwes\r\n",
+    "output": "3"
+  }
+]

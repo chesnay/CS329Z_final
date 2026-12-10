@@ -1,0 +1,178 @@
+[
+  {
+    "input": "5 1\r\nBGGBG\r\n",
+    "output": "GBGGB\r\n"
+  },
+  {
+    "input": "5 2\r\nBGGBG\r\n",
+    "output": "GGBGB\r\n"
+  },
+  {
+    "input": "4 1\r\nGGGB\r\n",
+    "output": "GGGB\r\n"
+  },
+  {
+    "input": "2 1\r\nBB\r\n",
+    "output": "BB\r\n"
+  },
+  {
+    "input": "2 1\r\nBG\r\n",
+    "output": "GB\r\n"
+  },
+  {
+    "input": "6 2\r\nBBGBBG\r\n",
+    "output": "GBBGBB\r\n"
+  },
+  {
+    "input": "8 3\r\nBBGBGBGB\r\n",
+    "output": "GGBGBBBB\r\n"
+  },
+  {
+    "input": "10 3\r\nBBGBBBBBBG\r\n",
+    "output": "GBBBBBGBBB\r\n"
+  },
+  {
+    "input": "22 7\r\nGBGGBGGGGGBBBGGBGBGBBB\r\n",
+    "output": "GGGGGGGGBGGBGGBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 4\r\nGBBGBBBGGGGGBBGGBBBBGGGBBBGBBBGGBGGBGBBBGGBGGBGGBG\r\n",
+    "output": "GGBGBGBGBGBGGGBBGBGBGBGBBBGBGBGBGBGBGBGBGBGBGGBGBB\r\n"
+  },
+  {
+    "input": "50 8\r\nGGGGBGGBGGGBGBBBGGGGGGGGBBGBGBGBBGGBGGBGGGGGGGGBBG\r\n",
+    "output": "GGGGGGGGGGGGBGGBGBGBGBGBGGGGGGBGBGBGBGBGBGGBGGBGBB\r\n"
+  },
+  {
+    "input": "50 30\r\nBGGGGGGBGGBGBGGGGBGBBGBBBGGBBBGBGBGGGGGBGBBGBGBGGG\r\n",
+    "output": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGBBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "20 20\r\nBBGGBGGGGBBBGBBGGGBB\r\n",
+    "output": "GGGGGGGGGGBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "27 6\r\nGBGBGBGGGGGGBGGBGGBBGBBBGBB\r\n",
+    "output": "GGGGGGGBGBGBGGGGGBGBBBBBBBB\r\n"
+  },
+  {
+    "input": "46 11\r\nBGGGGGBGBGGBGGGBBGBBGBBGGBBGBBGBGGGGGGGBGBGBGB\r\n",
+    "output": "GGGGGGGGGGGBGGGGGBBGBGBGBGBGBGBGBGBGBGBGBBBBBB\r\n"
+  },
+  {
+    "input": "50 6\r\nBGGBBBBGGBBBBBBGGBGBGBBBBGBBBBBBGBBBBBBBBBBBBBBBBB\r\n",
+    "output": "GGGGBBBBBGBGBGBGBBBGBBBBBBGBBBBBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 10\r\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\r\n",
+    "output": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 8\r\nGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG\r\n",
+    "output": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG\r\n"
+  },
+  {
+    "input": "50 10\r\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGB\r\n",
+    "output": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 13\r\nGGGBGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG\r\n",
+    "output": "GGGGGGGGGGGGGGGGBGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG\r\n"
+  },
+  {
+    "input": "1 1\r\nB\r\n",
+    "output": "B\r\n"
+  },
+  {
+    "input": "1 1\r\nG\r\n",
+    "output": "G\r\n"
+  },
+  {
+    "input": "1 50\r\nB\r\n",
+    "output": "B\r\n"
+  },
+  {
+    "input": "1 50\r\nG\r\n",
+    "output": "G\r\n"
+  },
+  {
+    "input": "50 50\r\nBBBBBBBBGGBBBBBBGBBBBBBBBBBBGBBBBBBBBBBBBBBGBBBBBB\r\n",
+    "output": "GGGGGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 50\r\nGGBBGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGBBGGGGGGBG\r\n",
+    "output": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGBBBBB\r\n"
+  },
+  {
+    "input": "6 3\r\nGGBBBG\r\n",
+    "output": "GGGBBB\r\n"
+  },
+  {
+    "input": "26 3\r\nGBBGBBBBBGGGBGBGGGBGBGGBBG\r\n",
+    "output": "GGBBBBGBGBGBGGGBGBGGGBGBBB\r\n"
+  },
+  {
+    "input": "46 3\r\nGGBBGGGGBBGBGBBBBBGGGBGGGBBGGGBBBGGBGGBBBGBGBB\r\n",
+    "output": "GGGGBGBGGGBBBBBGBGBGBGGGBGGBGBGBGBGBGBGBGBBBBB\r\n"
+  },
+  {
+    "input": "44 8\r\nBGBBBBBBBBBGGBBGBGBGGBBBBBGBBGBBBBBBBBBGBBGB\r\n",
+    "output": "GBBGBGBGBGBGBGBBBBGBBGBBBBBBBBBGBBGBBBBBBBBB\r\n"
+  },
+  {
+    "input": "20 20\r\nBBGGBGGGGBBBGBBGGGBB\r\n",
+    "output": "GGGGGGGGGGBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "30 25\r\nBGGBBGBGGBGBGBBGBGGGGBGBGGBBBB\r\n",
+    "output": "GGGGGGGGGGGGGGGBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "17 42\r\nBBGBGBGGGGGGBBGGG\r\n",
+    "output": "GGGGGGGGGGGBBBBBB\r\n"
+  },
+  {
+    "input": "30 50\r\nBGGBBGGGGGGGGBBGGGBBGGBBBGBBGG\r\n",
+    "output": "GGGGGGGGGGGGGGGGGGBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "31 33\r\nBBGGBBGGBGBBBBGGBGBBBGBGGBBGBBB\r\n",
+    "output": "GGGGGGGGGGGGBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "2 2\r\nBG\r\n",
+    "output": "GB\r\n"
+  },
+  {
+    "input": "8 8\r\nGGGBGGBB\r\n",
+    "output": "GGGGGBBB\r\n"
+  },
+  {
+    "input": "34 34\r\nBGGBBBBGGBBGBGGGGGGBBGGGGGBGGBGGGB\r\n",
+    "output": "GGGGGGGGGGGGGGGGGGGGGBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "34 20\r\nBBBBGBGGGBGGGBGBGGBBBBGGBBGGGBGBBG\r\n",
+    "output": "GGGGGGGGGGGGGGGGGBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "50 50\r\nBBGBBBBBBBBBBBBGBBBGBBBBBBBGBBBBBBGBBBGBBGBBGBBBGG\r\n",
+    "output": "GGGGGGGGGGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB\r\n"
+  },
+  {
+    "input": "10 10\r\nGGGGGGGGGG\r\n",
+    "output": "GGGGGGGGGG\r\n"
+  },
+  {
+    "input": "10 10\r\nBBBBBBBBBB\r\n",
+    "output": "BBBBBBBBBB\r\n"
+  },
+  {
+    "input": "10 10\r\nBGBGBGBGBG\r\n",
+    "output": "GGGGGBBBBB\r\n"
+  },
+  {
+    "input": "1 1\r\nB\r\n",
+    "output": "B\r\n"
+  }
+]

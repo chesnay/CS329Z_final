@@ -1,0 +1,254 @@
+[
+  {
+    "input": "VK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "V\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "VKKKKKKKKKVVVVVVVVVK\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "KVKV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VKKVVVKVKVK\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "VKVVKVKVVKVKKKKVVVVVVVVKVKVVVVVVKKVKKVKVVKVKKVVVVKV\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "VVKKVKKVVKKVKKVKVVKKVKKVVKKVKVVKKVKKVKVVKKVVKKVKVVKKVKVVKKVVKVVKKVKKVKKVKKVKKVKVVKKVKKVKKVKKVKKVVKVK\r\n",
+    "output": "32\r\n"
+  },
+  {
+    "input": "KVVKKVKVKVKVKVKKVKVKVVKVKVVKVVKVKKVKVKVKVKVKVKVKVKVKVKVKVKVKVKVVKVKVVKKVKVKK\r\n",
+    "output": "32\r\n"
+  },
+  {
+    "input": "KVVVVVKKVKVVKVVVKVVVKKKVKKKVVKVKKKVKKKKVKVVVVVKKKVVVVKKVVVVKKKVKVVVVVVVKKVKVKKKVVKVVVKVVKK\r\n",
+    "output": "21\r\n"
+  },
+  {
+    "input": "VVVVVKKVKVKVKVVKVVKKVVKVKKKKKKKVKKKVVVVVVKKVVVKVKVVKVKKVVKVVVKKKKKVVVVVKVVVVKVVVKKVKKVKKKVKKVKKVVKKV\r\n",
+    "output": "25\r\n"
+  },
+  {
+    "input": "KKVVKVVKVVKKVVKKVKVVKKV\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "KKVVKKVVVKKVKKVKKVVVKVVVKKVKKVVVKKVVVKVVVKVVVKKVVVKKVVVKVVVKKVVVKVVKKVVVKKVVVKKVVKVVVKKVVKKVKKVVVKKV\r\n",
+    "output": "24\r\n"
+  },
+  {
+    "input": "KVKVKVKVKVKVKVKVKVKVVKVKVKVKVKVKVKVVKVKVKKVKVKVKVKVVKVKVKVKVKVKVKVKVKKVKVKVV\r\n",
+    "output": "35\r\n"
+  },
+  {
+    "input": "VKVVVKKKVKVVKVKVKVKVKVV\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "KKKKVKKVKVKVKKKVVVVKK\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "KVKVKKVVVVVVKKKVKKKKVVVVKVKKVKVVK\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "KKVKKVKKKVKKKVKKKVKVVVKKVVVVKKKVKKVVKVKKVKVKVKVVVKKKVKKKKKVVKVVKVVVKKVVKVVKKKKKVK\r\n",
+    "output": "22\r\n"
+  },
+  {
+    "input": "VVVKVKVKVVVVVKVVVKKVVVKVVVVVKKVVKVVVKVVVKVKKKVVKVVVVVKVVVVKKVVKVKKVVKKKVKVVKVKKKKVVKVVVKKKVKVKKKKKK\r\n",
+    "output": "25\r\n"
+  },
+  {
+    "input": "VKVVKVVKKKVVKVKKKVVKKKVVKVVKVVKKVKKKVKVKKKVVKVKKKVVKVVKKKVVKKKVKKKVVKKVVKKKVKVKKKVKKKVKKKVKVKKKVVKVK\r\n",
+    "output": "29\r\n"
+  },
+  {
+    "input": "KKVKVVVKKVV\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "VKVKVKVKVKVKVKVKVKVKVVKVKVKVKVKVK\r\n",
+    "output": "16\r\n"
+  },
+  {
+    "input": "VVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVVKKKVV\r\n",
+    "output": "13\r\n"
+  },
+  {
+    "input": "VVKKVKVKKKVVVKVVVKVKKVKKKVVVKVVKVKKVKKVKVKVVKKVVKKVKVVKKKVVKKVVVKVKVVVKVKVVKVKKVKKV\r\n",
+    "output": "26\r\n"
+  },
+  {
+    "input": "VVKVKKVVKKVVKKVVKKVVKKVKKVVKVKKVVKKVVKKVVKKVVKKVVKVVKKVVKVVKKVVKVVKKVVKKVKKVVKVVKKVVKVVKKVV\r\n",
+    "output": "26\r\n"
+  },
+  {
+    "input": "K\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "VKVK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VKVV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KV\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "KK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKVK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KKKK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKVKVK\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "VKKVK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VKKK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KKK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKVKV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VVK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VVVKVKVKVKVKVKVK\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "KVVVK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VVVKK\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KKVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKKKKKK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VKKKVK\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "KKVVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VVVVVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "KKKV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VVKVV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VKVKKK\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "VKKV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VKKVV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "VVKKVV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KKVVKKV\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "KKKKK\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VKVVKKVKKVVKVKKVKKKVKKVKVKK\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "VKVKVV\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "VKVVKVV\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "VVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "VVKKKKKKVKK\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "KVKVKVV\r\n",
+    "output": "3\r\n"
+  }
+]

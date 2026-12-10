@@ -1,0 +1,322 @@
+[
+  {
+    "input": "  . . .\r\n . . O .\r\n. . O O .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n . . . O\r\n. . . O .\r\n O . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . . . .\r\n. . . . .\r\n . . O .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . . . .\r\n. . . . .\r\n O . . .\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n . O . .\r\n. . . O .\r\n . O . .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n . . O .\r\n. . . . .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . O\r\n O . O .\r\n. . O . .\r\n . O . .\r\n  O . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . . O .\r\n. O . O .\r\n O . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O .\r\n O O . .\r\n. . . . .\r\n . . . .\r\n  . O .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O O\r\n . O . O\r\n. O . . .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n . O . O\r\n. . . . .\r\n . . . .\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . .\r\n . O O O\r\n. O . . .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n O . . O\r\n. . O . .\r\n . . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . O . .\r\n. O O . .\r\n . . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . O\r\n . . . O\r\n. . . O .\r\n . . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . . . .\r\nO . O . .\r\n O O . .\r\n  O . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n . . . .\r\n. O . O .\r\n . O O .\r\n  O . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . .\r\n O O . .\r\n. . . . .\r\n O . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . . O O\r\n. . O . O\r\n . . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . O\r\n . O . O\r\n. . O O .\r\n . . O .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . O\r\n O . O O\r\nO O . . .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n . O O .\r\nO . . O .\r\n . . . O\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n . . . O\r\n. . . O O\r\n . . O O\r\n  . O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n O . . O\r\n. O . O .\r\n . O O .\r\n  . O .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O .\r\n . . O .\r\n. O O . .\r\n O . O .\r\n  . O .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n . . . .\r\nO . O . O\r\n . . . .\r\n  O . O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . O O O\r\n. O O . .\r\n O . . .\r\n  O O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n O O . O\r\nO O . O .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O O\r\n . O O O\r\n. . O O O\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n O O O .\r\nO O . O .\r\n O . O .\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n . O . O\r\nO O O O .\r\n . . . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O O\r\n O . O O\r\nO O . . .\r\n . . . .\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O . O\r\n O . O .\r\nO . O . .\r\n O O . .\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n . O O O\r\n. . O . .\r\n O O . .\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n O O O O\r\nO . O O .\r\n O O . .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O .\r\n O . . .\r\nO O O O .\r\n O O O O\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n . O O O\r\n. . . . O\r\n O O O O\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . O\r\n . O O .\r\nO . O . O\r\n O O O O\r\n  . . O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . . .\r\n O O O .\r\n. O O O .\r\n O . O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n . O . O\r\nO O O O .\r\n . . O .\r\n  O . O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O . O\r\nO O . O .\r\n . . O .\r\n  O . O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO . . . O\r\n O . . O\r\n  O . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\n. O O O .\r\n . O O .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n O O O O\r\nO O . O O\r\n . O O .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . . O\r\nO O O O O\r\n O . . .\r\n  O . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n . O O .\r\nO O . O O\r\n O . O .\r\n  O . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . . O\r\n. O O O .\r\n . . . O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . . O\r\nO . . . O\r\n O . . O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\n. O . O O\r\n O . . .\r\n  O O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O .\r\n . . . .\r\n  O O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n . O O O\r\nO O O O O\r\n O O O O\r\n  . O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n . O O O\r\nO . . . O\r\n O O . O\r\n  . O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n O O O .\r\n. O O O .\r\n . O O .\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\n. . O . .\r\n O . . O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . O .\r\n. . . O O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O .\r\n O . O .\r\nO O O O O\r\n O O O O\r\n  . . O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O .\r\n O O O .\r\n  . . .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n O O O O\r\nO O O O O\r\n O O O .\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n O O O O\r\n. O . O O\r\n O O . .\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . O .\r\nO . . O O\r\n O . O O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O .\r\n O O . O\r\nO . O O O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O . O\r\nO . O O O\r\n O . O O\r\n  O O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O . O\r\n. O . O O\r\n O O . O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  . O O\r\n O . O O\r\nO O . O O\r\n . O O O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O . O\r\nO . O O O\r\n O O O O\r\n  . O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O . O O\r\n O . O O\r\n  O O .\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O O\r\n O O O O\r\n  . . .\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O . O\r\nO O . O O\r\n O . O O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO . O O .\r\n . O O O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O . O\r\n O O O O\r\nO O O O O\r\n . O O .\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O . O O\r\nO O O . O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O .\r\nO O O O O\r\n O O O O\r\n  . O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O .\r\nO O O O O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O O\r\n O O O O\r\n  . O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O O\r\n O . O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O . O O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Lillebror"
+  },
+  {
+    "input": "  O O O\r\n O O O O\r\nO O O O O\r\n O O O O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . . .\r\n O . . O\r\n. . . . .\r\n O . . O\r\n  O O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n O O . O\r\nO . O O .\r\n O O . O\r\n  . O O\r\n",
+    "output": "Karlsson"
+  },
+  {
+    "input": "  . O O\r\n . O . .\r\nO . O O .\r\n O O . O\r\n  . . O\r\n",
+    "output": "Karlsson"
+  }
+]

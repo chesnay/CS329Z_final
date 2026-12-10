@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/689_C__18933693"
+description = "Repair Codeforces 689/C starting from submission 18933693"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "binary search", "combinatorics", "math"]
+
+[metadata]
+difficulty = 1700
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "689/C"
+faulty_submission_id = "18933693"
+faulty_verdict = "WRONG_ANSWER"
+split = "train"
+
+[verifier]
+timeout_sec = 324.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

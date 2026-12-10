@@ -1,0 +1,534 @@
+[
+  {
+    "input": "mew\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "wuffuw\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "qqqqqqqq\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "ijvji\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "iiiiiii\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "wobervhvvkihcuyjtmqhaaigvvgiaahqmtjyuchikvvhvrebow\r\n",
+    "output": "49\r\n"
+  },
+  {
+    "input": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "wobervhvvkihcuyjtmqhaaigvahheoqleromusrartldojsjvy\r\n",
+    "output": "50\r\n"
+  },
+  {
+    "input": "ijvxljt\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "fyhcncnchyf\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "ffffffffffff\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "fyhcncfsepqj\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "ybejrrlbcinttnicblrrjeby\r\n",
+    "output": "23\r\n"
+  },
+  {
+    "input": "yyyyyyyyyyyyyyyyyyyyyyyyy\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "ybejrrlbcintahovgjddrqatv\r\n",
+    "output": "25\r\n"
+  },
+  {
+    "input": "oftmhcmclgyqaojljoaqyglcmchmtfo\r\n",
+    "output": "30\r\n"
+  },
+  {
+    "input": "oooooooooooooooooooooooooooooooo\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "oftmhcmclgyqaojllbotztajglsmcilv\r\n",
+    "output": "32\r\n"
+  },
+  {
+    "input": "gxandbtgpbknxvnkjaajknvxnkbpgtbdnaxg\r\n",
+    "output": "35\r\n"
+  },
+  {
+    "input": "gggggggggggggggggggggggggggggggggggg\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "gxandbtgpbknxvnkjaygommzqitqzjfalfkk\r\n",
+    "output": "36\r\n"
+  },
+  {
+    "input": "fcliblymyqckxvieotjooojtoeivxkcqymylbilcf\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "fffffffffffffffffffffffffffffffffffffffffff\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "fcliblymyqckxvieotjootiqwtyznhhvuhbaixwqnsy\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "rajccqwqnqmshmerpvjyfepxwpxyldzpzhctqjnstxyfmlhiy\r\n",
+    "output": "49\r\n"
+  },
+  {
+    "input": "a\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "abca\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaabaaaaa\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "aba\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "asaa\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aabaa\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aabbaa\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "abcdaaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aaholaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "abcdefghijka\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "aaadcba\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aaaabaaaa\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "abaa\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "abcbaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "ab\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "l\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "aaaabcaaaa\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "abbaaaaaabba\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "abaaa\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "baa\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "aaaaaaabbba\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "ccbcc\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "bbbaaab\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "abaaaaaaaa\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "abaaba\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "aabsdfaaaa\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "aaaba\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "aaabaaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "baaabbb\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "ccbbabbcc\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "cabc\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aabcd\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "abcdea\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "bbabb\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaabababaaaaa\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "bbabbb\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "aababd\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abaaaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "aaaaaaaabbba\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "aabca\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "aaabccbaaa\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaab\r\n",
+    "output": "21\r\n"
+  },
+  {
+    "input": "babb\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "abcaa\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "qwqq\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaaaaaaaabbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "48\r\n"
+  },
+  {
+    "input": "aaab\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaaabaaaaa\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "wwuww\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaabcbaaaaa\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "aaabbbaaa\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "aabcbaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abccdefccba\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "aabbcbbaa\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "aaaabbaaaa\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "aabcda\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abbca\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "aaaaaabbaaa\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "sssssspssssss\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "sdnmsdcs\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "aaabbbccbbbaaa\r\n",
+    "output": "13\r\n"
+  },
+  {
+    "input": "cbdbdc\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abb\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "abcdefaaaa\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "abbbaaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "v\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "abccbba\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "axyza\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "abcdefgaaaa\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "aaabcdaaa\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "aaaacaaaa\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "abbbaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abcdee\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "oom\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "aabcaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abba\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "aaca\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aacbca\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "ababa\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "abcda\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "cccaaccc\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aaabcda\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aa\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "aabaaaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "abbaaaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aaabcbaaa\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "aabba\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "xyxx\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aaaaaaaaaaaabc\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "bbaaaabb\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "aaabaa\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "sssssabsssss\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "bbbaaaabbb\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "abbbbaaaa\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "wwufuww\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "oowoo\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "cccaccc\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "aaa\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "bbbcc\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "abcdef\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "abbba\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "aab\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "aaba\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "azbyaaa\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "oooooiooooo\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "aabbbbbaaaaaa\r\n",
+    "output": "13\r\n"
+  }
+]

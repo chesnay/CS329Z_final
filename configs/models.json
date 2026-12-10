@@ -1,0 +1,60 @@
+{
+  "_status": "OpenRouter chooses the host (P1 revised). Open-weight models restricted to bf16, fp16, fp8. Gatekeeper temperature 0.7 for independent votes (P3). Teacher temperature 0.7 and reasoning effort medium (2026-11-30). Final model choices not yet fixed.",
+  "models": {
+    "teacher_flash": {
+      "model_id": "openrouter/google/gemini-3.8-flash",
+      "temperature": 0.7,
+      "structured": true,
+      "reasoning_effort": "medium"
+    },
+    "teacher_pro": {
+      "model_id": "openrouter/google/gemini-3.1-pro-preview",
+      "temperature": 0.7,
+      "structured": true,
+      "reasoning_effort": "medium"
+    },
+    "gatekeeper_gpt_oss": {
+      "model_id": "openrouter/openai/gpt-oss-120b",
+      "quantizations": [
+        "bf16",
+        "fp16",
+        "fp8"
+      ],
+      "temperature": 0.7,
+      "reasoning_effort": "low",
+      "structured": true
+    },
+    "gatekeeper_deepseek": {
+      "model_id": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "quantizations": [
+        "bf16",
+        "fp16",
+        "fp8"
+      ],
+      "temperature": 0.7,
+      "structured": true
+    },
+    "judge_andrew": {
+      "_note": "Post-hoc leakage judge (DECISIONS 2026-12-01): Andrew's gatekeeper settings (Gemini 3.1 Pro, reasoning low, provider-default temperature, free-text JSON reply), pinned to Google AI Studio as his direct Google API calls are",
+      "model_id": "openrouter/google/gemini-3.1-pro-preview",
+      "provider": "google-ai-studio",
+      "reasoning_effort": "low",
+      "structured": false
+    },
+    "student_ministral": {
+      "model_id": "openrouter/mistralai/ministral-3b-2512",
+      "temperature": 0.7,
+      "structured": false
+    },
+    "student_llama_3b": {
+      "model_id": "ollama_chat/llama3.2:3b-instruct-fp16",
+      "temperature": 0.7,
+      "structured": false
+    },
+    "student_llama_1b": {
+      "model_id": "ollama_chat/llama3.2:1b-instruct-fp16",
+      "temperature": 0.7,
+      "structured": false
+    }
+  }
+}

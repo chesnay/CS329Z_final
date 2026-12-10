@@ -1,0 +1,1 @@
+print('YNEOS'[5%~int(input())%2::2])

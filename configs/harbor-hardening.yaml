@@ -1,0 +1,17 @@
+# Harbor container hardening (build plan W6; handover D1 condition 1).
+# Passed to every experimental Harbor run with --extra-docker-compose.
+# Harbor itself needs root inside the container (chown of mounts, file copies),
+# so the container keeps only the capabilities it uses; the untrusted program
+# runs as nobody (65534), started by the verifier (hardened verifier).
+services:
+  main:
+    network_mode: none
+    cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER, SETUID, SETGID, KILL]  # KILL: stop the program (another uid) on timeout
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    memswap_limit: 1g
+    pids_limit: 256
+    cpus: 1.0
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=64m,mode=1777

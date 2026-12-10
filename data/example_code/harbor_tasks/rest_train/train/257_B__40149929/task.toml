@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/257_B__40149929"
+description = "Repair Codeforces 257/B starting from submission 40149929"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "games", "greedy", "implementation"]
+
+[metadata]
+difficulty = 1300
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "257/B"
+faulty_submission_id = "40149929"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 240.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

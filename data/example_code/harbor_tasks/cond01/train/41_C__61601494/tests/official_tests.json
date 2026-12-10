@@ -1,0 +1,210 @@
+[
+  {
+    "input": "vasyaatgmaildotcom\r\n",
+    "output": "vasya@gmail.com\r\n"
+  },
+  {
+    "input": "dotdotdotatdotdotat\r\n",
+    "output": "dot..@..at\r\n"
+  },
+  {
+    "input": "aatt\r\n",
+    "output": "a@t\r\n"
+  },
+  {
+    "input": "zdotdotatdotz\r\n",
+    "output": "z..@.z\r\n"
+  },
+  {
+    "input": "dotdotdotdotatdotatatatdotdotdot\r\n",
+    "output": "dot...@.atatat..dot\r\n"
+  },
+  {
+    "input": "taatta\r\n",
+    "output": "ta@ta\r\n"
+  },
+  {
+    "input": "doatdt\r\n",
+    "output": "do@dt\r\n"
+  },
+  {
+    "input": "catdotdotdotatatdotdotdotnatjdotatdotdotdoteatatoatatatoatatatdotdotatdotdotwxrdotatfatgfdotuatata\r\n",
+    "output": "c@...atat...natj.at...eatatoatatatoatatat..at..wxr.atfatgf.uatata\r\n"
+  },
+  {
+    "input": "hmatcxatxatdotatlyucjatdothatdotcatatatdotqatatdotdotdotdotatjddotdotdotqdotdotattdotdotatddotatatat\r\n",
+    "output": "hm@cxatxat.atlyucjat.hat.catatat.qatat....atjd...q..att..atd.atatat\r\n"
+  },
+  {
+    "input": "xatvdotrjatatatdotatatdotdotdotdotndothidotatdotdotdotqyxdotdotatdotdotdotdotdotdotduatgdotdotaatdot\r\n",
+    "output": "x@v.rjatatat.atat....n.hi.at...qyx..at......duatg..aatdot\r\n"
+  },
+  {
+    "input": "attdotdotatdotzsedotdotatcyatdotpndotdotdotatuwatatatatatwdotdotqsatatrqatatsatqndotjcdotatnatxatoq\r\n",
+    "output": "att..@.zse..atcyat.pn...atuwatatatatatw..qsatatrqatatsatqn.jc.atnatxatoq\r\n"
+  },
+  {
+    "input": "atdotatsatatiatatnatudotdotdotatdotdotddotdotdotwatxdotdotdotdotdoteatatfattatatdotatatdotidotzkvnat\r\n",
+    "output": "at.@satatiatatnatu...at..d...watx.....eatatfattatat.atat.i.zkvnat\r\n"
+  },
+  {
+    "input": "atdotdotatatdottatdotatatatatdotdotdotatdotdotatucrdotdotatatdotdatatatusgdatatdotatdotdotpdotatdot\r\n",
+    "output": "at..@at.tat.atatatat...at..atucr..atat.datatatusgdatat.at..p.atdot\r\n"
+  },
+  {
+    "input": "dotdotdotdotatdotatdoteatdotatatatatatneatatdotmdotdotatsatdotdotdotndotatjatdotatdotdotatatdotdotgp\r\n",
+    "output": "dot...@.at.eat.atatatatatneatat.m..atsat...n.atjat.at..atat..gp\r\n"
+  },
+  {
+    "input": "dotatjdotqcratqatidotatdotudotqulatdotdotdotatatdotdotdotdotdotatatdotdotatdotdotdotymdotdotwvdotat\r\n",
+    "output": "dot@j.qcratqati.at.u.qulat...atat.....atat..at...ym..wv.at\r\n"
+  },
+  {
+    "input": "dotatatcdotxdotatgatatatkqdotrspatdotatodotqdotbdotdotnndotatatgatatudotdotatlatatdotatbjdotdotatdot\r\n",
+    "output": "dot@atc.x.atgatatatkq.rspat.ato.q.b..nn.atatgatatu..atlatat.atbj..atdot\r\n"
+  },
+  {
+    "input": "xqbdotatuatatdotatatatidotdotdotbatpdotdotatatatdotatbptatdotatigdotdotdotdotatatatatatdotdotdotdotl\r\n",
+    "output": "xqb.@uatat.atatati...batp..atatat.atbptat.atig....atatatatat....l\r\n"
+  },
+  {
+    "input": "hatatatdotcatqatdotwhvdotatdotsatattatatcdotddotdotvasatdottxdotatatdotatmdotvvatkatdotxatcdotdotzsx\r\n",
+    "output": "h@atat.catqat.whv.at.satattatatc.d..vasat.tx.atat.atm.vvatkat.xatc..zsx\r\n"
+  },
+  {
+    "input": "dotxcdotdottdotdotatdotybdotqdotatdotatdotatatpndotljethatdotdotlrdotdotdottgdotgkdotkatatdotdotzat\r\n",
+    "output": "dotxc..t..@.yb.q.at.at.atatpn.ljethat..lr...tg.gk.katat..zat\r\n"
+  },
+  {
+    "input": "dotkatudotatdotatatwlatiwatatdotwdotatcdotatdotatatatdotdotidotdotbatldotoxdotatdotdotudotdotvatatat\r\n",
+    "output": "dotk@u.at.atatwlatiwatat.w.atc.at.atatat..i..batl.ox.at..u..vatatat\r\n"
+  },
+  {
+    "input": "edotdotdotsatoatedotatpdotatatfatpmdotdotdotatyatdotzjdoteuldotdottatdotatmtidotdotdotadotratqisat\r\n",
+    "output": "e...s@oate.atp.atatfatpm...atyat.zj.eul..tat.atmti...a.ratqisat\r\n"
+  },
+  {
+    "input": "atcatiatdotncbdotatedotatoiataatydotoatihzatdotdotcatkdotdotudotodotxatatatatdotatdotnhdotdotatatat\r\n",
+    "output": "atc@iat.ncb.ate.atoiataaty.oatihzat..catk..u.o.xatatatat.at.nh..atatat\r\n"
+  },
+  {
+    "input": "atodotdotatdotatdotvpndotatdotatdotadotatdotattnysatqdotatdotdotsdotcmdotdotdotdotywateatdotatgsdot\r\n",
+    "output": "ato..@.at.vpn.at.at.a.at.attnysatq.at..s.cm....ywateat.atgsdot\r\n"
+  },
+  {
+    "input": "dotdotatlatnatdotjatxdotdotdotudotcdotdotatdotgdotatdotatdotatdotsatatcdatzhatdotatkdotbmidotdotudot\r\n",
+    "output": "dot.@latnat.jatx...u.c..at.g.at.at.at.satatcdatzhat.atk.bmi..udot\r\n"
+  },
+  {
+    "input": "fatdotatdotydotatdotdotatdotdotdottatatdotdotatdotatatdotatadotdotqdotatatatidotdotatkecdotdotatdot\r\n",
+    "output": "f@.at.y.at..at...tatat..at.atat.ata..q.atatati..atkec..atdot\r\n"
+  },
+  {
+    "input": "zdotatdotatatatiatdotrdotatatcatatatdotatmaatdottatatcmdotdotatdotatdotdottnuatdotfatatdotnathdota\r\n",
+    "output": "z.@.atatatiat.r.atatcatatat.atmaat.tatatcm..at.at..tnuat.fatat.nath.a\r\n"
+  },
+  {
+    "input": "dotatdotatvdotjatatjsdotdotdotatsdotatatcdotatldottrdotoctvhatdotdotxeatdotfatdotratdotatfatatatdot\r\n",
+    "output": "dot@.atv.jatatjs...ats.atatc.atl.tr.octvhat..xeat.fat.rat.atfatatatdot\r\n"
+  },
+  {
+    "input": "jdotypatdotatqatdothdotdqatadotkdotodotdotatdotdotdotdotdottdotdotatatatdotzndotodotdotkdotfdotatat\r\n",
+    "output": "j.yp@.atqat.h.dqata.k.o..at.....t..atatat.zn.o..k.f.atat\r\n"
+  },
+  {
+    "input": "batatatgldotatatpatsatrdotatjdotatdotatfndotdotatzatuatrdotxiwatvhdatdatsyatatatratatxdothdotadotaty\r\n",
+    "output": "b@atatgl.atatpatsatr.atj.at.atfn..atzatuatr.xiwatvhdatdatsyatatatratatx.h.a.aty\r\n"
+  },
+  {
+    "input": "atdotpgatgnatatatdotfoatdotatwatdotatmdotdotdotjnhatatdotatatdotatpdotatadotatatdotdotdotatdotdotdot\r\n",
+    "output": "at.pg@gnatatat.foat.atwat.atm...jnhatat.atat.atp.ata.atat...at..dot\r\n"
+  },
+  {
+    "input": "atatat\r\n",
+    "output": "at@at\r\n"
+  },
+  {
+    "input": "dotdotdotdotdatotdotdotdotatdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdot\r\n",
+    "output": "dot...d@ot...at...............dot\r\n"
+  },
+  {
+    "input": "dotatdot\r\n",
+    "output": "dot@dot\r\n"
+  },
+  {
+    "input": "dotatat\r\n",
+    "output": "dot@at\r\n"
+  },
+  {
+    "input": "atatdot\r\n",
+    "output": "at@dot\r\n"
+  },
+  {
+    "input": "atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatat\r\n",
+    "output": "at@atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatat\r\n"
+  },
+  {
+    "input": "dotdotdotdotdotdotdotdotdotdotdotdoatdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdot\r\n",
+    "output": "dot..........do@....................dot\r\n"
+  },
+  {
+    "input": "dotdotdotdotdotdotdotdotdotdotdotdotdotatdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdotdot\r\n",
+    "output": "dot............@..................dot\r\n"
+  },
+  {
+    "input": "sdfuiopguoidfbhuihsregftuioheguoatsfhgvuherasuihfsduphguphewruheruopsghuiofhbvjudfbdpiuthrupwrkgfhda\r\n",
+    "output": "sdfuiopguoidfbhuihsregftuioheguo@sfhgvuherasuihfsduphguphewruheruopsghuiofhbvjudfbdpiuthrupwrkgfhda\r\n"
+  },
+  {
+    "input": "sdfuiopguoidfbhuihsregftuioheguodpsfhgvuherasuihfsduphguatwruheruopsghuiofhbvjudfbdpiuthrupwrkgfhdat\r\n",
+    "output": "sdfuiopguoidfbhuihsregftuioheguodpsfhgvuherasuihfsduphgu@wruheruopsghuiofhbvjudfbdpiuthrupwrkgfhdat\r\n"
+  },
+  {
+    "input": "atatatat\r\n",
+    "output": "at@atat\r\n"
+  },
+  {
+    "input": "atatatdot\r\n",
+    "output": "at@atdot\r\n"
+  },
+  {
+    "input": "atatdotat\r\n",
+    "output": "at@.at\r\n"
+  },
+  {
+    "input": "atatdotdot\r\n",
+    "output": "at@.dot\r\n"
+  },
+  {
+    "input": "atdotatat\r\n",
+    "output": "at.@at\r\n"
+  },
+  {
+    "input": "atdotatdot\r\n",
+    "output": "at.@dot\r\n"
+  },
+  {
+    "input": "dotatatat\r\n",
+    "output": "dot@atat\r\n"
+  },
+  {
+    "input": "dotatatdot\r\n",
+    "output": "dot@atdot\r\n"
+  },
+  {
+    "input": "dotatdotat\r\n",
+    "output": "dot@.at\r\n"
+  },
+  {
+    "input": "dotatdotdot\r\n",
+    "output": "dot@.dot\r\n"
+  },
+  {
+    "input": "dotdotatat\r\n",
+    "output": "dot.@at\r\n"
+  },
+  {
+    "input": "dotdotatdot\r\n",
+    "output": "dot.@dot\r\n"
+  }
+]

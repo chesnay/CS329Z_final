@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/894_B__86349704"
+description = "Repair Codeforces 894/B starting from submission 86349704"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "combinatorics", "constructive algorithms", "math", "number theory"]
+
+[metadata]
+difficulty = 1800
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "894/B"
+faulty_submission_id = "86349704"
+faulty_verdict = "WRONG_ANSWER"
+split = "test"
+
+[verifier]
+timeout_sec = 87.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

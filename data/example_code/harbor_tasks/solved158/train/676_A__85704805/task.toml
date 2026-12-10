@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/676_A__85704805"
+description = "Repair Codeforces 676/A starting from submission 85704805"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "constructive algorithms", "implementation"]
+
+[metadata]
+difficulty = 800
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "676/A"
+faulty_submission_id = "85704805"
+faulty_verdict = "RUNTIME_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 477.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

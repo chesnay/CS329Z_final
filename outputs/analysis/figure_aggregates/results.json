@@ -1,0 +1,1416 @@
+{
+  "note": "Aggregate per-condition outcomes and unchanged-code rates on Test, for figures.",
+  "letters": {
+    "A": "A1-0 retry only",
+    "B": "A1-1 no memory",
+    "C": "A1-2 full PTEM, pool (a)",
+    "D": "A1-R records only",
+    "E": "A1-L lessons only",
+    "P": "A1-P placebo",
+    "C(b)": "A1-2 full PTEM, pool (b)"
+  },
+  "round_limit": 5,
+  "students": {
+    "Ministral 3B": {
+      "split": "Test",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_tier1",
+          "condition": "A1-0",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.343811394891945,
+            "mean_rounds": 4.5265225933202355,
+            "solved_by_round": [
+              0.22789783889980353,
+              0.28094302554027506,
+              0.3005893909626719,
+              0.32023575638506874,
+              0.343811394891945
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.22789783889980353
+              },
+              {
+                "round": 2,
+                "at_risk": 393,
+                "success": 0.06870229007633588
+              },
+              {
+                "round": 3,
+                "at_risk": 366,
+                "success": 0.0273224043715847
+              },
+              {
+                "round": 4,
+                "at_risk": 356,
+                "success": 0.028089887640449437
+              },
+              {
+                "round": 5,
+                "at_risk": 346,
+                "success": 0.03468208092485549
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1970,
+            "unchanged": 83,
+            "share": 0.04213197969543147,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 393,
+                "unchanged": 13,
+                "share": 0.03307888040712468
+              },
+              {
+                "round": 3,
+                "rounds": 366,
+                "unchanged": 21,
+                "share": 0.05737704918032787
+              },
+              {
+                "round": 4,
+                "rounds": 356,
+                "unchanged": 26,
+                "share": 0.07303370786516854
+              },
+              {
+                "round": 5,
+                "rounds": 346,
+                "unchanged": 23,
+                "share": 0.06647398843930635
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.12966601178781925
+          }
+        },
+        "B": {
+          "run": "test_tier1",
+          "condition": "A1-1",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8290766208251473,
+            "mean_rounds": 2.6483300589390963,
+            "solved_by_round": [
+              0.3948919449901768,
+              0.6070726915520629,
+              0.7170923379174853,
+              0.8035363457760314,
+              0.8290766208251473
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.3948919449901768
+              },
+              {
+                "round": 2,
+                "at_risk": 308,
+                "success": 0.35064935064935066
+              },
+              {
+                "round": 3,
+                "at_risk": 200,
+                "success": 0.28
+              },
+              {
+                "round": 4,
+                "at_risk": 144,
+                "success": 0.3055555555555556
+              },
+              {
+                "round": 5,
+                "at_risk": 100,
+                "success": 0.13
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1261,
+            "unchanged": 9,
+            "share": 0.007137192704203013,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 308,
+                "unchanged": 4,
+                "share": 0.012987012987012988
+              },
+              {
+                "round": 3,
+                "rounds": 200,
+                "unchanged": 3,
+                "share": 0.015
+              },
+              {
+                "round": 4,
+                "rounds": 144,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 5,
+                "rounds": 100,
+                "unchanged": 2,
+                "share": 0.02
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.01768172888015717
+          }
+        },
+        "C": {
+          "run": "test_tier1",
+          "condition": "A1-2",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8526522593320236,
+            "mean_rounds": 2.538310412573674,
+            "solved_by_round": [
+              0.4086444007858546,
+              0.6483300589390962,
+              0.7387033398821218,
+              0.8133595284872298,
+              0.8526522593320236
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.4086444007858546
+              },
+              {
+                "round": 2,
+                "at_risk": 301,
+                "success": 0.4053156146179402
+              },
+              {
+                "round": 3,
+                "at_risk": 179,
+                "success": 0.2569832402234637
+              },
+              {
+                "round": 4,
+                "at_risk": 133,
+                "success": 0.2857142857142857
+              },
+              {
+                "round": 5,
+                "at_risk": 95,
+                "success": 0.21052631578947367
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1217,
+            "unchanged": 6,
+            "share": 0.0049301561216105174,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 301,
+                "unchanged": 1,
+                "share": 0.0033222591362126247
+              },
+              {
+                "round": 3,
+                "rounds": 179,
+                "unchanged": 3,
+                "share": 0.01675977653631285
+              },
+              {
+                "round": 4,
+                "rounds": 133,
+                "unchanged": 1,
+                "share": 0.007518796992481203
+              },
+              {
+                "round": 5,
+                "rounds": 95,
+                "unchanged": 1,
+                "share": 0.010526315789473684
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.011787819253438114
+          }
+        },
+        "D": {
+          "run": "test_tier2",
+          "condition": "A1-R",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8231827111984283,
+            "mean_rounds": 2.6286836935166993,
+            "solved_by_round": [
+              0.3948919449901768,
+              0.6267190569744597,
+              0.7347740667976425,
+              0.7917485265225933,
+              0.8231827111984283
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.3948919449901768
+              },
+              {
+                "round": 2,
+                "at_risk": 308,
+                "success": 0.38311688311688313
+              },
+              {
+                "round": 3,
+                "at_risk": 190,
+                "success": 0.2894736842105263
+              },
+              {
+                "round": 4,
+                "at_risk": 135,
+                "success": 0.21481481481481482
+              },
+              {
+                "round": 5,
+                "at_risk": 106,
+                "success": 0.1509433962264151
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1248,
+            "unchanged": 6,
+            "share": 0.004807692307692308,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 308,
+                "unchanged": 2,
+                "share": 0.006493506493506494
+              },
+              {
+                "round": 3,
+                "rounds": 190,
+                "unchanged": 2,
+                "share": 0.010526315789473684
+              },
+              {
+                "round": 4,
+                "rounds": 135,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 5,
+                "rounds": 106,
+                "unchanged": 2,
+                "share": 0.018867924528301886
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.009823182711198428
+          }
+        },
+        "E": {
+          "run": "test_tier2",
+          "condition": "A1-L",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8290766208251473,
+            "mean_rounds": 2.7779960707269153,
+            "solved_by_round": [
+              0.35363457760314343,
+              0.5677799607072691,
+              0.693516699410609,
+              0.7779960707269156,
+              0.8290766208251473
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.35363457760314343
+              },
+              {
+                "round": 2,
+                "at_risk": 329,
+                "success": 0.331306990881459
+              },
+              {
+                "round": 3,
+                "at_risk": 220,
+                "success": 0.2909090909090909
+              },
+              {
+                "round": 4,
+                "at_risk": 156,
+                "success": 0.27564102564102566
+              },
+              {
+                "round": 5,
+                "at_risk": 113,
+                "success": 0.23008849557522124
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1327,
+            "unchanged": 9,
+            "share": 0.006782215523737754,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 329,
+                "unchanged": 1,
+                "share": 0.00303951367781155
+              },
+              {
+                "round": 3,
+                "rounds": 220,
+                "unchanged": 3,
+                "share": 0.013636363636363636
+              },
+              {
+                "round": 4,
+                "rounds": 156,
+                "unchanged": 2,
+                "share": 0.01282051282051282
+              },
+              {
+                "round": 5,
+                "rounds": 113,
+                "unchanged": 3,
+                "share": 0.02654867256637168
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.0137524557956778
+          }
+        },
+        "P": {
+          "run": "test_tier2",
+          "condition": "A1-P",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8546168958742633,
+            "mean_rounds": 2.5540275049115913,
+            "solved_by_round": [
+              0.4263261296660118,
+              0.6227897838899804,
+              0.7367387033398821,
+              0.8055009823182712,
+              0.8546168958742633
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.4263261296660118
+              },
+              {
+                "round": 2,
+                "at_risk": 292,
+                "success": 0.3424657534246575
+              },
+              {
+                "round": 3,
+                "at_risk": 192,
+                "success": 0.3020833333333333
+              },
+              {
+                "round": 4,
+                "at_risk": 134,
+                "success": 0.26119402985074625
+              },
+              {
+                "round": 5,
+                "at_risk": 99,
+                "success": 0.25252525252525254
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1226,
+            "unchanged": 10,
+            "share": 0.008156606851549755,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 292,
+                "unchanged": 1,
+                "share": 0.003424657534246575
+              },
+              {
+                "round": 3,
+                "rounds": 192,
+                "unchanged": 1,
+                "share": 0.005208333333333333
+              },
+              {
+                "round": 4,
+                "rounds": 134,
+                "unchanged": 4,
+                "share": 0.029850746268656716
+              },
+              {
+                "round": 5,
+                "rounds": 99,
+                "unchanged": 4,
+                "share": 0.04040404040404041
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.0137524557956778
+          }
+        },
+        "C(b)": {
+          "run": "test_tier3_pool_b",
+          "condition": "A1-2",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.8585461689587426,
+            "mean_rounds": 2.5284872298624754,
+            "solved_by_round": [
+              0.41846758349705304,
+              0.6227897838899804,
+              0.756385068762279,
+              0.8153241650294696,
+              0.8585461689587426
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.41846758349705304
+              },
+              {
+                "round": 2,
+                "at_risk": 296,
+                "success": 0.35135135135135137
+              },
+              {
+                "round": 3,
+                "at_risk": 192,
+                "success": 0.3541666666666667
+              },
+              {
+                "round": 4,
+                "at_risk": 124,
+                "success": 0.24193548387096775
+              },
+              {
+                "round": 5,
+                "at_risk": 94,
+                "success": 0.23404255319148937
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1215,
+            "unchanged": 11,
+            "share": 0.00905349794238683,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 296,
+                "unchanged": 1,
+                "share": 0.0033783783783783786
+              },
+              {
+                "round": 3,
+                "rounds": 192,
+                "unchanged": 2,
+                "share": 0.010416666666666666
+              },
+              {
+                "round": 4,
+                "rounds": 124,
+                "unchanged": 7,
+                "share": 0.056451612903225805
+              },
+              {
+                "round": 5,
+                "rounds": 94,
+                "unchanged": 1,
+                "share": 0.010638297872340425
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.019646365422396856
+          }
+        }
+      }
+    },
+    "Llama 3.2 3B": {
+      "split": "Test",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_llama_3b",
+          "condition": "A1-0",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.11394891944990176,
+            "mean_rounds": 5.538310412573674,
+            "solved_by_round": [
+              0.05893909626719057,
+              0.0825147347740668,
+              0.09823182711198428,
+              0.10805500982318271,
+              0.11394891944990176
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.05893909626719057
+              },
+              {
+                "round": 2,
+                "at_risk": 479,
+                "success": 0.025052192066805846
+              },
+              {
+                "round": 3,
+                "at_risk": 467,
+                "success": 0.017130620985010708
+              },
+              {
+                "round": 4,
+                "at_risk": 459,
+                "success": 0.010893246187363835
+              },
+              {
+                "round": 5,
+                "at_risk": 454,
+                "success": 0.006607929515418502
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 2368,
+            "unchanged": 378,
+            "share": 0.15962837837837837,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 479,
+                "unchanged": 75,
+                "share": 0.15657620041753653
+              },
+              {
+                "round": 3,
+                "rounds": 467,
+                "unchanged": 90,
+                "share": 0.19271948608137046
+              },
+              {
+                "round": 4,
+                "rounds": 459,
+                "unchanged": 105,
+                "share": 0.22875816993464052
+              },
+              {
+                "round": 5,
+                "rounds": 454,
+                "unchanged": 108,
+                "share": 0.23788546255506607
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.44597249508840864
+          }
+        },
+        "B": {
+          "run": "test_llama_3b",
+          "condition": "A1-1",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.44597249508840864,
+            "mean_rounds": 4.335952848722986,
+            "solved_by_round": [
+              0.17681728880157171,
+              0.2888015717092338,
+              0.3555992141453831,
+              0.3968565815324165,
+              0.44597249508840864
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.17681728880157171
+              },
+              {
+                "round": 2,
+                "at_risk": 419,
+                "success": 0.1360381861575179
+              },
+              {
+                "round": 3,
+                "at_risk": 362,
+                "success": 0.09392265193370165
+              },
+              {
+                "round": 4,
+                "at_risk": 328,
+                "success": 0.06402439024390244
+              },
+              {
+                "round": 5,
+                "at_risk": 307,
+                "success": 0.08143322475570032
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1925,
+            "unchanged": 126,
+            "share": 0.06545454545454546,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 419,
+                "unchanged": 24,
+                "share": 0.057279236276849645
+              },
+              {
+                "round": 3,
+                "rounds": 362,
+                "unchanged": 32,
+                "share": 0.08839779005524862
+              },
+              {
+                "round": 4,
+                "rounds": 328,
+                "unchanged": 35,
+                "share": 0.10670731707317073
+              },
+              {
+                "round": 5,
+                "rounds": 307,
+                "unchanged": 35,
+                "share": 0.11400651465798045
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.20039292730844793
+          }
+        },
+        "C": {
+          "run": "test_llama_3b",
+          "condition": "A1-2",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.4931237721021611,
+            "mean_rounds": 4.12770137524558,
+            "solved_by_round": [
+              0.20039292730844793,
+              0.3241650294695481,
+              0.3968565815324165,
+              0.4577603143418468,
+              0.4931237721021611
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.20039292730844793
+              },
+              {
+                "round": 2,
+                "at_risk": 407,
+                "success": 0.1547911547911548
+              },
+              {
+                "round": 3,
+                "at_risk": 344,
+                "success": 0.10755813953488372
+              },
+              {
+                "round": 4,
+                "at_risk": 307,
+                "success": 0.10097719869706841
+              },
+              {
+                "round": 5,
+                "at_risk": 276,
+                "success": 0.06521739130434782
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1843,
+            "unchanged": 109,
+            "share": 0.05914270211611503,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 407,
+                "unchanged": 14,
+                "share": 0.0343980343980344
+              },
+              {
+                "round": 3,
+                "rounds": 344,
+                "unchanged": 23,
+                "share": 0.06686046511627906
+              },
+              {
+                "round": 4,
+                "rounds": 307,
+                "unchanged": 40,
+                "share": 0.13029315960912052
+              },
+              {
+                "round": 5,
+                "rounds": 276,
+                "unchanged": 32,
+                "share": 0.11594202898550725
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.16306483300589392
+          }
+        },
+        "D": {
+          "run": "test_llama_3b_rq2",
+          "condition": "A1-R",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.4381139489194499,
+            "mean_rounds": 4.326129666011788,
+            "solved_by_round": [
+              0.18664047151277013,
+              0.28094302554027506,
+              0.3555992141453831,
+              0.412573673870334,
+              0.4381139489194499
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.18664047151277013
+              },
+              {
+                "round": 2,
+                "at_risk": 414,
+                "success": 0.11594202898550725
+              },
+              {
+                "round": 3,
+                "at_risk": 366,
+                "success": 0.10382513661202186
+              },
+              {
+                "round": 4,
+                "at_risk": 328,
+                "success": 0.08841463414634146
+              },
+              {
+                "round": 5,
+                "at_risk": 299,
+                "success": 0.043478260869565216
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1916,
+            "unchanged": 148,
+            "share": 0.07724425887265135,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 414,
+                "unchanged": 35,
+                "share": 0.08454106280193237
+              },
+              {
+                "round": 3,
+                "rounds": 366,
+                "unchanged": 26,
+                "share": 0.07103825136612021
+              },
+              {
+                "round": 4,
+                "rounds": 328,
+                "unchanged": 47,
+                "share": 0.14329268292682926
+              },
+              {
+                "round": 5,
+                "rounds": 299,
+                "unchanged": 40,
+                "share": 0.13377926421404682
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.21021611001964635
+          }
+        },
+        "E": {
+          "run": "test_llama_3b_rq2",
+          "condition": "A1-L",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.481335952848723,
+            "mean_rounds": 4.220039292730845,
+            "solved_by_round": [
+              0.18860510805500982,
+              0.3025540275049116,
+              0.381139489194499,
+              0.4263261296660118,
+              0.481335952848723
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.18860510805500982
+              },
+              {
+                "round": 2,
+                "at_risk": 413,
+                "success": 0.14043583535108958
+              },
+              {
+                "round": 3,
+                "at_risk": 355,
+                "success": 0.11267605633802817
+              },
+              {
+                "round": 4,
+                "at_risk": 315,
+                "success": 0.07301587301587302
+              },
+              {
+                "round": 5,
+                "at_risk": 292,
+                "success": 0.0958904109589041
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1884,
+            "unchanged": 132,
+            "share": 0.07006369426751592,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 413,
+                "unchanged": 23,
+                "share": 0.05569007263922518
+              },
+              {
+                "round": 3,
+                "rounds": 355,
+                "unchanged": 39,
+                "share": 0.10985915492957747
+              },
+              {
+                "round": 4,
+                "rounds": 315,
+                "unchanged": 33,
+                "share": 0.10476190476190476
+              },
+              {
+                "round": 5,
+                "rounds": 292,
+                "unchanged": 37,
+                "share": 0.1267123287671233
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.20235756385068762
+          }
+        }
+      }
+    },
+    "Llama 3.2 3B (replication)": {
+      "split": "Test (replication)",
+      "teacher": "Flash",
+      "conditions": {
+        "B": {
+          "run": "test_llama_3b_rep2",
+          "condition": "A1-1",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.4381139489194499,
+            "mean_rounds": 4.3339882121807465,
+            "solved_by_round": [
+              0.16699410609037327,
+              0.28487229862475444,
+              0.35952848722986247,
+              0.4165029469548134,
+              0.4381139489194499
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.16699410609037327
+              },
+              {
+                "round": 2,
+                "at_risk": 424,
+                "success": 0.14150943396226415
+              },
+              {
+                "round": 3,
+                "at_risk": 364,
+                "success": 0.1043956043956044
+              },
+              {
+                "round": 4,
+                "at_risk": 326,
+                "success": 0.08895705521472393
+              },
+              {
+                "round": 5,
+                "at_risk": 297,
+                "success": 0.037037037037037035
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1920,
+            "unchanged": 149,
+            "share": 0.07760416666666667,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 424,
+                "unchanged": 27,
+                "share": 0.06367924528301887
+              },
+              {
+                "round": 3,
+                "rounds": 364,
+                "unchanged": 37,
+                "share": 0.10164835164835165
+              },
+              {
+                "round": 4,
+                "rounds": 326,
+                "unchanged": 39,
+                "share": 0.1196319018404908
+              },
+              {
+                "round": 5,
+                "rounds": 297,
+                "unchanged": 46,
+                "share": 0.15488215488215487
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.206286836935167
+          }
+        },
+        "C": {
+          "run": "test_llama_3b_rep2",
+          "condition": "A1-2",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.4656188605108055,
+            "mean_rounds": 4.255402750491159,
+            "solved_by_round": [
+              0.18860510805500982,
+              0.2888015717092338,
+              0.3713163064833006,
+              0.4302554027504912,
+              0.4656188605108055
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.18860510805500982
+              },
+              {
+                "round": 2,
+                "at_risk": 413,
+                "success": 0.1234866828087167
+              },
+              {
+                "round": 3,
+                "at_risk": 362,
+                "success": 0.11602209944751381
+              },
+              {
+                "round": 4,
+                "at_risk": 320,
+                "success": 0.09375
+              },
+              {
+                "round": 5,
+                "at_risk": 290,
+                "success": 0.06206896551724138
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 1894,
+            "unchanged": 134,
+            "share": 0.07074973600844774,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 413,
+                "unchanged": 20,
+                "share": 0.048426150121065374
+              },
+              {
+                "round": 3,
+                "rounds": 362,
+                "unchanged": 32,
+                "share": 0.08839779005524862
+              },
+              {
+                "round": 4,
+                "rounds": 320,
+                "unchanged": 42,
+                "share": 0.13125
+              },
+              {
+                "round": 5,
+                "rounds": 290,
+                "unchanged": 40,
+                "share": 0.13793103448275862
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.19646365422396855
+          }
+        }
+      }
+    },
+    "Llama 3.2 1B": {
+      "split": "Test",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_llama_1b",
+          "condition": "A1-0",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.03339882121807466,
+            "mean_rounds": 5.846758349705304,
+            "solved_by_round": [
+              0.025540275049115914,
+              0.029469548133595286,
+              0.03143418467583497,
+              0.03339882121807466,
+              0.03339882121807466
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.025540275049115914
+              },
+              {
+                "round": 2,
+                "at_risk": 496,
+                "success": 0.004032258064516129
+              },
+              {
+                "round": 3,
+                "at_risk": 494,
+                "success": 0.0020242914979757085
+              },
+              {
+                "round": 4,
+                "at_risk": 493,
+                "success": 0.002028397565922921
+              },
+              {
+                "round": 5,
+                "at_risk": 492,
+                "success": 0.0
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 2484,
+            "unchanged": 1073,
+            "share": 0.43196457326892107,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 496,
+                "unchanged": 179,
+                "share": 0.36088709677419356
+              },
+              {
+                "round": 3,
+                "rounds": 494,
+                "unchanged": 271,
+                "share": 0.548582995951417
+              },
+              {
+                "round": 4,
+                "rounds": 493,
+                "unchanged": 291,
+                "share": 0.59026369168357
+              },
+              {
+                "round": 5,
+                "rounds": 492,
+                "unchanged": 332,
+                "share": 0.6747967479674797
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.8939096267190569
+          }
+        },
+        "B": {
+          "run": "test_llama_1b",
+          "condition": "A1-1",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.07465618860510806,
+            "mean_rounds": 5.736738703339882,
+            "solved_by_round": [
+              0.025540275049115914,
+              0.047151277013752456,
+              0.05304518664047151,
+              0.06286836935166994,
+              0.07465618860510806
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.025540275049115914
+              },
+              {
+                "round": 2,
+                "at_risk": 496,
+                "success": 0.02217741935483871
+              },
+              {
+                "round": 3,
+                "at_risk": 485,
+                "success": 0.006185567010309278
+              },
+              {
+                "round": 4,
+                "at_risk": 482,
+                "success": 0.01037344398340249
+              },
+              {
+                "round": 5,
+                "at_risk": 477,
+                "success": 0.012578616352201259
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 2449,
+            "unchanged": 877,
+            "share": 0.35810534912209063,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 496,
+                "unchanged": 154,
+                "share": 0.31048387096774194
+              },
+              {
+                "round": 3,
+                "rounds": 485,
+                "unchanged": 218,
+                "share": 0.44948453608247424
+              },
+              {
+                "round": 4,
+                "rounds": 482,
+                "unchanged": 240,
+                "share": 0.4979253112033195
+              },
+              {
+                "round": 5,
+                "rounds": 477,
+                "unchanged": 265,
+                "share": 0.5555555555555556
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.8271119842829077
+          }
+        },
+        "C": {
+          "run": "test_llama_1b",
+          "condition": "A1-2",
+          "outcomes": {
+            "episodes": 509,
+            "solved_within_r": 0.060903732809430254,
+            "mean_rounds": 5.764243614931238,
+            "solved_by_round": [
+              0.03339882121807466,
+              0.03929273084479371,
+              0.047151277013752456,
+              0.0550098231827112,
+              0.060903732809430254
+            ],
+            "per_round_success": [
+              {
+                "round": 1,
+                "at_risk": 509,
+                "success": 0.03339882121807466
+              },
+              {
+                "round": 2,
+                "at_risk": 492,
+                "success": 0.006097560975609756
+              },
+              {
+                "round": 3,
+                "at_risk": 489,
+                "success": 0.0081799591002045
+              },
+              {
+                "round": 4,
+                "at_risk": 485,
+                "success": 0.008247422680412371
+              },
+              {
+                "round": 5,
+                "at_risk": 481,
+                "success": 0.006237006237006237
+              }
+            ]
+          },
+          "unchanged_code": {
+            "rounds": 2456,
+            "unchanged": 943,
+            "share": 0.38395765472312704,
+            "by_round": [
+              {
+                "round": 1,
+                "rounds": 509,
+                "unchanged": 0,
+                "share": 0.0
+              },
+              {
+                "round": 2,
+                "rounds": 492,
+                "unchanged": 170,
+                "share": 0.34552845528455284
+              },
+              {
+                "round": 3,
+                "rounds": 489,
+                "unchanged": 239,
+                "share": 0.4887525562372188
+              },
+              {
+                "round": 4,
+                "rounds": 485,
+                "unchanged": 266,
+                "share": 0.5484536082474227
+              },
+              {
+                "round": 5,
+                "rounds": 481,
+                "unchanged": 268,
+                "share": 0.5571725571725572
+              }
+            ],
+            "episodes_with_any_unchanged_share": 0.8330058939096268
+          }
+        }
+      }
+    }
+  }
+}

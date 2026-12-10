@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/991_C__94954775"
+description = "Repair Codeforces 991/C starting from submission 94954775"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "binary search", "implementation"]
+
+[metadata]
+difficulty = 1500
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "991/C"
+faulty_submission_id = "94954775"
+faulty_verdict = "WRONG_ANSWER"
+split = "dev"
+
+[verifier]
+timeout_sec = 207.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

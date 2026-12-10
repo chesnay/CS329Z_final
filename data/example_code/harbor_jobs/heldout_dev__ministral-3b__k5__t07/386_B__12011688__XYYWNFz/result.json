@@ -1,0 +1,113 @@
+{
+    "id": "86f7230a-de34-4a84-9784-42522d62c4ed",
+    "task_name": "codeforces/386_B__12011688",
+    "trial_name": "386_B__12011688__XYYWNFz",
+    "trial_uri": "file://data/example_code/harbor_jobs/heldout_dev__ministral-3b__k5__t07/386_B__12011688__XYYWNFz",
+    "task_id": {
+        "path": "data/example_code/harbor_tasks/heldout_dev/dev/386_B__12011688"
+    },
+    "source": "dev",
+    "task_checksum": "2c0293c2edc64fd2752c3cda86ad865d30840a162ec837407f4e5c969a2b2efd",
+    "config": {
+        "task": {
+            "path": "data/example_code/harbor_tasks/heldout_dev/dev/386_B__12011688",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "dev"
+        },
+        "trial_name": "386_B__12011688__XYYWNFz",
+        "trials_dir": "data/example_code/harbor_jobs/heldout_dev__ministral-3b__k5__t07",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "tagent.agents.rewrite_student:RewriteStudent",
+            "import_path": null,
+            "model_name": "openrouter/mistralai/ministral-3b-2512",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "temperature": 0.7
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "e1e5f1d7-0bc9-42f8-9550-64745d72438f"
+    },
+    "agent_info": {
+        "name": "rewrite-student",
+        "version": "1.0.0",
+        "model_info": {
+            "name": "mistralai/ministral-3b-2512",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 583,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 98,
+        "cost_usd": 0.0000681,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-11-05T15:40:53.319644Z",
+    "finished_at": "2026-11-05T15:41:09.867879Z",
+    "environment_setup": {
+        "started_at": "2026-11-05T15:40:53.320375Z",
+        "finished_at": "2026-11-05T15:40:56.239688Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-05T15:40:56.239722Z",
+        "finished_at": "2026-11-05T15:40:56.239750Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-05T15:40:56.239812Z",
+        "finished_at": "2026-11-05T15:40:57.279325Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-05T15:40:57.642649Z",
+        "finished_at": "2026-11-05T15:40:57.991923Z"
+    },
+    "step_results": null
+}

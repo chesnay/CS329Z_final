@@ -1,0 +1,1 @@
+print(*map(lambda x,y:int(x!=y),input(),input()),sep='')

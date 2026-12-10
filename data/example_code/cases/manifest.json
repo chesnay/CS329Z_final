@@ -1,0 +1,62 @@
+{
+  "rule": "Every submission whose verdict is not OK, on a usable problem, goes to the split of its problem.",
+  "usable_problem": "stdio, not interactive, no custom checker, official tests complete, and at least one accepted submission",
+  "cases": {
+    "train": 71125,
+    "dev": 26050,
+    "test": 22189
+  },
+  "problems": {
+    "train": 421,
+    "dev": 150,
+    "test": 143
+  },
+  "verdicts": {
+    "train": {
+      "WRONG_ANSWER": 48580,
+      "TIME_LIMIT_EXCEEDED": 5735,
+      "RUNTIME_ERROR": 11711,
+      "COMPILATION_ERROR": 4524,
+      "IDLENESS_LIMIT_EXCEEDED": 5,
+      "FAILED": 2,
+      "MEMORY_LIMIT_EXCEEDED": 89,
+      "CHALLENGED": 360,
+      "SKIPPED": 66,
+      "REJECTED": 53
+    },
+    "dev": {
+      "WRONG_ANSWER": 17968,
+      "COMPILATION_ERROR": 1588,
+      "RUNTIME_ERROR": 3705,
+      "TIME_LIMIT_EXCEEDED": 2497,
+      "MEMORY_LIMIT_EXCEEDED": 152,
+      "CHALLENGED": 121,
+      "CRASHED": 1,
+      "SKIPPED": 18
+    },
+    "test": {
+      "WRONG_ANSWER": 15575,
+      "COMPILATION_ERROR": 1402,
+      "RUNTIME_ERROR": 3197,
+      "TIME_LIMIT_EXCEEDED": 1767,
+      "MEMORY_LIMIT_EXCEEDED": 99,
+      "CHALLENGED": 128,
+      "SKIPPED": 18,
+      "IDLENESS_LIMIT_EXCEEDED": 1,
+      "CRASHED": 2
+    }
+  },
+  "skipped_problems": {
+    "custom checker": 179,
+    "input_mode is 'file', not stdio": 8
+  },
+  "skipped_submissions": {
+    "problem not usable": 15629,
+    "problem has no accepted submission": 0
+  },
+  "files": {
+    "train": "train.jsonl",
+    "dev": "dev.jsonl",
+    "test": "test.jsonl"
+  }
+}

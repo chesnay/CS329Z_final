@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/501_A__70228634"
+description = "Repair Codeforces 501/A starting from submission 70228634"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "implementation"]
+
+[metadata]
+difficulty = 900
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "501/A"
+faulty_submission_id = "70228634"
+faulty_verdict = "WRONG_ANSWER"
+split = "test"
+
+[verifier]
+timeout_sec = 120.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

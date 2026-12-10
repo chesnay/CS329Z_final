@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/237_C__207810135"
+description = "Repair Codeforces 237/C starting from submission 207810135"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "binary search", "number theory", "two pointers"]
+
+[metadata]
+difficulty = 1600
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "237/C"
+faulty_submission_id = "207810135"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 165.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

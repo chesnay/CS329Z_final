@@ -1,0 +1,51 @@
+# 513/B1: Permutations
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 9761817 as WRONG_ANSWER. It passed 9 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 2.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+You are given a permutation p of numbers 1, 2, ..., n. Let's define f(p) as the following sum:
+
+$$f(p) = \sum_{i=1}^{n} \sum_{j=i}^{n} \min(p_i, p_{i+1}, \ldots, p_j)$$
+
+Find the lexicographically m-th permutation of length n in the set of permutations having the maximum possible value of f(p).
+
+## Input
+
+The single line of input contains two integers n and m (1 ≤ m ≤ cntn), where cntn is the number of permutations of length n with maximum possible value of f(p).
+
+The problem consists of two subproblems. The subproblems have different constraints on the input. You will get some score for the correct submission of the subproblem. The description of the subproblems follows.
+
+- In subproblem B1 (3 points), the constraint 1 ≤ n ≤ 8 will hold.
+- In subproblem B2 (4 points), the constraint 1 ≤ n ≤ 50 will hold.
+
+## Output
+
+Output n number forming the required permutation.
+
+
+## Note
+
+In the first example, both permutations of numbers {1, 2} yield maximum possible f(p) which is equal to 4. Among them, (2, 1) comes second in lexicographical order.
+
+## Samples
+
+Sample 1 input:
+2 2
+
+Sample 1 output:
+2 1
+
+Sample 2 input:
+3 2
+
+Sample 2 output:
+1 3 2
+
+## Teacher feedback
+
+try again

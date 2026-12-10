@@ -1,0 +1,202 @@
+[
+  {
+    "input": "A>B\r\nC<B\r\nA>C\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "A<B\r\nB>C\r\nC>A\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "A<C\r\nB<A\r\nB>C\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "A<B\r\nA<C\r\nB>C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "B>A\r\nC<B\r\nC>A\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "A>B\r\nB>C\r\nC<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "A>C\r\nA>B\r\nB<C\r\n",
+    "output": "BCA"
+  },
+  {
+    "input": "C<B\r\nB>A\r\nA<C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "C<B\r\nA>B\r\nC<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "C>B\r\nB>A\r\nA<C\r\n",
+    "output": "ABC"
+  },
+  {
+    "input": "C<B\r\nB<A\r\nC>A\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B<C\r\nC<A\r\nA>B\r\n",
+    "output": "BCA"
+  },
+  {
+    "input": "A>B\r\nC<B\r\nC<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "B>A\r\nC>B\r\nA>C\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B<A\r\nC>B\r\nC>A\r\n",
+    "output": "BAC"
+  },
+  {
+    "input": "A<B\r\nC>B\r\nA<C\r\n",
+    "output": "ABC"
+  },
+  {
+    "input": "A<B\r\nC<A\r\nB<C\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "A>C\r\nC<B\r\nB>A\r\n",
+    "output": "CAB"
+  },
+  {
+    "input": "C>A\r\nA<B\r\nB>C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "C>A\r\nC<B\r\nB>A\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "B>C\r\nB>A\r\nA<C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "C<B\r\nC<A\r\nB<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "A<C\r\nA<B\r\nB>C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "B>A\r\nA>C\r\nB>C\r\n",
+    "output": "CAB"
+  },
+  {
+    "input": "B<A\r\nA<C\r\nC<B\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "A<C\r\nB>C\r\nA>B\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B>A\r\nC<A\r\nC>B\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "A>C\r\nC>B\r\nB<A\r\n",
+    "output": "BCA"
+  },
+  {
+    "input": "B<C\r\nB<A\r\nA>C\r\n",
+    "output": "BCA"
+  },
+  {
+    "input": "A>B\r\nC>B\r\nA<C\r\n",
+    "output": "BAC"
+  },
+  {
+    "input": "C<B\r\nC<A\r\nB<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "A<C\r\nA>B\r\nB>C\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B>A\r\nB>C\r\nA<C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "B>C\r\nC<A\r\nB<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "C>A\r\nB>A\r\nB>C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "B<A\r\nB>C\r\nA<C\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B<C\r\nA<B\r\nC>A\r\n",
+    "output": "ABC"
+  },
+  {
+    "input": "C<B\r\nB>A\r\nA>C\r\n",
+    "output": "CAB"
+  },
+  {
+    "input": "A>B\r\nC>A\r\nB<C\r\n",
+    "output": "BAC"
+  },
+  {
+    "input": "A>B\r\nB>C\r\nC<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "B>C\r\nC>A\r\nA>B\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B<A\r\nB>C\r\nC<A\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "C>B\r\nB>A\r\nC>A\r\n",
+    "output": "ABC"
+  },
+  {
+    "input": "A>C\r\nA>B\r\nB>C\r\n",
+    "output": "CBA"
+  },
+  {
+    "input": "B<C\r\nA>B\r\nA<C\r\n",
+    "output": "BAC"
+  },
+  {
+    "input": "C>A\r\nC<B\r\nB>A\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "C>B\r\nA<B\r\nC<A\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "A<C\r\nC<B\r\nA>B\r\n",
+    "output": "Impossible\r\n"
+  },
+  {
+    "input": "B>C\r\nA<B\r\nA<C\r\n",
+    "output": "ACB"
+  },
+  {
+    "input": "C>A\r\nA<B\r\nC>B\r\n",
+    "output": "ABC"
+  }
+]

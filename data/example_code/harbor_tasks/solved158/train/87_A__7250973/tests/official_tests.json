@@ -1,0 +1,230 @@
+[
+  {
+    "input": "3 7\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "5 3\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "2 3\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "31 88\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "8 75\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "32 99\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "77 4\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "27 1\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "84 11\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "4 6\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "52 53\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "397 568\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "22 332\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "419 430\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "638 619\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "393 325\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "876 218\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "552 551\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "906 912\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "999 996\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "652 653\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "3647 7698\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "2661 8975\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "251 9731\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "9886 8671\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "8545 7312\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "4982 2927\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "7660 7658\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "9846 9844\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "9632 9640\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "5036 5037\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "64854 77725\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "4965 85708\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "20393 86640\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "99207 30728\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "77545 13842\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "30362 10712\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "51291 51292\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "55381 55382\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "91560 91550\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "99087 99090\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "983794 986389\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "779183 786727\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "450766 610961\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "664690 630787\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "461363 256765\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "638067 409048\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "929061 929052\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "996219 996216\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "716249 716248\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "782250 782252\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "1 2\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "2 1\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "999999 1000000\r\n",
+    "output": "Equal\r\n"
+  },
+  {
+    "input": "999997 1000000\r\n",
+    "output": "Dasha\r\n"
+  },
+  {
+    "input": "1000000 999993\r\n",
+    "output": "Masha\r\n"
+  },
+  {
+    "input": "999983 999979\r\n",
+    "output": "Masha\r\n"
+  }
+]

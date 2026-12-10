@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/507_B__68372770"
+description = "Repair Codeforces 507/B starting from submission 68372770"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "geometry", "math"]
+
+[metadata]
+difficulty = 1400
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "507/B"
+faulty_submission_id = "68372770"
+faulty_verdict = "RUNTIME_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 111.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

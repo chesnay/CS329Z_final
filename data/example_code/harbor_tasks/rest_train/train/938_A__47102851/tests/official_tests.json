@@ -1,0 +1,198 @@
+[
+  {
+    "input": "5\r\nweird\r\n",
+    "output": "werd\r\n"
+  },
+  {
+    "input": "4\r\nword\r\n",
+    "output": "word\r\n"
+  },
+  {
+    "input": "5\r\naaeaa\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "100\r\naaaaabbbbboyoyoyoyoyacadabbbbbiuiufgiuiuaahjabbbklboyoyoyoyoyaaaaabbbbbiuiuiuiuiuaaaaabbbbbeyiyuyzyw\r\n",
+    "output": "abbbbbocadabbbbbifgihjabbbklbobbbbbibbbbbezyw\r\n"
+  },
+  {
+    "input": "69\r\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n",
+    "output": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n"
+  },
+  {
+    "input": "12\r\nmmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "18\r\nyaywptqwuyiqypwoyw\r\n",
+    "output": "ywptqwuqypwow\r\n"
+  },
+  {
+    "input": "85\r\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n",
+    "output": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n"
+  },
+  {
+    "input": "13\r\nmmmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "10\r\nmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmm\r\n"
+  },
+  {
+    "input": "11\r\nmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "15\r\nmmmmmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "1\r\na\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "14\r\nmmmmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "33\r\nmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm\r\n",
+    "output": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm\r\n"
+  },
+  {
+    "input": "79\r\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n",
+    "output": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n"
+  },
+  {
+    "input": "90\r\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n",
+    "output": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\r\n"
+  },
+  {
+    "input": "2\r\naa\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "18\r\niuiuqpyyaoaetiwliu\r\n",
+    "output": "iqpytiwli\r\n"
+  },
+  {
+    "input": "5\r\nxxxxx\r\n",
+    "output": "xxxxx\r\n"
+  },
+  {
+    "input": "6\r\nxxxahg\r\n",
+    "output": "xxxahg\r\n"
+  },
+  {
+    "input": "3\r\nzcv\r\n",
+    "output": "zcv\r\n"
+  },
+  {
+    "input": "4\r\naepo\r\n",
+    "output": "apo\r\n"
+  },
+  {
+    "input": "5\r\nqqqqq\r\n",
+    "output": "qqqqq\r\n"
+  },
+  {
+    "input": "6\r\naaaaaa\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "4\r\naeta\r\n",
+    "output": "ata\r\n"
+  },
+  {
+    "input": "20\r\nttyttlwaoieulyiluuri\r\n",
+    "output": "ttyttlwalyluri\r\n"
+  },
+  {
+    "input": "1\r\nb\r\n",
+    "output": "b\r\n"
+  },
+  {
+    "input": "3\r\nanc\r\n",
+    "output": "anc\r\n"
+  },
+  {
+    "input": "1\r\ne\r\n",
+    "output": "e\r\n"
+  },
+  {
+    "input": "3\r\naie\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "3\r\nvio\r\n",
+    "output": "vi\r\n"
+  },
+  {
+    "input": "2\r\nea\r\n",
+    "output": "e\r\n"
+  },
+  {
+    "input": "3\r\nuas\r\n",
+    "output": "us\r\n"
+  },
+  {
+    "input": "2\r\nba\r\n",
+    "output": "ba\r\n"
+  },
+  {
+    "input": "2\r\naq\r\n",
+    "output": "aq\r\n"
+  },
+  {
+    "input": "2\r\nya\r\n",
+    "output": "y\r\n"
+  },
+  {
+    "input": "2\r\nou\r\n",
+    "output": "o\r\n"
+  },
+  {
+    "input": "2\r\nbb\r\n",
+    "output": "bb\r\n"
+  },
+  {
+    "input": "7\r\nayylmao\r\n",
+    "output": "alma\r\n"
+  },
+  {
+    "input": "2\r\nab\r\n",
+    "output": "ab\r\n"
+  },
+  {
+    "input": "19\r\nyuouiyaoiiweqrryqqp\r\n",
+    "output": "yweqrryqqp\r\n"
+  },
+  {
+    "input": "25\r\niqypwqpriiioetiuqqqttouei\r\n",
+    "output": "iqypwqpritiqqqtto\r\n"
+  },
+  {
+    "input": "100\r\naaaaabbbbboyoyoyoyoyacadabbbbbiuiufgiuiuaahjabbbklboyoyoyoyoyaaaaabbbbbiuiuiuiuiuaaaaabbbbbeyiyuyzyz\r\n",
+    "output": "abbbbbocadabbbbbifgihjabbbklbobbbbbibbbbbezyz\r\n"
+  },
+  {
+    "input": "17\r\naccccccccccccccca\r\n",
+    "output": "accccccccccccccca\r\n"
+  },
+  {
+    "input": "5\r\nababa\r\n",
+    "output": "ababa\r\n"
+  },
+  {
+    "input": "10\r\naaaaaaaaaa\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "22\r\naaaaabbbbboyoyoyoyoyac\r\n",
+    "output": "abbbbboc\r\n"
+  },
+  {
+    "input": "7\r\nmahmoud\r\n",
+    "output": "mahmod\r\n"
+  }
+]

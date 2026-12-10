@@ -1,0 +1,102 @@
+[
+  {
+    "input": "4\r\nLDUR\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "5\r\nRRRUU\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "6\r\nLLRRRR\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "88\r\nLLUUULRDRRURDDLURRLRDRLLRULRUUDDLLLLRRDDURDURRLDURRLDRRRUULDDLRRRDDRRLUULLURDURUDDDDDLDR\r\n",
+    "output": "76\r\n"
+  },
+  {
+    "input": "89\r\nLDLLLDRDUDURRRRRUDULDDDLLUDLRLRLRLDLDUULRDUDLRRDLUDLURRDDRRDLDUDUUURUUUDRLUDUDLURDLDLLDDU\r\n",
+    "output": "80\r\n"
+  },
+  {
+    "input": "90\r\nRRRDUULLLRDUUDDRLDLRLUDURDRDUUURUURDDRRRURLDDDUUDRLLLULURDRDRURLDRRRRUULDULDDLLLRRLRDLLLLR\r\n",
+    "output": "84\r\n"
+  },
+  {
+    "input": "91\r\nRLDRLRRLLDLULULLURULLRRULUDUULLUDULDUULURUDRUDUURDULDUDDUUUDRRUUDLLRULRULURLDRDLDRURLLLRDDD\r\n",
+    "output": "76\r\n"
+  },
+  {
+    "input": "92\r\nRLRDDLULRLLUURRDDDLDDDLDDUURRRULLRDULDULLLUUULDUDLRLRRDRDRDDULDRLUDRDULDRURUDUULLRDRRLLDRLRR\r\n",
+    "output": "86\r\n"
+  },
+  {
+    "input": "93\r\nRLLURLULRURDDLUURLUDDRDLUURLRDLRRRDUULLRDRRLRLDURRDLLRDDLLLDDDLDRRURLLDRUDULDDRRULRRULRLDRDLR\r\n",
+    "output": "84\r\n"
+  },
+  {
+    "input": "94\r\nRDULDDDLULRDRUDRUUDUUDRRRULDRRUDURUULRDUUDLULLLUDURRDRDLUDRULRRRULUURUDDDDDUDLLRDLDRLLRUUURLUL\r\n",
+    "output": "86\r\n"
+  },
+  {
+    "input": "95\r\nRDLUUULLUURDDRLDLLRRRULRLRDULULRULRUDURLULDDDRLURLDRULDUDUUULLRDDURUULULLDDLDRDRLLLURLRDLLDDDDU\r\n",
+    "output": "86\r\n"
+  },
+  {
+    "input": "96\r\nRDDRLRLLDDULRLRURUDLRLDUDRURLLUUDLLURDLRRUURDRRUDRURLLDLLRDURDURLRLUDURULLLRDUURULUUULRRURRDLURL\r\n",
+    "output": "84\r\n"
+  },
+  {
+    "input": "97\r\nRURDDLRLLRULUDURDLRLLUUDURRLLUDLLLDUDRUULDRUUURURULRDLDRRLLUUUDLLLDDLLLLRLLDUDRRDLLUDLRURUDULRLUR\r\n",
+    "output": "82\r\n"
+  },
+  {
+    "input": "98\r\nRUDURLULLDDLLRDLLRDDLLLLRLDDDDRRRDDRRURLDRLLRUUUDLUUUDDDUDRUURLURUUDUUDRULRRULLRRLRULLULDLUURLULRD\r\n",
+    "output": "92\r\n"
+  },
+  {
+    "input": "99\r\nRRULLDULRRDRULLDUDRUDDDRLLUUDRDDUDURLDDRUUDRRUUURRRURDDLDUURDLRLURRDDLUDDLUDURDRUDDURLURURLRUDRURLD\r\n",
+    "output": "86\r\n"
+  },
+  {
+    "input": "100\r\nUDRLRRLLRRLRRRDDLLDDDLULLDDLURUURUULUDDDRDDLLRDLLUURLRDRLRRLRLLLULDUDDUURRLRDULDRDURRRRRRULDRRDLDRRL\r\n",
+    "output": "88\r\n"
+  },
+  {
+    "input": "1\r\nU\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "5\r\nUUULD\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "1\r\nD\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "5\r\nURLUL\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "5\r\nDDDRU\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "2\r\nLR\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "8\r\nDDRDLDUR\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "6\r\nLLLLUD\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "13\r\nRRRLLLLLLLLLL\r\n",
+    "output": "6\r\n"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "input": "1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "3\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "4\r\n",
+    "output": "37\r\n"
+  },
+  {
+    "input": "5\r\n",
+    "output": "151\r\n"
+  },
+  {
+    "input": "6\r\n",
+    "output": "674\r\n"
+  },
+  {
+    "input": "7\r\n",
+    "output": "3263\r\n"
+  },
+  {
+    "input": "8\r\n",
+    "output": "17007\r\n"
+  },
+  {
+    "input": "9\r\n",
+    "output": "94828\r\n"
+  },
+  {
+    "input": "10\r\n",
+    "output": "562595\r\n"
+  },
+  {
+    "input": "42\r\n",
+    "output": "738186543\r\n"
+  },
+  {
+    "input": "2000\r\n",
+    "output": "323848720\r\n"
+  },
+  {
+    "input": "4000\r\n",
+    "output": "341934157\r\n"
+  },
+  {
+    "input": "2345\r\n",
+    "output": "832335061\r\n"
+  },
+  {
+    "input": "2500\r\n",
+    "output": "544067513\r\n"
+  },
+  {
+    "input": "2780\r\n",
+    "output": "951043097\r\n"
+  },
+  {
+    "input": "2999\r\n",
+    "output": "634360769\r\n"
+  },
+  {
+    "input": "3000\r\n",
+    "output": "949793998\r\n"
+  },
+  {
+    "input": "20\r\n",
+    "output": "654959364\r\n"
+  },
+  {
+    "input": "76\r\n",
+    "output": "130527569\r\n"
+  },
+  {
+    "input": "133\r\n",
+    "output": "334338018\r\n"
+  },
+  {
+    "input": "345\r\n",
+    "output": "838683603\r\n"
+  },
+  {
+    "input": "555\r\n",
+    "output": "31983119\r\n"
+  },
+  {
+    "input": "666\r\n",
+    "output": "86247911\r\n"
+  },
+  {
+    "input": "777\r\n",
+    "output": "765401747\r\n"
+  },
+  {
+    "input": "999\r\n",
+    "output": "867937200\r\n"
+  },
+  {
+    "input": "1234\r\n",
+    "output": "845807965\r\n"
+  },
+  {
+    "input": "1730\r\n",
+    "output": "730878735\r\n"
+  },
+  {
+    "input": "3333\r\n",
+    "output": "938772236\r\n"
+  },
+  {
+    "input": "3555\r\n",
+    "output": "810675957\r\n"
+  },
+  {
+    "input": "3789\r\n",
+    "output": "397160465\r\n"
+  },
+  {
+    "input": "3999\r\n",
+    "output": "124834909\r\n"
+  }
+]

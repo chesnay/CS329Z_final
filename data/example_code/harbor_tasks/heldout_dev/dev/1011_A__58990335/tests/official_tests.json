@@ -1,0 +1,118 @@
+[
+  {
+    "input": "5 3\r\nxyabd\r\n",
+    "output": "29"
+  },
+  {
+    "input": "7 4\r\nproblem\r\n",
+    "output": "34"
+  },
+  {
+    "input": "2 2\r\nab\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "12 1\r\nabaabbaaabbb\r\n",
+    "output": "1"
+  },
+  {
+    "input": "50 13\r\nqwertyuiopasdfghjklzxcvbnmaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "169"
+  },
+  {
+    "input": "50 14\r\nqwertyuiopasdfghjklzxcvbnmaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "1 1\r\na\r\n",
+    "output": "1"
+  },
+  {
+    "input": "50 1\r\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "1"
+  },
+  {
+    "input": "50 2\r\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "13 13\r\nuwgmkyqeiaocs\r\n",
+    "output": "169"
+  },
+  {
+    "input": "13 13\r\nhzdxpbfvrltnj\r\n",
+    "output": "182"
+  },
+  {
+    "input": "1 1\r\nn\r\n",
+    "output": "14"
+  },
+  {
+    "input": "10 8\r\nsmzeblyjqw\r\n",
+    "output": "113"
+  },
+  {
+    "input": "20 20\r\ntzmvhskkyugkuuxpvtbh\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "30 15\r\nwjzolzzkfulwgioksfxmcxmnnjtoav\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "40 30\r\nxumfrflllrrgswehqtsskefixhcxjrxbjmrpsshv\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "50 31\r\nahbyyoxltryqdmvenemaqnbakglgqolxnaifnqtoclnnqiabpz\r\n",
+    "output": "-1"
+  },
+  {
+    "input": "10 7\r\niuiukrxcml\r\n",
+    "output": "99"
+  },
+  {
+    "input": "38 2\r\nvjzarfykmrsrvwbwfwldsulhxtykmjbnwmdufa\r\n",
+    "output": "5"
+  },
+  {
+    "input": "12 6\r\nfwseyrarkwcd\r\n",
+    "output": "61"
+  },
+  {
+    "input": "2 2\r\nac\r\n",
+    "output": "4"
+  },
+  {
+    "input": "1 1\r\nc\r\n",
+    "output": "3"
+  },
+  {
+    "input": "2 2\r\nad\r\n",
+    "output": "5"
+  },
+  {
+    "input": "2 1\r\nac\r\n",
+    "output": "1"
+  },
+  {
+    "input": "4 3\r\nadjz\r\n",
+    "output": "15"
+  },
+  {
+    "input": "3 3\r\naoz\r\n",
+    "output": "42"
+  },
+  {
+    "input": "3 1\r\nzzz\r\n",
+    "output": "26"
+  },
+  {
+    "input": "2 1\r\nxz\r\n",
+    "output": "24"
+  },
+  {
+    "input": "5 1\r\naaddd\r\n",
+    "output": "1"
+  }
+]

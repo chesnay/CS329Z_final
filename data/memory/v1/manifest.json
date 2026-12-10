@@ -1,0 +1,18 @@
+{
+  "content_sha256": "87b2114c5f3be3c5654f8200958ad180b11cb6a38f41849c119281d2a61b6bc9",
+  "created": "2026-12-02T11:30:37Z",
+  "records": 3053,
+  "pool_a": 874,
+  "lessons": 56,
+  "lessons_approved": 37,
+  "sources": {
+    "draft": "outputs/memory_drafts/v1",
+    "source_run": "outputs/runs/train_build_a1_1",
+    "teacher": "teacher_flash",
+    "retrieval": {
+      "k": 2,
+      "max_lessons": 8,
+      "placebo_exclude": 20
+    }
+  }
+}

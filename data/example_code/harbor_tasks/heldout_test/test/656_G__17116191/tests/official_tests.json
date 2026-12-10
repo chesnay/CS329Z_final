@@ -1,0 +1,134 @@
+[
+  {
+    "input": "3 3 2\r\nYYY\r\nNNN\r\nYNY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "4 4 1\r\nNNNY\r\nNNYN\r\nNYNN\r\nYNNN\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "3 5 2\r\nNYNNY\r\nYNNNN\r\nNNYYN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1 10 1\r\nYYYNYNNYNN\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "10 1 5\r\nY\r\nN\r\nN\r\nN\r\nY\r\nN\r\nN\r\nY\r\nN\r\nN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 10 1\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\nNNNNNNNNNN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 10 10\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\nYYYYYYYYYY\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "8 9 1\r\nNYNNYYYYN\r\nNNNYNYNNY\r\nYYNYNYNNN\r\nNYYYNYNNN\r\nYNYNYNYYN\r\nYYNNYYYYY\r\nYYYYNYNYY\r\nNYYNNYYYY\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "5 2 3\r\nNN\r\nNY\r\nYY\r\nNN\r\nNY\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "6 4 5\r\nYNNY\r\nNYYY\r\nNNNY\r\nYNYN\r\nYYYN\r\nYNNY\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "6 1 3\r\nY\r\nY\r\nY\r\nY\r\nY\r\nN\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "6 2 2\r\nYN\r\nNN\r\nYN\r\nNN\r\nYN\r\nNN\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2 4 2\r\nNYNY\r\nNYNY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "9 6 3\r\nNYYYYN\r\nNNNYYN\r\nYYYYYY\r\nNYNNNN\r\nYNNYNY\r\nNNNNNY\r\nYNNYNN\r\nYYYYNY\r\nNNYYYY\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "6 9 6\r\nYYYYNYNNN\r\nYNNYNNNYN\r\nNYYYNNNYY\r\nNYYYNNNNY\r\nYYNYNNNYY\r\nYYYNYYNNN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "9 7 8\r\nYNNNNYN\r\nNNNYYNN\r\nNNYYYNY\r\nNYYNYYY\r\nNNYYNYN\r\nNYYYNNY\r\nYYNYNYY\r\nNYYYYYY\r\nNNYYNYN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "9 1 6\r\nN\r\nN\r\nY\r\nN\r\nY\r\nY\r\nY\r\nY\r\nY\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "7 7 2\r\nNNYNNYN\r\nNNNYYNY\r\nNNNYYNY\r\nYNNNNNY\r\nNNYNYYY\r\nYYNNYYN\r\nNNYYYNY\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "8 4 2\r\nYNYY\r\nYNYY\r\nYNNN\r\nNNNN\r\nNYNN\r\nYNNN\r\nNNYN\r\nNYNN\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "9 10 7\r\nNNYNNYYYYY\r\nYNYYNYYNYN\r\nNYNYYNNNNY\r\nYYYYYYYYYN\r\nYYNYNYYNNN\r\nYYYNNYYYYY\r\nNYYYYYNNNN\r\nNYNNYYYYNN\r\nYYYYYNNYYY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "6 4 2\r\nNNNN\r\nNYYY\r\nNYNN\r\nNYNN\r\nYNNY\r\nNNNN\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3 1 1\r\nN\r\nY\r\nN\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "7 1 3\r\nY\r\nY\r\nY\r\nN\r\nY\r\nY\r\nY\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "9 8 7\r\nNYYNNNYY\r\nYYYNYNNN\r\nYNYNYNNY\r\nNYYYNNNY\r\nNYYYYNYN\r\nNNNNYYNN\r\nYNYYYYYY\r\nNNYNYNYY\r\nNYYNNYYY\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "9 5 9\r\nYYYYN\r\nYYYNN\r\nNNYNN\r\nNNYYY\r\nYNNNN\r\nNYNNN\r\nYYYYN\r\nYNYYN\r\nNNNYN\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "8 4 1\r\nYYYN\r\nNNNN\r\nNYNY\r\nYNNY\r\nYNYY\r\nYNYN\r\nYNNY\r\nNNYN\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "7 9 5\r\nYNNYYYYNN\r\nYNYYYNNYY\r\nYNYYYYYNN\r\nYYNYYNYYN\r\nNNYYNNNYY\r\nYYNYNYYNN\r\nYYNNYYNYN\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "5 8 3\r\nNYYYNNNN\r\nYNNNNNYY\r\nYNYYYNYY\r\nNNNNNYNN\r\nYYYYYYYY\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "5 10 4\r\nYYYYNNNNYN\r\nYYYNYYYNNY\r\nNNNYNYNYNY\r\nYNYNNNNNNY\r\nNNYNYNYNYY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "6 9 6\r\nNYYNNYNYN\r\nYNYNYNNNN\r\nNNYNNYYYY\r\nNNYNNNYNY\r\nNYYYNNYNY\r\nNNYYNNNYN\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "4 4 1\r\nYNYY\r\nNNNY\r\nYNNN\r\nNNYN\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "1 3 1\r\nYYN\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "10 4 5\r\nNNYN\r\nYYNY\r\nYYNY\r\nNYYN\r\nYNYY\r\nYNYY\r\nYYNN\r\nYNYN\r\nYYYY\r\nYYNY\r\n",
+    "output": "4\r\n"
+  }
+]

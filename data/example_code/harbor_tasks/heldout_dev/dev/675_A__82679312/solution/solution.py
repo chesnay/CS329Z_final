@@ -1,0 +1,1 @@
+a,b,c=list(map(int,input().split()));print(["NO","YES"][(b-a==0)or(((b-a)*c>0)and((b-a)%c==0))])

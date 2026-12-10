@@ -1,0 +1,692 @@
+{
+  "note": "descriptive and supplementary; see module docstring",
+  "cohorts": [
+    {
+      "split": "Train",
+      "student": "Ministral 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "B": {
+          "run": "train_build_a1_1",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 1110,
+          "problems": 226,
+          "cost_usd": 26.2358,
+          "solved_within_r": 0.7873873873873873,
+          "mean_rounds": 2.963063063063063
+        }
+      },
+      "comparisons": []
+    },
+    {
+      "split": "Dev",
+      "student": "Ministral 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "dev_student_pilot_ministral",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 0.0647,
+          "solved_within_r": 0.35918367346938773,
+          "mean_rounds": 4.457142857142857
+        },
+        "B": {
+          "run": "dev_student_pilot_ministral",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 5.429,
+          "solved_within_r": 0.8285714285714286,
+          "mean_rounds": 2.763265306122449
+        },
+        "C": {
+          "run": "dev_memory_check_a1_2a",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 6.3034,
+          "solved_within_r": 0.8081632653061225,
+          "mean_rounds": 2.7755102040816326
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 245,
+          "problems": 123,
+          "solved": {
+            "mean": 0.4715447154471545,
+            "low": 0.39635161804612906,
+            "high": 0.5467378128481799,
+            "t": 12.41430255787646,
+            "df": 122,
+            "p_two_sided": 2.2040979227535277e-23
+          },
+          "rounds": {
+            "mean": -1.7073170731707317,
+            "low": -2.0094136509311076,
+            "high": -1.4052204954103555,
+            "t": -11.187828394626221,
+            "df": 122,
+            "p_two_sided": 1.9849326928082862e-20
+          }
+        },
+        {
+          "comparison": "B vs C",
+          "difference": "C - B",
+          "pairs": 245,
+          "problems": 123,
+          "solved": {
+            "mean": -0.02032520325203252,
+            "low": -0.06798852221998385,
+            "high": 0.027338115715918807,
+            "t": -0.8441663476056759,
+            "df": 122,
+            "p_two_sided": 0.4002287253913309
+          },
+          "rounds": {
+            "mean": 0.028455284552845527,
+            "low": -0.17668958022595138,
+            "high": 0.23360014933164241,
+            "t": 0.27458682869715106,
+            "df": 122,
+            "p_two_sided": 0.784098117532008
+          }
+        }
+      ]
+    },
+    {
+      "split": "Dev",
+      "student": "Llama 3.2 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "dev_student_pilot_llama_3b",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 244,
+          "problems": 123,
+          "cost_usd": 0.0,
+          "solved_within_r": 0.09016393442622951,
+          "mean_rounds": 5.618852459016393
+        },
+        "B": {
+          "run": "dev_student_pilot_llama_3b",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 8.1258,
+          "solved_within_r": 0.4122448979591837,
+          "mean_rounds": 4.538775510204082
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 244,
+          "problems": 123,
+          "solved": {
+            "mean": 0.32113821138211385,
+            "low": 0.25341001240621436,
+            "high": 0.38886641035801334,
+            "t": 9.386417678929664,
+            "df": 122,
+            "p_two_sided": 4.377391649696571e-16
+          },
+          "rounds": {
+            "mean": -1.0772357723577235,
+            "low": -1.3314774904138234,
+            "high": -0.8229940543016235,
+            "t": -8.387670679562751,
+            "df": 122,
+            "p_two_sided": 1.0193201749559397e-13
+          }
+        }
+      ]
+    },
+    {
+      "split": "Dev",
+      "student": "Llama 3.2 1B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "dev_student_pilot_llama_1b",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 0.0,
+          "solved_within_r": 0.024489795918367346,
+          "mean_rounds": 5.881632653061224
+        },
+        "B": {
+          "run": "dev_student_pilot_llama_1b",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 245,
+          "problems": 123,
+          "cost_usd": 9.1894,
+          "solved_within_r": 0.02857142857142857,
+          "mean_rounds": 5.8612244897959185
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 245,
+          "problems": 123,
+          "solved": {
+            "mean": 0.0040650406504065045,
+            "low": -0.017300388553760336,
+            "high": 0.025430469854573347,
+            "t": 0.37664368455647723,
+            "df": 122,
+            "p_two_sided": 0.7070926873948271
+          },
+          "rounds": {
+            "mean": -0.02032520325203252,
+            "low": -0.12150259446735724,
+            "high": 0.0808521879632922,
+            "t": -0.397675502448076,
+            "df": 122,
+            "p_two_sided": 0.6915643589509228
+          }
+        }
+      ]
+    },
+    {
+      "split": "Dev (teacher pilot)",
+      "student": "Ministral 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "B": {
+          "run": "dev_teacher_pilot_flash",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 123,
+          "problems": 123,
+          "cost_usd": 2.481,
+          "solved_within_r": 0.8455284552845529,
+          "mean_rounds": 2.5365853658536586
+        }
+      },
+      "comparisons": []
+    },
+    {
+      "split": "Dev (teacher pilot)",
+      "student": "Ministral 3B",
+      "teacher": "Pro",
+      "conditions": {
+        "B": {
+          "run": "dev_teacher_pilot_pro",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 123,
+          "problems": 123,
+          "cost_usd": 8.3419,
+          "solved_within_r": 0.7967479674796748,
+          "mean_rounds": 2.658536585365854
+        }
+      },
+      "comparisons": []
+    },
+    {
+      "split": "Test",
+      "student": "Ministral 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_tier1",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 0.1053,
+          "solved_within_r": 0.343811394891945,
+          "mean_rounds": 4.5265225933202355
+        },
+        "B": {
+          "run": "test_tier1",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 9.7355,
+          "solved_within_r": 0.8290766208251473,
+          "mean_rounds": 2.6483300589390963
+        },
+        "C": {
+          "run": "test_tier1",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 11.1319,
+          "solved_within_r": 0.8526522593320236,
+          "mean_rounds": 2.538310412573674
+        },
+        "D": {
+          "run": "test_tier2",
+          "condition": "A1-R",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 10.8075,
+          "solved_within_r": 0.8231827111984283,
+          "mean_rounds": 2.6286836935166993
+        },
+        "E": {
+          "run": "test_tier2",
+          "condition": "A1-L",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 11.1435,
+          "solved_within_r": 0.8290766208251473,
+          "mean_rounds": 2.7779960707269153
+        },
+        "P": {
+          "run": "test_tier2",
+          "condition": "A1-P",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 11.096,
+          "solved_within_r": 0.8546168958742633,
+          "mean_rounds": 2.5540275049115913
+        },
+        "C(b)": {
+          "run": "test_tier3_pool_b",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 10.9945,
+          "solved_within_r": 0.8585461689587426,
+          "mean_rounds": 2.5284872298624754
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.48173076923076924,
+            "low": 0.41865456985197697,
+            "high": 0.5448069686095616,
+            "t": 15.146749034640614,
+            "df": 103,
+            "p_two_sided": 5.849459734333829e-28
+          },
+          "rounds": {
+            "mean": -1.8817307692307692,
+            "low": -2.1292684360184095,
+            "high": -1.634193102443129,
+            "t": -15.076368833733797,
+            "df": 103,
+            "p_two_sided": 8.152739331308077e-28
+          }
+        },
+        {
+          "comparison": "B vs C",
+          "difference": "C - B",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.020192307692307693,
+            "low": -0.016605077167664194,
+            "high": 0.05698969255227958,
+            "t": 1.0883023344941503,
+            "df": 103,
+            "p_two_sided": 0.27900161674615587
+          },
+          "rounds": {
+            "mean": -0.0985576923076923,
+            "low": -0.24400404113244284,
+            "high": 0.046888656517058216,
+            "t": -1.34390405070243,
+            "df": 103,
+            "p_two_sided": 0.181932297119409
+          }
+        },
+        {
+          "comparison": "C vs D",
+          "difference": "C - D",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.025961538461538463,
+            "low": -0.008423279527150575,
+            "high": 0.0603463564502275,
+            "t": 1.4974221585486815,
+            "df": 103,
+            "p_two_sided": 0.13734175128469878
+          },
+          "rounds": {
+            "mean": -0.07403846153846154,
+            "low": -0.22212133337357326,
+            "high": 0.07404441029665015,
+            "t": -0.9915922367235108,
+            "df": 103,
+            "p_two_sided": 0.3237202430656001
+          }
+        },
+        {
+          "comparison": "C vs E",
+          "difference": "C - E",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.018910256410256412,
+            "low": -0.013631197564555431,
+            "high": 0.05145171038506825,
+            "t": 1.1525002397238708,
+            "df": 103,
+            "p_two_sided": 0.2517833881642001
+          },
+          "rounds": {
+            "mean": -0.22580128205128205,
+            "low": -0.35913268694690725,
+            "high": -0.0924698771556568,
+            "t": -3.3587254772178547,
+            "df": 103,
+            "p_two_sided": 0.001098585266688151
+          }
+        }
+      ]
+    },
+    {
+      "split": "Test",
+      "student": "Llama 3.2 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_llama_3b",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 0.0,
+          "solved_within_r": 0.11394891944990176,
+          "mean_rounds": 5.538310412573674
+        },
+        "B": {
+          "run": "test_llama_3b",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 15.0697,
+          "solved_within_r": 0.44597249508840864,
+          "mean_rounds": 4.335952848722986
+        },
+        "C": {
+          "run": "test_llama_3b",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 17.033,
+          "solved_within_r": 0.4931237721021611,
+          "mean_rounds": 4.12770137524558
+        },
+        "D": {
+          "run": "test_llama_3b_rq2",
+          "condition": "A1-R",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 16.987,
+          "solved_within_r": 0.4381139489194499,
+          "mean_rounds": 4.326129666011788
+        },
+        "E": {
+          "run": "test_llama_3b_rq2",
+          "condition": "A1-L",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 15.8874,
+          "solved_within_r": 0.481335952848723,
+          "mean_rounds": 4.220039292730845
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.3331730769230769,
+            "low": 0.27467954252352617,
+            "high": 0.39166661132262776,
+            "t": 11.296465912828506,
+            "df": 103,
+            "p_two_sided": 9.830267475455284e-20
+          },
+          "rounds": {
+            "mean": -1.2048076923076922,
+            "low": -1.4351430243766343,
+            "high": -0.9744723602387505,
+            "t": -10.373796655677245,
+            "df": 103,
+            "p_two_sided": 1.0908103279847374e-17
+          }
+        },
+        {
+          "comparison": "B vs C",
+          "difference": "C - B",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.04663461538461538,
+            "low": 0.005196739265593692,
+            "high": 0.08807249150363707,
+            "t": 2.231986029688239,
+            "df": 103,
+            "p_two_sided": 0.02778160691150727
+          },
+          "rounds": {
+            "mean": -0.1951923076923077,
+            "low": -0.3648265569530904,
+            "high": -0.02555805843152495,
+            "t": -2.2820739730843886,
+            "df": 103,
+            "p_two_sided": 0.024541135326870907
+          }
+        },
+        {
+          "comparison": "C vs D",
+          "difference": "C - D",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.05913461538461539,
+            "low": 0.006208012127782166,
+            "high": 0.11206121864144863,
+            "t": 2.2158905954754395,
+            "df": 103,
+            "p_two_sided": 0.02889955475729348
+          },
+          "rounds": {
+            "mean": -0.19855769230769232,
+            "low": -0.38351237923884274,
+            "high": -0.013603005376541938,
+            "t": -2.1291288063945966,
+            "df": 103,
+            "p_two_sided": 0.03562717521431891
+          }
+        },
+        {
+          "comparison": "C vs E",
+          "difference": "C - E",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.019230769230769232,
+            "low": -0.025304493096515043,
+            "high": 0.06376603155805351,
+            "t": 0.8563931837094215,
+            "df": 103,
+            "p_two_sided": 0.39376834184371634
+          },
+          "rounds": {
+            "mean": -0.10432692307692307,
+            "low": -0.2618659932536793,
+            "high": 0.05321214709983321,
+            "t": -1.3133748069025213,
+            "df": 103,
+            "p_two_sided": 0.19197490740988224
+          }
+        }
+      ]
+    },
+    {
+      "split": "Test (replication)",
+      "student": "Llama 3.2 3B",
+      "teacher": "Flash",
+      "conditions": {
+        "B": {
+          "run": "test_llama_3b_rep2",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 15.4005,
+          "solved_within_r": 0.4381139489194499,
+          "mean_rounds": 4.3339882121807465
+        },
+        "C": {
+          "run": "test_llama_3b_rep2",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 17.6282,
+          "solved_within_r": 0.4656188605108055,
+          "mean_rounds": 4.255402750491159
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "B vs C",
+          "difference": "C - B",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.021153846153846155,
+            "low": -0.02149425268345539,
+            "high": 0.06380194499114769,
+            "t": 0.9837171115417411,
+            "df": 103,
+            "p_two_sided": 0.327559741607133
+          },
+          "rounds": {
+            "mean": -0.04951923076923077,
+            "low": -0.24552468320753418,
+            "high": 0.14648622166907266,
+            "t": -0.5010560351237747,
+            "df": 103,
+            "p_two_sided": 0.6174008193488637
+          }
+        }
+      ]
+    },
+    {
+      "split": "Test",
+      "student": "Llama 3.2 1B",
+      "teacher": "Flash",
+      "conditions": {
+        "A": {
+          "run": "test_llama_1b",
+          "condition": "A1-0",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 0.0,
+          "solved_within_r": 0.03339882121807466,
+          "mean_rounds": 5.846758349705304
+        },
+        "B": {
+          "run": "test_llama_1b",
+          "condition": "A1-1",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 17.6425,
+          "solved_within_r": 0.07465618860510806,
+          "mean_rounds": 5.736738703339882
+        },
+        "C": {
+          "run": "test_llama_1b",
+          "condition": "A1-2",
+          "complete": true,
+          "episodes": 509,
+          "problems": 104,
+          "cost_usd": 21.1966,
+          "solved_within_r": 0.060903732809430254,
+          "mean_rounds": 5.764243614931238
+        }
+      },
+      "comparisons": [
+        {
+          "comparison": "A vs B",
+          "difference": "B - A",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": 0.04038461538461539,
+            "low": 0.014178011811447587,
+            "high": 0.0665912189577832,
+            "t": 3.056228155211213,
+            "df": 103,
+            "p_two_sided": 0.0028548220160543284
+          },
+          "rounds": {
+            "mean": -0.1076923076923077,
+            "low": -0.20248970006906206,
+            "high": -0.01289491531555334,
+            "t": -2.2530397425408286,
+            "df": 103,
+            "p_two_sided": 0.026376495898893498
+          }
+        },
+        {
+          "comparison": "B vs C",
+          "difference": "C - B",
+          "pairs": 509,
+          "problems": 104,
+          "solved": {
+            "mean": -0.016346153846153847,
+            "low": -0.04163888461963917,
+            "high": 0.008946576927331473,
+            "t": -1.2817414267506702,
+            "df": 103,
+            "p_two_sided": 0.2028111283884976
+          },
+          "rounds": {
+            "mean": 0.041346153846153845,
+            "low": -0.0687192908213606,
+            "high": 0.1514115985136683,
+            "t": 0.7450144293249402,
+            "df": 103,
+            "p_two_sided": 0.45795960475496034
+          }
+        }
+      ]
+    }
+  ]
+}

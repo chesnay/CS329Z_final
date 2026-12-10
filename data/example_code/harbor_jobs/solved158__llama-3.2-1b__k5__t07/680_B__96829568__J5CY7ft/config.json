@@ -1,0 +1,16 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_tasks/solved158/train/680_B__96829568",
+        "source": "train"
+    },
+    "trial_name": "680_B__96829568__J5CY7ft",
+    "trials_dir": "data/example_code/harbor_jobs/solved158__llama-3.2-1b__k5__t07",
+    "agent": {
+        "name": "tagent.agents.rewrite_student:RewriteStudent",
+        "model_name": "openrouter/meta-llama/llama-3.2-1b-instruct",
+        "kwargs": {
+            "temperature": 0.7
+        }
+    },
+    "job_id": "baf6e8ec-446f-477a-83dd-ada1f0434504"
+}

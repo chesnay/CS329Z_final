@@ -1,0 +1,1 @@
+I= lambda:map(int,input().split()); c,m=I(); b=sorted(I());print(min(y-z for z,y in zip( b, b[c-1:])) )

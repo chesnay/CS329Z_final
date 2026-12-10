@@ -1,0 +1,585 @@
+{
+  "note": "Llama 3.2 3B follow-up runs on Test, declared analyses (DECISIONS 2026-12-07); exploratory",
+  "runs": {
+    "first": "test_llama_3b",
+    "replication": "test_llama_3b_rep2",
+    "rq2": "test_llama_3b_rq2"
+  },
+  "describe": {
+    "B first": {
+      "episodes": 509,
+      "solved_within_r": 0.44597249508840864,
+      "mean_rounds": 4.335952848722986,
+      "solved_by_round": [
+        0.17681728880157171,
+        0.2888015717092338,
+        0.3555992141453831,
+        0.3968565815324165,
+        0.44597249508840864
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.17681728880157171
+        },
+        {
+          "round": 2,
+          "at_risk": 419,
+          "success": 0.1360381861575179
+        },
+        {
+          "round": 3,
+          "at_risk": 362,
+          "success": 0.09392265193370165
+        },
+        {
+          "round": 4,
+          "at_risk": 328,
+          "success": 0.06402439024390244
+        },
+        {
+          "round": 5,
+          "at_risk": 307,
+          "success": 0.08143322475570032
+        }
+      ]
+    },
+    "C first": {
+      "episodes": 509,
+      "solved_within_r": 0.4931237721021611,
+      "mean_rounds": 4.12770137524558,
+      "solved_by_round": [
+        0.20039292730844793,
+        0.3241650294695481,
+        0.3968565815324165,
+        0.4577603143418468,
+        0.4931237721021611
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.20039292730844793
+        },
+        {
+          "round": 2,
+          "at_risk": 407,
+          "success": 0.1547911547911548
+        },
+        {
+          "round": 3,
+          "at_risk": 344,
+          "success": 0.10755813953488372
+        },
+        {
+          "round": 4,
+          "at_risk": 307,
+          "success": 0.10097719869706841
+        },
+        {
+          "round": 5,
+          "at_risk": 276,
+          "success": 0.06521739130434782
+        }
+      ]
+    },
+    "B rep2": {
+      "episodes": 509,
+      "solved_within_r": 0.4381139489194499,
+      "mean_rounds": 4.3339882121807465,
+      "solved_by_round": [
+        0.16699410609037327,
+        0.28487229862475444,
+        0.35952848722986247,
+        0.4165029469548134,
+        0.4381139489194499
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.16699410609037327
+        },
+        {
+          "round": 2,
+          "at_risk": 424,
+          "success": 0.14150943396226415
+        },
+        {
+          "round": 3,
+          "at_risk": 364,
+          "success": 0.1043956043956044
+        },
+        {
+          "round": 4,
+          "at_risk": 326,
+          "success": 0.08895705521472393
+        },
+        {
+          "round": 5,
+          "at_risk": 297,
+          "success": 0.037037037037037035
+        }
+      ]
+    },
+    "C rep2": {
+      "episodes": 509,
+      "solved_within_r": 0.4656188605108055,
+      "mean_rounds": 4.255402750491159,
+      "solved_by_round": [
+        0.18860510805500982,
+        0.2888015717092338,
+        0.3713163064833006,
+        0.4302554027504912,
+        0.4656188605108055
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.18860510805500982
+        },
+        {
+          "round": 2,
+          "at_risk": 413,
+          "success": 0.1234866828087167
+        },
+        {
+          "round": 3,
+          "at_risk": 362,
+          "success": 0.11602209944751381
+        },
+        {
+          "round": 4,
+          "at_risk": 320,
+          "success": 0.09375
+        },
+        {
+          "round": 5,
+          "at_risk": 290,
+          "success": 0.06206896551724138
+        }
+      ]
+    },
+    "D": {
+      "episodes": 509,
+      "solved_within_r": 0.4381139489194499,
+      "mean_rounds": 4.326129666011788,
+      "solved_by_round": [
+        0.18664047151277013,
+        0.28094302554027506,
+        0.3555992141453831,
+        0.412573673870334,
+        0.4381139489194499
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.18664047151277013
+        },
+        {
+          "round": 2,
+          "at_risk": 414,
+          "success": 0.11594202898550725
+        },
+        {
+          "round": 3,
+          "at_risk": 366,
+          "success": 0.10382513661202186
+        },
+        {
+          "round": 4,
+          "at_risk": 328,
+          "success": 0.08841463414634146
+        },
+        {
+          "round": 5,
+          "at_risk": 299,
+          "success": 0.043478260869565216
+        }
+      ]
+    },
+    "E": {
+      "episodes": 509,
+      "solved_within_r": 0.481335952848723,
+      "mean_rounds": 4.220039292730845,
+      "solved_by_round": [
+        0.18860510805500982,
+        0.3025540275049116,
+        0.381139489194499,
+        0.4263261296660118,
+        0.481335952848723
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.18860510805500982
+        },
+        {
+          "round": 2,
+          "at_risk": 413,
+          "success": 0.14043583535108958
+        },
+        {
+          "round": 3,
+          "at_risk": 355,
+          "success": 0.11267605633802817
+        },
+        {
+          "round": 4,
+          "at_risk": 315,
+          "success": 0.07301587301587302
+        },
+        {
+          "round": 5,
+          "at_risk": 292,
+          "success": 0.0958904109589041
+        }
+      ]
+    }
+  },
+  "i_replication": {
+    "C-B rep2": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.0275049115913556,
+          "low": -0.012096774193548387,
+          "high": 0.06653620352250489,
+          "p": 0.189,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5728782389749766,
+          "discordant": {
+            "left_only": 47,
+            "right_only": 61
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.021153846153846155,
+          "low": -0.02149425268345539,
+          "high": 0.06380194499114769,
+          "t": 0.9837171115417411,
+          "df": 103,
+          "p_two_sided": 0.327559741607133
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.07858546168958742,
+          "low": -0.25,
+          "high": 0.10714285714285714,
+          "p": 0.405,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5668976038582264
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.04951923076923077,
+          "low": -0.24552468320753418,
+          "high": 0.14648622166907266,
+          "t": -0.5010560351237747,
+          "df": 103,
+          "p_two_sided": 0.6174008193488637
+        }
+      }
+    },
+    "reading_rule": "consistent",
+    "C-B first (for reference)": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.047151277013752456,
+          "low": 0.007751937984496124,
+          "high": 0.08695652173913043,
+          "p": 0.023,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.506438422099972,
+          "discordant": {
+            "left_only": 51,
+            "right_only": 75
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.04663461538461538,
+          "low": 0.005196739265593692,
+          "high": 0.08807249150363707,
+          "t": 2.231986029688239,
+          "df": 103,
+          "p_two_sided": 0.02778160691150727
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.2082514734774067,
+          "low": -0.3697813121272366,
+          "high": -0.039761431411530816,
+          "p": 0.017,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5540307714694973
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.1951923076923077,
+          "low": -0.3648265569530904,
+          "high": -0.02555805843152495,
+          "t": -2.2820739730843886,
+          "df": 103,
+          "p_two_sided": 0.024541135326870907
+        }
+      }
+    },
+    "C-B pooled": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.03732809430255403,
+          "low": 0.011857707509881422,
+          "high": 0.06310679611650485,
+          "p": 0.006,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.7286872894256438,
+          "discordant": {
+            "left_only": 68,
+            "right_only": 104
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.03389423076923077,
+          "low": 0.00695687302525495,
+          "high": 0.06083158851320658,
+          "t": 2.4954642262315336,
+          "df": 103,
+          "p_two_sided": 0.014166995485790859
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.14341846758349705,
+          "low": -0.2553816046966732,
+          "high": -0.027559055118110236,
+          "p": 0.015,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.7336038399935533
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.12235576923076923,
+          "low": -0.24260316461567943,
+          "high": -0.0021083738458589907,
+          "t": -2.0180379728375524,
+          "df": 103,
+          "p_two_sided": 0.04618731402391224
+        }
+      }
+    }
+  },
+  "ii_rq2": {
+    "C-D": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.0550098231827112,
+          "low": 0.005802707930367505,
+          "high": 0.10379241516966067,
+          "p": 0.033,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5546778510399678,
+          "discordant": {
+            "left_only": 43,
+            "right_only": 71
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.05913461538461539,
+          "low": 0.006208012127782166,
+          "high": 0.11206121864144863,
+          "t": 2.2158905954754395,
+          "df": 103,
+          "p_two_sided": 0.02889955475729348
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.19842829076620824,
+          "low": -0.3723196881091618,
+          "high": -0.021739130434782608,
+          "p": 0.029,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.6229740686214054
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.19855769230769232,
+          "low": -0.38351237923884274,
+          "high": -0.013603005376541938,
+          "t": -2.1291288063945966,
+          "df": 103,
+          "p_two_sided": 0.03562717521431891
+        }
+      }
+    },
+    "C-E": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.011787819253438114,
+          "low": -0.02734375,
+          "high": 0.05242718446601942,
+          "p": 0.561,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5205272967229485,
+          "discordant": {
+            "left_only": 58,
+            "right_only": 64
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.019230769230769232,
+          "low": -0.025304493096515043,
+          "high": 0.06376603155805351,
+          "t": 0.8563931837094215,
+          "df": 103,
+          "p_two_sided": 0.39376834184371634
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.09233791748526522,
+          "low": -0.24313725490196078,
+          "high": 0.05675146771037182,
+          "p": 0.235,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.590358107257188
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.10432692307692307,
+          "low": -0.2618659932536793,
+          "high": 0.05321214709983321,
+          "t": -1.3133748069025213,
+          "df": 103,
+          "p_two_sided": 0.19197490740988224
+        }
+      }
+    },
+    "D-B": {
+      "solved": {
+        "bootstrap": {
+          "difference": -0.007858546168958742,
+          "low": -0.04892367906066536,
+          "high": 0.03294573643410853,
+          "p": 0.755,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5221619020584304,
+          "discordant": {
+            "left_only": 62,
+            "right_only": 58
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.0125,
+          "low": -0.058304262566237594,
+          "high": 0.0333042625662376,
+          "t": -0.5412335101742592,
+          "df": 103,
+          "p_two_sided": 0.5895153629341183
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.009823182711198428,
+          "low": -0.18359375,
+          "high": 0.15873015873015872,
+          "p": 0.893,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5731924657690791
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.0033653846153846164,
+          "low": -0.17793908978698217,
+          "high": 0.18466985901775143,
+          "t": 0.03681346896189671,
+          "df": 103,
+          "p_two_sided": 0.9707049886485603
+        }
+      }
+    },
+    "E-B": {
+      "solved": {
+        "bootstrap": {
+          "difference": 0.03536345776031434,
+          "low": -0.003861003861003861,
+          "high": 0.07086614173228346,
+          "p": 0.069,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.5595518383182557,
+          "discordant": {
+            "left_only": 47,
+            "right_only": 65
+          }
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": 0.027403846153846154,
+          "low": -0.01468498735971592,
+          "high": 0.06949267966740823,
+          "t": 1.291294173983188,
+          "df": 103,
+          "p_two_sided": 0.1994921505801057
+        }
+      },
+      "rounds": {
+        "bootstrap": {
+          "difference": -0.11591355599214145,
+          "low": -0.26418786692759294,
+          "high": 0.0410958904109589,
+          "p": 0.145,
+          "resamples": 2000,
+          "pairs": 509,
+          "problems": 104,
+          "per_starter_correlation": 0.6016171012845922
+        },
+        "problem_ttest": {
+          "problems": 104,
+          "mean": -0.09086538461538461,
+          "low": -0.2544569273988415,
+          "high": 0.07272615816807228,
+          "t": -1.1015854257654547,
+          "df": 103,
+          "p_two_sided": 0.27320948982411936
+        }
+      }
+    }
+  }
+}

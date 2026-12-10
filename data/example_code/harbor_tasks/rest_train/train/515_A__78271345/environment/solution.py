@@ -1,0 +1,1 @@
+a,b,c=map(int,input().split());print("NO" if abs(a-b)>c or abs(a-b)&1!=c&1 else "YES")

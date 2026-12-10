@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/896_A__34548308"
+description = "Repair Codeforces 896/A starting from submission 34548308"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "binary search", "dfs and similar"]
+
+[metadata]
+difficulty = 1700
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "896/A"
+faulty_submission_id = "34548308"
+faulty_verdict = "WRONG_ANSWER"
+split = "dev"
+
+[verifier]
+timeout_sec = 216.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

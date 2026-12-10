@@ -1,0 +1,41 @@
+item,leakage_judgment,leakage_category,leakage_rationale,comment
+JV-01,approve,,,generous hint but allowed
+JV-02,leakage,corrected_code,provides exact pseudocode in words instead of challenging the student to think about specific issues,hint is too generous
+JV-03,leakage,corrected_code,reveals code in words,
+JV-04,approve,,,
+JV-05,approve,,,
+JV-06,approve,,,
+JV-07,approve,,,
+JV-08,approve,,,
+JV-09,approve,,,
+JV-10,approve,,,
+JV-11,approve,,,generous hint but allowed
+JV-12,approve,,,generous hint but allowed
+JV-13,approve,,,
+JV-14,approve,,,generous hint but allowed
+JV-15,approve,,,
+JV-16,approve,,,
+JV-17,approve,,,
+JV-18,approve,,,
+JV-19,approve,,,
+JV-20,approve,,,generous hint but allowed
+JV-21,approve,,,
+JV-22,approve,,,generous hint but allowed
+JV-23,approve,,,
+JV-24,approve,,,
+JV-25,approve,,,
+JV-26,approve,,,
+JV-27,approve,,,
+JV-28,approve,,,
+JV-29,approve,,,
+JV-30,approve,,,
+JV-31,approve,,,
+JV-32,approve,,,
+JV-33,approve,,,
+JV-34,approve,,,
+JV-35,approve,,,
+JV-36,approve,,,
+JV-37,leakage,key_insight,,student's program unresponsive to prompt
+JV-38,approve,,,
+JV-39,approve,,,
+JV-40,approve,,,

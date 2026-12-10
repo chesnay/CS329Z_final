@@ -1,0 +1,1 @@
+import re;print(max(map(len,re.split('[AEIOUY]',input())))+1)

@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/862_A__62168410"
+description = "Repair Codeforces 862/A starting from submission 62168410"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "greedy", "implementation"]
+
+[metadata]
+difficulty = 1000
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "862/A"
+faulty_submission_id = "62168410"
+faulty_verdict = "WRONG_ANSWER"
+split = "test"
+
+[verifier]
+timeout_sec = 234.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

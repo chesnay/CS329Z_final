@@ -1,0 +1,1 @@
+*o,=map(int,input().split());print(max(o)-min(o))

@@ -1,0 +1,142 @@
+[
+  {
+    "input": "Is it a melon?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "Is it an apple?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "  Is     it a banana ?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "Is   it an apple  and a  banana   simultaneouSLY?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "oHtSbDwzHb?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "sZecYdUvZHrXx?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "uMtXK?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "U?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "aqFDkCUKeHMyvZFcAyWlMUSQTFomtaWjoKLVyxLCw vcufPBFbaljOuHWiDCROYTcmbgzbaqHXKPOYEbuEtRqqoxBbOETCsQzhw?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "dJcNqQiFXzcbsj fItCpBLyXOnrSBPebwyFHlxUJHqCUzzCmcAvMiKL NunwOXnKeIxUZmBVwiCUfPkjRAkTPbkYCmwRRnDSLaz?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "gxzXbdcAQMuFKuuiPohtMgeypr wpDIoDSyOYTdvylcg SoEBZjnMHHYZGEqKgCgBeTbyTwyGuPZxkxsnSczotBdYyfcQsOVDVC?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "FQXBisXaJFMiHFQlXjixBDMaQuIbyqSBKGsBfTmBKCjszlGVZxEOqYYqRTUkGpSDDAoOXyXcQbHcPaegeOUBNeSD JiKOdECPOF?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "YhCuZnrWUBEed?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "hh?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "whU?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "fgwg?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "GlEmEPKrYcOnBNJUIFjszWUyVdvWw DGDjoCMtRJUburkPToCyDrOtMr?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "n?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "BueDOlxgzeNlxrzRrMbKiQdmGujEKmGxclvaPpTuHmTqBp?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "iehvZNQXDGCuVmJPOEysLyUryTdfaIxIuTzTadDbqRQGoCLXkxnyfWSGoLXebNnQQNTqAQJebbyYvHOfpUnXeWdjx?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "                                                                                                J  ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "       j                                                                                           ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "                         o                           ?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "                                                              T             ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "                      q             ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "       j                                                                                     ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "                                                   c  ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "         B  ?\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "LuhxDHVwMPTtUIUMIQTuQETgXCOQPsfdFlyHvpfOVedjUTpGLAZGOHloIjJJtOLAlHPivzA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wmztmzFfwbGyOmNHENUFMTsFEMWYA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "wGsfZCSwN PEUhNUrLfABrxA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "mCDHENXjYbgMdBimAdPnewaHfpGWowjWrVAdvWczjw  iDcUbyzMsmsnwbviiKiAyGVA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ARIWnwqFqxsQXsXXzHqvFjxOCttAGPUzDtWzsenPYdNXuFOIUGYZsLLK IaoxiyjBBRThoelwdPTkuCQfcBLUEJpCPIrVZlvUWA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": " PslvVpgpN BXkMFBEVXsyZFIQbBEFxGkYTeXKrOdcmhbiTUatYRUoYAayrchqbksswIlfIjerZPqptvCGnMUhyrQSvwltRhFzA?\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "HpBkttwSjBXDmyleGiRWNUMPaAIE uzTrp KJDzaUiCdsMYOoWKHoUhWUoecCPmACymMUUbGav UMRpCytPETwNFAObZJA?\r\n",
+    "output": "YES\r\n"
+  }
+]

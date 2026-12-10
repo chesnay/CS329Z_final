@@ -1,0 +1,1 @@
+a=int(input()) print(2)if a%2==0 else print(1)

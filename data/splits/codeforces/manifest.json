@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-10-14T12:35:10+00:00",
+  "script": "scripts/split_codeforces_problems.py",
+  "input": "data/interim/codeforces_official_subset/problems.parquet",
+  "input_problem_ids_sha256": "6df952a6ec37bdf51ee31ec3d0fb356f653308c5503c16670c768d65b45611ae",
+  "input_subset_created_utc": "2026-10-14T12:34:23+00:00",
+  "seed": 20261014,
+  "proportions": {
+    "train": 0.6,
+    "dev": 0.2,
+    "test": 0.2
+  },
+  "grouping": "contest, merged with contests named in aliases",
+  "stratification": "rating band of the group's median rating: 800-1100, 1200-1500, 1600-1900, 2000+, unrated",
+  "problems": 901,
+  "groups": 519,
+  "largest_group": 14,
+  "splits": {
+    "train": {
+      "problems": 538,
+      "share": 0.597,
+      "contests": 340,
+      "rating_median": 1300,
+      "problems_by_rating_band": {
+        "1200-1500": 152,
+        "1600-1900": 104,
+        "2000+": 63,
+        "800-1100": 214,
+        "unrated": 5
+      },
+      "contest_year_median": 2014.0
+    },
+    "dev": {
+      "problems": 185,
+      "share": 0.205,
+      "contests": 118,
+      "rating_median": 1200,
+      "problems_by_rating_band": {
+        "1200-1500": 50,
+        "1600-1900": 44,
+        "2000+": 17,
+        "800-1100": 72,
+        "unrated": 2
+      },
+      "contest_year_median": 2015
+    },
+    "test": {
+      "problems": 178,
+      "share": 0.198,
+      "contests": 119,
+      "rating_median": 1300,
+      "problems_by_rating_band": {
+        "1200-1500": 39,
+        "1600-1900": 40,
+        "2000+": 22,
+        "800-1100": 76,
+        "unrated": 1
+      },
+      "contest_year_median": 2015.0
+    }
+  }
+}

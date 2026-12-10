@@ -1,0 +1,138 @@
+[
+  {
+    "input": "5\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "12\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "999999\r\n",
+    "output": "200000\r\n"
+  },
+  {
+    "input": "41\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "1000000\r\n",
+    "output": "200000\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "4\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "534204\r\n",
+    "output": "106841\r\n"
+  },
+  {
+    "input": "469569\r\n",
+    "output": "93914\r\n"
+  },
+  {
+    "input": "502877\r\n",
+    "output": "100576\r\n"
+  },
+  {
+    "input": "942212\r\n",
+    "output": "188443\r\n"
+  },
+  {
+    "input": "97\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "53\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "89\r\n",
+    "output": "18\r\n"
+  },
+  {
+    "input": "574\r\n",
+    "output": "115\r\n"
+  },
+  {
+    "input": "716\r\n",
+    "output": "144\r\n"
+  },
+  {
+    "input": "729\r\n",
+    "output": "146\r\n"
+  },
+  {
+    "input": "8901\r\n",
+    "output": "1781\r\n"
+  },
+  {
+    "input": "3645\r\n",
+    "output": "729\r\n"
+  },
+  {
+    "input": "4426\r\n",
+    "output": "886\r\n"
+  },
+  {
+    "input": "46573\r\n",
+    "output": "9315\r\n"
+  },
+  {
+    "input": "86380\r\n",
+    "output": "17276\r\n"
+  },
+  {
+    "input": "94190\r\n",
+    "output": "18838\r\n"
+  },
+  {
+    "input": "999990\r\n",
+    "output": "199998\r\n"
+  },
+  {
+    "input": "999991\r\n",
+    "output": "199999\r\n"
+  },
+  {
+    "input": "999992\r\n",
+    "output": "199999\r\n"
+  },
+  {
+    "input": "999993\r\n",
+    "output": "199999\r\n"
+  },
+  {
+    "input": "999994\r\n",
+    "output": "199999\r\n"
+  },
+  {
+    "input": "999995\r\n",
+    "output": "199999\r\n"
+  },
+  {
+    "input": "999996\r\n",
+    "output": "200000\r\n"
+  },
+  {
+    "input": "999997\r\n",
+    "output": "200000\r\n"
+  },
+  {
+    "input": "999998\r\n",
+    "output": "200000\r\n"
+  }
+]

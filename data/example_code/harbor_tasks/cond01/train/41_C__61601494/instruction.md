@@ -1,0 +1,52 @@
+# 41/C: Email address
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 61601494 as WRONG_ANSWER. It passed 32 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 2.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+Sometimes one has to spell email addresses over the phone. Then one usually pronounces a dot as dot, an at sign as at. As a result, we get something like vasyaatgmaildotcom. Your task is to transform it into a proper email address ([email protected]).
+
+It is known that a proper email address contains only such symbols as . @ and lower-case Latin letters, doesn't start with and doesn't end with a dot. Also, a proper email address doesn't start with and doesn't end with an at sign. Moreover, an email address contains exactly one such symbol as @, yet may contain any number (possible, zero) of dots.
+
+You have to carry out a series of replacements so that the length of the result was as short as possible and it was a proper email address. If the lengths are equal, you should print the lexicographically minimal result.
+
+Overall, two variants of replacement are possible: dot can be replaced by a dot, at can be replaced by an at.
+
+## Input
+
+The first line contains the email address description. It is guaranteed that that is a proper email address with all the dots replaced by dot an the at signs replaced by at. The line is not empty and its length does not exceed 100 symbols.
+
+## Output
+
+Print the shortest email address, from which the given line could be made by the described above replacements. If there are several solutions to that problem, print the lexicographically minimal one (the lexicographical comparison of the lines are implemented with an operator < in modern programming languages).
+
+In the ASCII table the symbols go in this order: . @ ab...z
+
+
+## Samples
+
+Sample 1 input:
+vasyaatgmaildotcom
+
+Sample 1 output:
+[email protected]
+
+Sample 2 input:
+dotdotdotatdotdotat
+
+Sample 2 output:
+[email protected]
+
+Sample 3 input:
+aatt
+
+Sample 3 output:
+a@t
+
+## Teacher feedback
+
+try again

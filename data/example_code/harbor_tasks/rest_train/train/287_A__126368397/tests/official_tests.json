@@ -1,0 +1,122 @@
+[
+  {
+    "input": "####\r\n.#..\r\n####\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "####\r\n....\r\n####\r\n....\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "....\r\n....\r\n....\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "###.\r\n...#\r\n###.\r\n...#\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".##.\r\n#..#\r\n.##.\r\n#..#\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".#.#\r\n#.#.\r\n.#.#\r\n#.#.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "##..\r\n..##\r\n##..\r\n..##\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "#.#.\r\n#.#.\r\n.#.#\r\n.#.#\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".#.#\r\n#.#.\r\n#.#.\r\n#.#.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".#.#\r\n#.#.\r\n#.#.\r\n.#.#\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "#.#.\r\n#.#.\r\n#.#.\r\n#.#.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".#.#\r\n.#.#\r\n.#.#\r\n.#.#\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "#..#\r\n.##.\r\n####\r\n####\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "#.#.\r\n.###\r\n#.#.\r\n.###\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "#..#\r\n.##.\r\n.##.\r\n#..#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".##.\r\n.#..\r\n##.#\r\n#..#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".##.\r\n##..\r\n#..#\r\n..##\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "##..\r\n##..\r\n..##\r\n..##\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".#..\r\n###.\r\n.#.#\r\n..#.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "####\r\n#...\r\n#.#.\r\n#...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "###.\r\n###.\r\n...#\r\n...#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "####\r\n#..#\r\n.##.\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "#.##\r\n##.#\r\n#.##\r\n##.#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".#.#\r\n#.#.\r\n.#.#\r\n#.##\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "##..\r\n..##\r\n##..\r\n...#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".#..\r\n..##\r\n##..\r\n..##\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "##..\r\n...#\r\n##..\r\n...#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".#..\r\n..#.\r\n.#..\r\n..#.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n....\r\n....\r\n.#.#\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n....\r\n....\r\n...#\r\n",
+    "output": "YES\r\n"
+  }
+]

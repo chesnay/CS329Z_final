@@ -1,0 +1,302 @@
+[
+  {
+    "input": "C E G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "C# B F\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "A B H\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "G H E\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D# B G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D# B F#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "F H E\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "B F# G\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F# H C\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C# F C\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "G# C# E\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D# H G#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "C F A\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "H E G#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "G D# B\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "E C G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "G# C# F\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D# C G#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "C# F B\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D# C G\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "A D F\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "F# H D\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D A F\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D A F#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "C# B F\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "A C F\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D F# H\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "H G# D#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "A D F#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "H E G#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D# B F#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "D# H F#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "A D F#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "B G D#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "E A C#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D H G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "H D F#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "G D# C\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "H D G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "E C G\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "D# A E\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "A F E\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C E F\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "A B C\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "E F D#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C G# G#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F D# G#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "B G D#\r\n",
+    "output": "major\r\n"
+  },
+  {
+    "input": "E E G#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "A G H\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F E A\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "D B E\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "G# C# D\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "D# D# F#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "H B G\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "D C B\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "D B B\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C A H\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F# H F#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "A F F#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C D C\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "G F# A\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C C# D\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C A E\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "A H B\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "B E F#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "G# G# A\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "B C# C#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "C G D#\r\n",
+    "output": "minor\r\n"
+  },
+  {
+    "input": "C B D#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F H F\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "E G# C\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F# F# F#\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "F C F\r\n",
+    "output": "strange\r\n"
+  },
+  {
+    "input": "A F D\r\n",
+    "output": "minor\r\n"
+  }
+]

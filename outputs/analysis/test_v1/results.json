@@ -1,0 +1,671 @@
+{
+  "runs": [
+    "outputs/runs/test_tier1",
+    "outputs/runs/test_tier2"
+  ],
+  "snapshot": "data/memory/v1",
+  "starters": 509,
+  "conditions": {
+    "A1-0": {
+      "episodes": 509,
+      "solved_within_r": 0.343811394891945,
+      "mean_rounds": 4.5265225933202355,
+      "solved_by_round": [
+        0.22789783889980353,
+        0.28094302554027506,
+        0.3005893909626719,
+        0.32023575638506874,
+        0.343811394891945
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.22789783889980353
+        },
+        {
+          "round": 2,
+          "at_risk": 393,
+          "success": 0.06870229007633588
+        },
+        {
+          "round": 3,
+          "at_risk": 366,
+          "success": 0.0273224043715847
+        },
+        {
+          "round": 4,
+          "at_risk": 356,
+          "success": 0.028089887640449437
+        },
+        {
+          "round": 5,
+          "at_risk": 346,
+          "success": 0.03468208092485549
+        }
+      ],
+      "cost_usd": 0.1053
+    },
+    "A1-1": {
+      "episodes": 509,
+      "solved_within_r": 0.8290766208251473,
+      "mean_rounds": 2.6483300589390963,
+      "solved_by_round": [
+        0.3948919449901768,
+        0.6070726915520629,
+        0.7170923379174853,
+        0.8035363457760314,
+        0.8290766208251473
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.3948919449901768
+        },
+        {
+          "round": 2,
+          "at_risk": 308,
+          "success": 0.35064935064935066
+        },
+        {
+          "round": 3,
+          "at_risk": 200,
+          "success": 0.28
+        },
+        {
+          "round": 4,
+          "at_risk": 144,
+          "success": 0.3055555555555556
+        },
+        {
+          "round": 5,
+          "at_risk": 100,
+          "success": 0.13
+        }
+      ],
+      "cost_usd": 9.7355
+    },
+    "A1-2": {
+      "episodes": 509,
+      "solved_within_r": 0.8526522593320236,
+      "mean_rounds": 2.538310412573674,
+      "solved_by_round": [
+        0.4086444007858546,
+        0.6483300589390962,
+        0.7387033398821218,
+        0.8133595284872298,
+        0.8526522593320236
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.4086444007858546
+        },
+        {
+          "round": 2,
+          "at_risk": 301,
+          "success": 0.4053156146179402
+        },
+        {
+          "round": 3,
+          "at_risk": 179,
+          "success": 0.2569832402234637
+        },
+        {
+          "round": 4,
+          "at_risk": 133,
+          "success": 0.2857142857142857
+        },
+        {
+          "round": 5,
+          "at_risk": 95,
+          "success": 0.21052631578947367
+        }
+      ],
+      "cost_usd": 11.1319
+    },
+    "A1-L": {
+      "episodes": 509,
+      "solved_within_r": 0.8290766208251473,
+      "mean_rounds": 2.7779960707269153,
+      "solved_by_round": [
+        0.35363457760314343,
+        0.5677799607072691,
+        0.693516699410609,
+        0.7779960707269156,
+        0.8290766208251473
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.35363457760314343
+        },
+        {
+          "round": 2,
+          "at_risk": 329,
+          "success": 0.331306990881459
+        },
+        {
+          "round": 3,
+          "at_risk": 220,
+          "success": 0.2909090909090909
+        },
+        {
+          "round": 4,
+          "at_risk": 156,
+          "success": 0.27564102564102566
+        },
+        {
+          "round": 5,
+          "at_risk": 113,
+          "success": 0.23008849557522124
+        }
+      ],
+      "cost_usd": 11.1435
+    },
+    "A1-P": {
+      "episodes": 509,
+      "solved_within_r": 0.8546168958742633,
+      "mean_rounds": 2.5540275049115913,
+      "solved_by_round": [
+        0.4263261296660118,
+        0.6227897838899804,
+        0.7367387033398821,
+        0.8055009823182712,
+        0.8546168958742633
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.4263261296660118
+        },
+        {
+          "round": 2,
+          "at_risk": 292,
+          "success": 0.3424657534246575
+        },
+        {
+          "round": 3,
+          "at_risk": 192,
+          "success": 0.3020833333333333
+        },
+        {
+          "round": 4,
+          "at_risk": 134,
+          "success": 0.26119402985074625
+        },
+        {
+          "round": 5,
+          "at_risk": 99,
+          "success": 0.25252525252525254
+        }
+      ],
+      "cost_usd": 11.096
+    },
+    "A1-R": {
+      "episodes": 509,
+      "solved_within_r": 0.8231827111984283,
+      "mean_rounds": 2.6286836935166993,
+      "solved_by_round": [
+        0.3948919449901768,
+        0.6267190569744597,
+        0.7347740667976425,
+        0.7917485265225933,
+        0.8231827111984283
+      ],
+      "per_round_success": [
+        {
+          "round": 1,
+          "at_risk": 509,
+          "success": 0.3948919449901768
+        },
+        {
+          "round": 2,
+          "at_risk": 308,
+          "success": 0.38311688311688313
+        },
+        {
+          "round": 3,
+          "at_risk": 190,
+          "success": 0.2894736842105263
+        },
+        {
+          "round": 4,
+          "at_risk": 135,
+          "success": 0.21481481481481482
+        },
+        {
+          "round": 5,
+          "at_risk": 106,
+          "success": 0.1509433962264151
+        }
+      ],
+      "cost_usd": 10.8075
+    }
+  },
+  "primary_A1-2_minus_A1-1": {
+    "solved": {
+      "difference": 0.023575638506876228,
+      "low": -0.011857707509881422,
+      "high": 0.060240963855421686,
+      "p": 0.2202,
+      "resamples": 10000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.45910597342149373,
+      "discordant": {
+        "left_only": 31,
+        "right_only": 43
+      },
+      "p_holm": 0.2444
+    },
+    "rounds": {
+      "difference": -0.1100196463654224,
+      "low": -0.2446601941747573,
+      "high": 0.028056112224448898,
+      "p": 0.1222,
+      "resamples": 10000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.6271879788535272,
+      "p_holm": 0.2444
+    }
+  },
+  "secondary": [
+    {
+      "left": "A1-0",
+      "right": "A1-1",
+      "question": "teacher effect",
+      "solved": {
+        "difference": 0.48526522593320237,
+        "low": 0.4228456913827655,
+        "high": 0.54296875,
+        "p": 0.0,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.29569845292712194,
+        "discordant": {
+          "left_only": 3,
+          "right_only": 250
+        }
+      },
+      "rounds": {
+        "difference": -1.8781925343811394,
+        "low": -2.104651162790698,
+        "high": -1.6341948310139165,
+        "p": 0.0,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.4276509703307093
+      }
+    },
+    {
+      "left": "A1-1",
+      "right": "A1-R",
+      "question": "RQ2: records only vs no memory",
+      "solved": {
+        "difference": -0.005893909626719057,
+        "low": -0.03747534516765286,
+        "high": 0.025793650793650792,
+        "p": 0.765,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.5556232288764033,
+        "discordant": {
+          "left_only": 34,
+          "right_only": 31
+        }
+      },
+      "rounds": {
+        "difference": -0.019646365422396856,
+        "low": -0.15551181102362205,
+        "high": 0.11530815109343936,
+        "p": 0.807,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.6509385179395503
+      }
+    },
+    {
+      "left": "A1-1",
+      "right": "A1-L",
+      "question": "RQ2: lessons only vs no memory",
+      "solved": {
+        "difference": 0.0,
+        "low": -0.03137254901960784,
+        "high": 0.03373015873015873,
+        "p": 1.0,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.4454431551996513,
+        "discordant": {
+          "left_only": 40,
+          "right_only": 40
+        }
+      },
+      "rounds": {
+        "difference": 0.12966601178781925,
+        "low": 0.001953125,
+        "high": 0.26785714285714285,
+        "p": 0.05,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.6321629366508719
+      }
+    },
+    {
+      "left": "A1-R",
+      "right": "A1-2",
+      "question": "RQ2: adding lessons to records",
+      "solved": {
+        "difference": 0.029469548133595286,
+        "low": -0.003929273084479371,
+        "high": 0.06274509803921569,
+        "p": 0.095,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.4465803021930756,
+        "discordant": {
+          "left_only": 31,
+          "right_only": 46
+        }
+      },
+      "rounds": {
+        "difference": -0.09037328094302555,
+        "low": -0.22879684418145957,
+        "high": 0.05168986083499006,
+        "p": 0.21,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.5683555874533502
+      }
+    },
+    {
+      "left": "A1-L",
+      "right": "A1-2",
+      "question": "RQ2: adding records to lessons",
+      "solved": {
+        "difference": 0.023575638506876228,
+        "low": -0.005905511811023622,
+        "high": 0.0562015503875969,
+        "p": 0.149,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.4296579310206947,
+        "discordant": {
+          "left_only": 33,
+          "right_only": 45
+        }
+      },
+      "rounds": {
+        "difference": -0.23968565815324164,
+        "low": -0.3638132295719844,
+        "high": -0.11904761904761904,
+        "p": 0.0,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.6198804158307489
+      }
+    },
+    {
+      "left": "A1-P",
+      "right": "A1-2",
+      "question": "relevance: placebo vs retrieved memory",
+      "solved": {
+        "difference": -0.0019646365422396855,
+        "low": -0.03696498054474708,
+        "high": 0.031496062992125984,
+        "p": 0.974,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.36318139513123293,
+        "discordant": {
+          "left_only": 41,
+          "right_only": 40
+        }
+      },
+      "rounds": {
+        "difference": -0.015717092337917484,
+        "low": -0.16468253968253968,
+        "high": 0.13052208835341367,
+        "p": 0.831,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.545165715756633
+      }
+    },
+    {
+      "left": "A1-1",
+      "right": "A1-P",
+      "question": "placebo vs no memory",
+      "solved": {
+        "difference": 0.025540275049115914,
+        "low": -0.007797270955165692,
+        "high": 0.05893909626719057,
+        "p": 0.162,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.4641967768469857,
+        "discordant": {
+          "left_only": 30,
+          "right_only": 43
+        }
+      },
+      "rounds": {
+        "difference": -0.09430255402750491,
+        "low": -0.23772102161100198,
+        "high": 0.0437375745526839,
+        "p": 0.188,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104,
+        "per_starter_correlation": 0.5814960081981246
+      }
+    }
+  ],
+  "lesson_coverage_subgroup": {
+    "starters": 347,
+    "uncovered": 162,
+    "A1-2_minus_A1-1": {
+      "solved": {
+        "difference": 0.025936599423631124,
+        "low": -0.019390581717451522,
+        "high": 0.07100591715976332,
+        "p": 0.288,
+        "resamples": 2000,
+        "pairs": 347,
+        "problems": 92,
+        "per_starter_correlation": 0.44467462665263763,
+        "discordant": {
+          "left_only": 23,
+          "right_only": 32
+        }
+      },
+      "rounds": {
+        "difference": -0.09221902017291066,
+        "low": -0.27794561933534745,
+        "high": 0.08683473389355742,
+        "p": 0.313,
+        "resamples": 2000,
+        "pairs": 347,
+        "problems": 92,
+        "per_starter_correlation": 0.6017576799551417
+      }
+    },
+    "A1-L_minus_A1-1": {
+      "solved": {
+        "difference": 0.011527377521613832,
+        "low": -0.02564102564102564,
+        "high": 0.05352112676056338,
+        "p": 0.626,
+        "resamples": 2000,
+        "pairs": 347,
+        "problems": 92,
+        "per_starter_correlation": 0.4506134562337524,
+        "discordant": {
+          "left_only": 26,
+          "right_only": 30
+        }
+      },
+      "rounds": {
+        "difference": 0.09510086455331412,
+        "low": -0.08959537572254335,
+        "high": 0.26,
+        "p": 0.277,
+        "resamples": 2000,
+        "pairs": 347,
+        "problems": 92,
+        "per_starter_correlation": 0.5994576247846874
+      }
+    },
+    "uncovered_A1-2_minus_A1-1": {
+      "solved": {
+        "difference": 0.018518518518518517,
+        "low": -0.041666666666666664,
+        "high": 0.07586206896551724,
+        "p": 0.588,
+        "resamples": 2000,
+        "pairs": 162,
+        "problems": 44,
+        "per_starter_correlation": 0.4924967997403608,
+        "discordant": {
+          "left_only": 8,
+          "right_only": 11
+        }
+      },
+      "rounds": {
+        "difference": -0.14814814814814814,
+        "low": -0.345679012345679,
+        "high": 0.05625,
+        "p": 0.159,
+        "resamples": 2000,
+        "pairs": 162,
+        "problems": 44,
+        "per_starter_correlation": 0.6730189854051448
+      }
+    }
+  },
+  "sensitivity_genuine_starters_only": {
+    "starters": 465,
+    "A1-2_minus_A1-1": {
+      "solved": {
+        "difference": 0.01935483870967742,
+        "low": -0.017278617710583154,
+        "high": 0.05701754385964912,
+        "p": 0.352,
+        "resamples": 2000,
+        "pairs": 465,
+        "problems": 104,
+        "per_starter_correlation": 0.464533415849419,
+        "discordant": {
+          "left_only": 28,
+          "right_only": 37
+        }
+      },
+      "rounds": {
+        "difference": -0.0967741935483871,
+        "low": -0.2446351931330472,
+        "high": 0.05790645879732739,
+        "p": 0.212,
+        "resamples": 2000,
+        "pairs": 465,
+        "problems": 104,
+        "per_starter_correlation": 0.6299366675428699
+      }
+    }
+  },
+  "regressions": {
+    "A1-1_minus_A1-0": {
+      "conditions": {
+        "A1-0": {
+          "episodes": 509,
+          "rounds_compared": 1970,
+          "round_regression_rate": 0.16903553299492385,
+          "round_improvement_rate": 0.19593908629441625,
+          "episode_regression_rate": 0.5245579567779961
+        },
+        "A1-1": {
+          "episodes": 509,
+          "rounds_compared": 1261,
+          "round_regression_rate": 0.20380650277557494,
+          "round_improvement_rate": 0.4591593973037272,
+          "episode_regression_rate": 0.41846758349705304
+        }
+      },
+      "episode_regression_difference": {
+        "contrast": "A1-1 - A1-0",
+        "difference": -0.10609037328094302,
+        "low": -0.15019762845849802,
+        "high": -0.06601941747572816,
+        "p": 0.0,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104
+      },
+      "note": "Lower bound: the verifier stops at the first failing test. Secondary and descriptive."
+    },
+    "A1-2_minus_A1-1": {
+      "conditions": {
+        "A1-1": {
+          "episodes": 509,
+          "rounds_compared": 1261,
+          "round_regression_rate": 0.20380650277557494,
+          "round_improvement_rate": 0.4591593973037272,
+          "episode_regression_rate": 0.41846758349705304
+        },
+        "A1-2": {
+          "episodes": 509,
+          "rounds_compared": 1217,
+          "round_regression_rate": 0.19474116680361545,
+          "round_improvement_rate": 0.4782251437962202,
+          "episode_regression_rate": 0.38703339882121807
+        }
+      },
+      "episode_regression_difference": {
+        "contrast": "A1-2 - A1-1",
+        "difference": -0.03143418467583497,
+        "low": -0.07407407407407407,
+        "high": 0.011695906432748537,
+        "p": 0.171,
+        "resamples": 2000,
+        "pairs": 509,
+        "problems": 104
+      },
+      "note": "Lower bound: the verifier stops at the first failing test. Secondary and descriptive."
+    }
+  },
+  "robustness_gee_solved_A1-2_vs_A1-1": {
+    "model": "GEE logistic, exchangeable, clustered by problem, robust SE",
+    "episodes": 1018,
+    "problems": 104,
+    "log_odds": 0.17496942040524968,
+    "odds_ratio": 1.1912097893427747,
+    "ci95_odds_ratio": [
+      0.9136862100946329,
+      1.5530285414716831
+    ],
+    "p": 0.1960349587284842,
+    "working_correlation": 0.35549288535115875,
+    "warnings": []
+  },
+  "not_done": [
+    "mixed-effects logistic regression: replaced by the GEE above (no standard frequentist mixed logistic model in statsmodels; declared substitution, DECISIONS 2026-12-03)"
+  ]
+}

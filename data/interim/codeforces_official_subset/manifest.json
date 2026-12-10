@@ -1,0 +1,216 @@
+{
+  "created_utc": "2026-10-14T12:34:23+00:00",
+  "script": "scripts/filter_codeforces_official_subset.py",
+  "input_submissions": "data/interim/codeforces_python3_verifiable/submissions.parquet",
+  "input_problems": "data/interim/codeforces_problems_with_submissions",
+  "problem_dataset": "open-r1/codeforces",
+  "problem_dataset_revision": "fbe3f6e903ee854eec2e69e9d96d0306cde59baf",
+  "rule": "verifiable, official_tests_complete, at least one Python 3 submission with verdict OK, no official test output over max_test_output_bytes, at least one Python 3 submission with another verdict, and a non-empty description",
+  "max_test_output_bytes": 1000000,
+  "problems": 901,
+  "excluded_problems_by_reason": {
+    "official tests incomplete": 4566,
+    "no accepted Python 3 submission": 185,
+    "no rejected Python 3 submission": 323,
+    "a test output over 1 MB": 48,
+    "empty statement (April Fools puzzle)": 15
+  },
+  "excluded_for_empty_statement": [
+    "171/A",
+    "171/B",
+    "171/G",
+    "290/A",
+    "290/B",
+    "290/C",
+    "290/D",
+    "409/F",
+    "656/A",
+    "656/D",
+    "656/F",
+    "784/A",
+    "784/D",
+    "784/E",
+    "952/A"
+  ],
+  "excluded_for_large_output": {
+    "12/E": 3891000,
+    "22/C": 1488885,
+    "44/I": 3560672,
+    "145/B": 2000001,
+    "288/A": 1000001,
+    "288/C": 6888913,
+    "291/D": 1135420,
+    "303/A": 1766654,
+    "323/A": 1010100,
+    "349/B": 1000001,
+    "384/A": 1001007,
+    "390/D": 1011332,
+    "401/C": 2000001,
+    "417/C": 3884614,
+    "459/C": 2002893,
+    "468/A": 1488886,
+    "622/D": 6777790,
+    "625/C": 1639405,
+    "639/B": 1177781,
+    "715/A": 1513397,
+    "755/D": 12345965,
+    "755/E": 3872372,
+    "804/E": 3889111,
+    "823/A": 2577788,
+    "909/F": 1177800,
+    "916/C": 1799981,
+    "932/C": 6888896,
+    "959/C": 1966672,
+    "990/D": 1001004,
+    "1003/E": 5377785,
+    "1015/D": 1300092,
+    "1051/B": 5700005,
+    "1059/C": 2071356,
+    "1095/C": 1000004,
+    "1118/E": 1577804,
+    "1205/A": 1288885,
+    "1208/C": 6889890,
+    "1263/C": 3794637,
+    "1266/C": 1606269,
+    "1327/E": 1977787,
+    "1333/E": 1639395,
+    "1408/F": 1056445,
+    "1468/I": 1277783,
+    "1487/C": 1112600,
+    "1520/C": 4899400,
+    "1583/F": 1248860,
+    "1716/B": 2901096,
+    "1767/D": 1718391
+  },
+  "official_tests": 48634,
+  "submissions": 274375,
+  "submissions_by_verdict": {
+    "OK": 139382,
+    "WRONG_ANSWER": 93167,
+    "RUNTIME_ERROR": 21496,
+    "TIME_LIMIT_EXCEEDED": 10830,
+    "COMPILATION_ERROR": 8298,
+    "CHALLENGED": 638,
+    "MEMORY_LIMIT_EXCEEDED": 381,
+    "SKIPPED": 117,
+    "REJECTED": 53,
+    "IDLENESS_LIMIT_EXCEEDED": 7,
+    "CRASHED": 4,
+    "FAILED": 2
+  },
+  "problems_with_a_not_accepted_submission": 901,
+  "files_bytes": {
+    "problems.parquet": 50662403,
+    "submissions.parquet": 25272715,
+    "problem_ids.txt": 5288
+  },
+  "statement_math": {
+    "applied_utc": "2026-11-04T11:42:48+00:00",
+    "script": "scripts/restore_codeforces_statement_math.py",
+    "function": "tagent.data.statement_math.restore_statement_math",
+    "fields": [
+      "description",
+      "input_format",
+      "output_format",
+      "note",
+      "interaction_format"
+    ],
+    "fields_changed": 470,
+    "problems_changed": 382
+  },
+  "instruction_check": {
+    "script": "scripts/check_instruction_solvable.py",
+    "runs": [
+      {
+        "applied_utc": "2026-11-04T19:12:55+00:00",
+        "problems": [
+          "257/B"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T19:15:53+00:00",
+        "problems": [
+          "221/B"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T19:49:12+00:00",
+        "problems": [
+          "560/B"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T20:57:04+00:00",
+        "problems": [
+          "723/B"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:01:14+00:00",
+        "problems": [
+          "813/B"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:14:26+00:00",
+        "problems": [
+          "402/C"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:48:33+00:00",
+        "problems": [
+          "13/A"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:48:35+00:00",
+        "problems": [
+          "53/C"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:48:43+00:00",
+        "problems": [
+          "57/A"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:48:50+00:00",
+        "problems": [
+          "79/A"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:48:58+00:00",
+        "problems": [
+          "90/A"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:49:06+00:00",
+        "problems": [
+          "192/A"
+        ]
+      },
+      {
+        "applied_utc": "2026-11-04T21:51:57+00:00",
+        "problems": [
+          "697/B"
+        ]
+      }
+    ]
+  },
+  "statement_formula_repairs": [
+    {
+      "applied_utc": "2026-11-04T22:14:35+00:00",
+      "problem_id": "114/A",
+      "fields": [
+        "description",
+        "input_format"
+      ],
+      "anchor_submission_id": 106360014,
+      "note": "Inserted math markup only. The 32B candidate was not stored."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/118_B__232433314"
+description = "Repair Codeforces 118/B starting from submission 232433314"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "constructive algorithms", "implementation"]
+
+[metadata]
+difficulty = 1000
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "118/B"
+faulty_submission_id = "232433314"
+faulty_verdict = "RUNTIME_ERROR"
+split = "test"
+
+[verifier]
+timeout_sec = 60.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

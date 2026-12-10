@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "skipped_finished": 0,
+    "finished": 490,
+    "failed": 0,
+    "retries": 3,
+    "seconds": 17497.4
+  },
+  "by_condition": {
+    "A1-1": {
+      "episodes": 245,
+      "solved": 203,
+      "rounds": 635,
+      "fallback_rounds": 0,
+      "teacher_attempts": 657,
+      "timeout_rounds": 22,
+      "cost_usd": 5.429,
+      "solved_rate": 0.829,
+      "timeout_rate": 0.035
+    },
+    "A1-0": {
+      "episodes": 245,
+      "solved": 88,
+      "rounds": 935,
+      "fallback_rounds": 0,
+      "teacher_attempts": 0,
+      "timeout_rounds": 65,
+      "cost_usd": 0.0647,
+      "solved_rate": 0.359,
+      "timeout_rate": 0.07
+    }
+  }
+}

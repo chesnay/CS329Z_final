@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/645_A__171491304"
+description = "Repair Codeforces 645/A starting from submission 171491304"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "brute force", "constructive algorithms", "implementation"]
+
+[metadata]
+difficulty = 1200
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "645/A"
+faulty_submission_id = "171491304"
+faulty_verdict = "WRONG_ANSWER"
+split = "dev"
+
+[verifier]
+timeout_sec = 612.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

@@ -1,0 +1,162 @@
+[
+  {
+    "input": "XX.\r\n...\r\n.XX\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "X.X\r\nX..\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n...\r\n...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".X.\r\n.X.\r\n.X.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "XXX\r\nXXX\r\nXXX\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "XXX\r\nX.X\r\nXXX\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "X..\r\n.X.\r\n..X\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...\r\nX.X\r\nX..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".X.\r\nX.X\r\n.X.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "X.X\r\n.X.\r\nX.X\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...\r\n...\r\n..X\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n.X.\r\n...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "XXX\r\n...\r\nXXX\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...\r\nXXX\r\n...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..X\r\nX..\r\n..X\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".X.\r\n...\r\nX.X\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "X.X\r\nX.X\r\nX.X\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".X.\r\nX.X\r\nXX.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\nXXX\r\nXXX\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\nX.X\r\n...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "XXX\r\n..X\r\nXXX\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "X..\r\nX.X\r\n.X.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n..X\r\nXXX\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "..X\r\nX.X\r\nX..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..X\r\n..X\r\nXXX\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "X..\r\nX..\r\nX..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "XXX\r\n.X.\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "XXX\r\n.X.\r\nXXX\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "X..\r\n...\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "..X\r\n...\r\nX..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "X..\r\n...\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".X.\r\n...\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "..X\r\n...\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\nX..\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n.X.\r\n...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...\r\n..X\r\n...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n...\r\nX..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n...\r\n.X.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n...\r\n..X\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...\r\n.X.\r\nX..\r\n",
+    "output": "NO\r\n"
+  }
+]

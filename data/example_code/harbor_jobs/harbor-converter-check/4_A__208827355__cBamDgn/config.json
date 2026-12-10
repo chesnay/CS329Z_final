@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_trial/train/4_A__208827355",
+        "source": "train"
+    },
+    "trial_name": "4_A__208827355__cBamDgn",
+    "trials_dir": "data/example_code/harbor_jobs/harbor-converter-check",
+    "job_id": "c18dd96f-139b-49c0-979c-d02e49507fe4"
+}

@@ -1,0 +1,1 @@
+print('Yes') if max([len(set(i)) for i in input().split('.')]) > 2 else print('No')

@@ -1,0 +1,186 @@
+[
+  {
+    "input": "code\r\nedoc\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abb\r\naba\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "code\r\ncode\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abacaba\r\nabacaba\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "q\r\nq\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "asrgdfngfnmfgnhweratgjkk\r\nasrgdfngfnmfgnhweratgjkk\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "z\r\na\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "asd\r\ndsa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abcdef\r\nfecdba\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ywjjbirapvskozubvxoemscfwl\r\ngnduubaogtfaiowjizlvjcu\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "mfrmqxtzvgaeuleubcmcxcfqyruwzenguhgrmkuhdgnhgtgkdszwqyd\r\nmfxufheiperjnhyczclkmzyhcxntdfskzkzdwzzujdinf\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bnbnemvybqizywlnghlykniaxxxlkhftppbdeqpesrtgkcpoeqowjwhrylpsziiwcldodcoonpimudvrxejjo\r\ntiynnekmlalogyvrgptbinkoqdwzuiyjlrldxhzjmmp\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "pwlpubwyhzqvcitemnhvvwkmwcaawjvdiwtoxyhbhbxerlypelevasmelpfqwjk\r\nstruuzebbcenziscuoecywugxncdwzyfozhljjyizpqcgkyonyetarcpwkqhuugsqjuixsxptmbnlfupdcfigacdhhrzb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "gdvqjoyxnkypfvdxssgrihnwxkeojmnpdeobpecytkbdwujqfjtxsqspxvxpqioyfagzjxupqqzpgnpnpxcuipweunqch\r\nkkqkiwwasbhezqcfeceyngcyuogrkhqecwsyerdniqiocjehrpkljiljophqhyaiefjpavoom\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "umeszdawsvgkjhlqwzents\r\nhxqhdungbylhnikwviuh\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "juotpscvyfmgntshcealgbsrwwksgrwnrrbyaqqsxdlzhkbugdyx\r\nibqvffmfktyipgiopznsqtrtxiijntdbgyy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "zbwueheveouatecaglziqmudxemhrsozmaujrwlqmppzoumxhamwugedikvkblvmxwuofmpafdprbcftew\r\nulczwrqhctbtbxrhhodwbcxwimncnexosksujlisgclllxokrsbnozthajnnlilyffmsyko\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nkgwuugukzcv\r\nqktnpxedwxpxkrxdvgmfgoxkdfpbzvwsduyiybynbkouonhvmzakeiruhfmvrktghadbfkmwxduoqv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "incenvizhqpcenhjhehvjvgbsnfixbatrrjstxjzhlmdmxijztphxbrldlqwdfimweepkggzcxsrwelodpnryntepioqpvk\r\ndhjbjjftlvnxibkklxquwmzhjfvnmwpapdrslioxisbyhhfymyiaqhlgecpxamqnocizwxniubrmpyubvpenoukhcobkdojlybxd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "w\r\nw\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "vz\r\nzv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ry\r\nyr\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xou\r\nuox\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "axg\r\ngax\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "zdsl\r\nlsdz\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "kudl\r\nldku\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "zzlzwnqlcl\r\nlclqnwzlzz\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "vzzgicnzqooejpjzads\r\nsdazjpjeooqzncigzzv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "raqhmvmzuwaykjpyxsykr\r\nxkysrypjkyawuzmvmhqar\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ngedczubzdcqbxksnxuavdjaqtmdwncjnoaicvmodcqvhfezew\r\nwezefhvqcdomvciaonjcnwdmtqajdvauxnskxbqcdzbuzcdegn\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "muooqttvrrljcxbroizkymuidvfmhhsjtumksdkcbwwpfqdyvxtrlymofendqvznzlmim\r\nmimlznzvqdnefomylrtxvydqfpwwbckdskmutjshhmfvdiumykziorbxcjlrrvttqooum\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "vxpqullmcbegsdskddortcvxyqlbvxmmkhevovnezubvpvnrcajpxraeaxizgaowtfkzywvhnbgzsxbhkaipcmoumtikkiyyaivg\r\ngviayyikkitmuomcpiakhbxszgbnhvwyzkftwoagzixaearxpjacrnvpvbuzenvovehkmmxvblqyxvctroddksdsgebcmlluqpxv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "mnhaxtaopjzrkqlbroiyipitndczpunwygstmzevgyjdzyanxkdqnvgkikfabwouwkkbzuiuvgvxgpizsvqsbwepktpdrgdkmfdc\r\ncdfmkdgrdptkpewbsqvszipgxvgvuiuzbkkwuowbafkikgvnqdkxnayzdjygvezmtsgywnupocdntipiyiorblqkrzjpzatxahnm\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "dgxmzbqofstzcdgthbaewbwocowvhqpinehpjatnnbrijcolvsatbblsrxabzrpszoiecpwhfjmwuhqrapvtcgvikuxtzbftydkw\r\nwkdytfbztxukivgctvparqhuwmjfhwpceiozsprzbaxrslbbqasvlocjirbnntajphenipthvwocowbweabhtgdcztsfoqbzmxgd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "gxoixiecetohtgjgbqzvlaobkhstejxdklghowtvwunnnvauriohuspsdmpzckprwajyxldoyckgjivjpmbfqtszmtocovxwgeh\r\nhegwxvocotmzstqfbmpjvijgkcyodlxyjawrpkczpmdspsuhoiruavnnnuwvtwohglkdxjetshkboalvzqbgjgthoteceixioxg\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "sihxuwvmaambplxvjfoskinghzicyfqebjtkysotattkahssumfcgrkheotdxwjckpvapbkaepqrxseyfrwtyaycmrzsrsngkh\r\nhkgnsrszrmcyaytwrfyesxrqpeakbpavpkcjwxdtoehkrgcfmusshakttatosyktjbeqfycizhgniksofjvxlpbmaamvwuxhis\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ycnahksbughnonldzrhkysujmylcgcfuludjvjiahtkyzqvkopzqcnwhltbzfugzojqkjjlggmvnultascmygelkiktmfieok\r\nkoeifmtkiklegkmcsatlunvmggkjjlqjozgufzbtlhwncqzpokvqzykthaijvjdulufcgclymjusyyhrzdlnonhgubskhancy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wbqasaehtkfojruzyhrlgwmtyiovmzyfifslvlemhqheyaelzwnthrenjsbmntwaoryzwfbxmscmypvxlfmzpnkkjlvwvmtz\r\nztmvwvljkknpzmflxvpymcsmxbfwzyroawtnmbsjnerhtnwzleayehqhmelvlsfifyzmvoiytmwglrhyzurjofktheasaqbw\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "imippqurprbhfugngtgifelytadegwrgaefnfhbjjnmzikvjaccotqzemufqieqldgnbmviisgkynzeldlhqxuqphjfmyij\r\njiymfjhpquxqhldleznykgsiivmbngdlqeiqfumezqtoccajvkizmnjjbhfnfeagrwgedatylefigtgngufhbrpruqppimi\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "bikydffiuisckpvzqlteqfhegsagimodb\r\nbdomigasgehfqetlqzvpkcsiuiffdykib\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "code\r\nedocz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "a\r\naa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aa\r\na\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaa\r\naa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aa\r\naaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aab\r\naab\r\n",
+    "output": "NO\r\n"
+  }
+]

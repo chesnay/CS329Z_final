@@ -1,0 +1,266 @@
+[
+  {
+    "input": "2 2\r\nRU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "1 2\r\nRU\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-1 1000000000\r\nLRRLU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 0\r\nD\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 0\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "987654321 987654321\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "4 2\r\nUURRDL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "4 3\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "4 4\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "4 6\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "4 7\r\nUURRDL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1000000000 1000000000\r\nUURRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-1 -1\r\nUR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1 1\r\nUURRDDLL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "987654321 2\r\nUURDD\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 123456789\r\nRRULL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "4 4\r\nUUUURRRRDDDDLLLL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-491226083 -49122610\r\nUDRLDURLDLLLDUDURLRDUUDDUUULUDRDRDUULURDRLLDDDLUDUURLUUDLLDULLLLDDLDDUU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-261597957 418556728\r\nLLLDLUDUULLRDDULLRRUDRDLULRLRLLRRUUDRRLRUDLRRLUDRDLLUUDUULRURLDLULUUULDDUURLRUDURRL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-771928144 -3\r\nRUDULULDRDLLLULDDUDDDDUDULRULRUULDDDURUDLUURULLLDLLDDRDDRLRURUULRUURRUDLDLDDRLLULRRDRRLLUULUDRUUDRRD\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "397346346 1\r\nDDURRUURLDLRRLULD\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-528551525 0\r\nUDRLRRLDLDLURRRRULDLRLRLURUUDDLRLLDRRULLUDLURDLUUULLLRUUUDRRURLDUDULDDRDDDRDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "311692421 -129871846\r\nLLLDURULDDDDUDDURRLUUDRLDDRDURDDRUDUURLUDUDLDRUDDDUUURDRRUDRDRDURLLDURUUDRLDLDURRRRRRDULURDRU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "485940814 728911221\r\nURURU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-843450986 632588242\r\nLURLULULRUDUDULRDDLUL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "647999516 -809999401\r\nUDLDDLLULUDDLLDUULRRRDLUDDLDDLRLRRDRURURDRRDRULUDRDULRULLRRLLDDRLRRUDRURDUULUDLRRLRDR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "352820537 -764444491\r\nRDDUDLUDDUDLRRRDRRRDRRDUDUDDURLRRLDRLLRLLLLUULUDRURRDRLDDLLDRDURDUDRUDDLUDRLURUDRURDRDDLDRLDLDLLU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-284973644 -1\r\nDLULLDLRUUDRR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "356922591 -2\r\nRRLDLDUDRUUUULUUDDULDDUDD\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "27033101 54066203\r\nUDDDRDLLLRUUDDLRDLDRLRUDDULRLLRULR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-199335150 39867031\r\nLLURRDUULRUDDRDUUULDLDRDDLURDRLDRLLLRRRRRULRRRUUDD\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "609504072 609504074\r\nULRLUDLDDR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "497684357 829473929\r\nRRLDUUURULURRLLRRLRLURRLDU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "551922835 183974295\r\nDUDUUULDRLRURRDULRRUDDLRLLUULLRLRDRDRR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "825368095 -825368096\r\nRD\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-458990423 -229495204\r\nDLLDDRLUDLRLUL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "285102789 570205594\r\nRRDULRULULRRDUURRLURUDDULLRDUL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "109928480 219856920\r\nLRURLRLURDRDLDRDLRDDUUDDLULDRRUUURRUDLLUULUUUR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-532674020 532674026\r\nUURLLL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "999999999 0\r\nRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 0\r\nUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "1 1\r\nUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLRUDLR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-1000000000 -1000000000\r\nDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDLDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "3 3\r\nUURR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-2 -2\r\nUR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "5 5\r\nUDLR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "0 -1\r\nU\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-1 0\r\nR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1000000000 1000000000\r\nURURURUR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-1 -1\r\nRU\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1 1\r\nLD\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-2 -2\r\nUURR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1000000000 0\r\nRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "2 6\r\nRUUUURLDDDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 1\r\nLUUR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1 1\r\nURDLDL\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-10 -10\r\nRU\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "1000000000 1000000000\r\nRURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURURU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-1000000000 -500000000\r\nURR\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "-2 0\r\nULLLDDRRRR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "999999999 -999999999\r\nRRRRRRRRRRRRRRRRRRRRRRRRRDDDDDDDDDDDDDDDDDDDDDDDDDLLLLLLLLLLLLLLLLLLLLLLLUUUUUUUUUUUUUUUUUUUUUUU\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "-100 -100\r\nRU\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "100 100\r\nRUL\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "0 1\r\nUDLR\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "0 1\r\nD\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "0 -3\r\nRDDL\r\n",
+    "output": "No\r\n"
+  }
+]

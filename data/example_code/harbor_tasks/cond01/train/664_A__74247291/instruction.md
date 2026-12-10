@@ -1,0 +1,40 @@
+# 664/A: Complicated GCD
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 74247291 as WRONG_ANSWER. It passed 16 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+Greatest common divisor GCD(a, b) of two positive integers a and b is equal to the biggest integer d such that both integers a and b are divisible by d. There are many efficient algorithms to find greatest common divisor GCD(a, b), for example, Euclid algorithm.
+
+Formally, find the biggest integer d, such that all integers a, a + 1, a + 2, ..., b are divisible by d. To make the problem even more complicated we allow a and b to be up to googol, 10100 — such number do not fit even in 64-bit integer type!
+
+## Input
+
+The only line of the input contains two integers a and b (1 ≤ a ≤ b ≤ 10100).
+
+## Output
+
+Output one integer — greatest common divisor of all integers from a to b inclusive.
+
+
+## Samples
+
+Sample 1 input:
+1 2
+
+Sample 1 output:
+1
+
+Sample 2 input:
+61803398874989484820458683436563811772030917980576 61803398874989484820458683436563811772030917980576
+
+Sample 2 output:
+61803398874989484820458683436563811772030917980576
+
+## Teacher feedback
+
+try again

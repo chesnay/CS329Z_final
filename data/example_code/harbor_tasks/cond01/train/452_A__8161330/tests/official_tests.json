@@ -1,0 +1,82 @@
+[
+  {
+    "input": "7\r\nj......\r\n",
+    "output": "jolteon\r\n"
+  },
+  {
+    "input": "7\r\n...feon\r\n",
+    "output": "leafeon\r\n"
+  },
+  {
+    "input": "7\r\n.l.r.o.\r\n",
+    "output": "flareon\r\n"
+  },
+  {
+    "input": "6\r\n.s..o.\r\n",
+    "output": "espeon\r\n"
+  },
+  {
+    "input": "7\r\n.mb....\r\n",
+    "output": "umbreon\r\n"
+  },
+  {
+    "input": "7\r\nglaceon\r\n",
+    "output": "glaceon\r\n"
+  },
+  {
+    "input": "7\r\n.y.....\r\n",
+    "output": "sylveon\r\n"
+  },
+  {
+    "input": "8\r\n.a.o.e.n\r\n",
+    "output": "vaporeon\r\n"
+  },
+  {
+    "input": "6\r\n......\r\n",
+    "output": "espeon\r\n"
+  },
+  {
+    "input": "8\r\n........\r\n",
+    "output": "vaporeon\r\n"
+  },
+  {
+    "input": "6\r\n..p...\r\n",
+    "output": "espeon\r\n"
+  },
+  {
+    "input": "7\r\n.laceon\r\n",
+    "output": "glaceon\r\n"
+  },
+  {
+    "input": "8\r\n..p.....\r\n",
+    "output": "vaporeon\r\n"
+  },
+  {
+    "input": "7\r\n..lveon\r\n",
+    "output": "sylveon\r\n"
+  },
+  {
+    "input": "7\r\n.l.ceon\r\n",
+    "output": "glaceon\r\n"
+  },
+  {
+    "input": "7\r\n.l.c...\r\n",
+    "output": "glaceon\r\n"
+  },
+  {
+    "input": "7\r\n..b....\r\n",
+    "output": "umbreon\r\n"
+  },
+  {
+    "input": "7\r\n..areon\r\n",
+    "output": "flareon\r\n"
+  },
+  {
+    "input": "7\r\n..ar...\r\n",
+    "output": "flareon\r\n"
+  },
+  {
+    "input": "7\r\n..lv...\r\n",
+    "output": "sylveon\r\n"
+  }
+]

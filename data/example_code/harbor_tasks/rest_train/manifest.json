@@ -1,0 +1,38 @@
+{
+  "solved_by_smart_coder": 175,
+  "tasks": 171,
+  "left_out": [
+    {
+      "problem_id": "177/A1",
+      "reason": "starter already passes"
+    },
+    {
+      "problem_id": "236/B",
+      "reason": "starter already passes"
+    },
+    {
+      "problem_id": "544/A",
+      "reason": "starter already passes"
+    },
+    {
+      "problem_id": "1298/C",
+      "reason": "starter already passes"
+    }
+  ],
+  "n_attempts": 5,
+  "temperature": 0.7,
+  "models": [
+    {
+      "slug": "llama-3.2-1b",
+      "model": "openrouter/meta-llama/llama-3.2-1b-instruct"
+    },
+    {
+      "slug": "ministral-3b",
+      "model": "openrouter/mistralai/ministral-3b-2512"
+    },
+    {
+      "slug": "llama-3.2-3b",
+      "model": "openrouter/meta-llama/llama-3.2-3b-instruct"
+    }
+  ]
+}

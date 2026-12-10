@@ -1,0 +1,190 @@
+[
+  {
+    "input": "^ >\r\n1\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "< ^\r\n3\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "^ v\r\n6\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ >\r\n999999999\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "> v\r\n1\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "v <\r\n1\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "< ^\r\n1\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "v <\r\n422435957\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "v >\r\n139018901\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "v ^\r\n571728018\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ ^\r\n0\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "< >\r\n2\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "> >\r\n1000000000\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "v v\r\n8\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "< <\r\n1568\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ v\r\n2\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ <\r\n1\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "< v\r\n1\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "v >\r\n1\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "> ^\r\n1\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "v <\r\n422435957\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "v v\r\n927162384\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "v ^\r\n571728018\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ <\r\n467441155\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "^ >\r\n822875521\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "^ <\r\n821690113\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "^ <\r\n171288453\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "^ <\r\n110821381\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "^ ^\r\n539580280\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ >\r\n861895563\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "v v\r\n4\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ ^\r\n4\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "> >\r\n4\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "< <\r\n8\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "v v\r\n0\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "^ <\r\n11\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "< <\r\n4\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "< <\r\n0\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "< v\r\n3\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "^ <\r\n3\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "^ <\r\n7\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "< >\r\n6\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "v >\r\n3\r\n",
+    "output": "cw\r\n"
+  },
+  {
+    "input": "> >\r\n300\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "> >\r\n0\r\n",
+    "output": "undefined\r\n"
+  },
+  {
+    "input": "v <\r\n3\r\n",
+    "output": "ccw\r\n"
+  },
+  {
+    "input": "> >\r\n12\r\n",
+    "output": "undefined\r\n"
+  }
+]

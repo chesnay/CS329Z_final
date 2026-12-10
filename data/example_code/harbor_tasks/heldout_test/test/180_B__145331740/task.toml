@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/180_B__145331740"
+description = "Repair Codeforces 180/B starting from submission 145331740"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "math", "number theory"]
+
+[metadata]
+difficulty = 2300
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "180/B"
+faulty_submission_id = "145331740"
+faulty_verdict = "WRONG_ANSWER"
+split = "test"
+
+[verifier]
+timeout_sec = 318.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

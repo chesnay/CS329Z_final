@@ -1,0 +1,82 @@
+[
+  {
+    "input": "GTTAAAG\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "AACCAACCAAAAC\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "GTGAATTTCC\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "CAGGGGGCCGCCCATGAAAAAAACCCGGCCCCTTGGGAAAACTTGGGTTA\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "CCCTTCACCCGGATCCAAATCCCTTAGAAATAATCCCCGACGGCGTTGTATCACCTCTGCACTTGTTAGTAAGGTCAGGCGTCCATTACGGAAGAACGTA\r\n",
+    "output": "19\r\n"
+  },
+  {
+    "input": "GCATTACATGGGGGGGTCCTACGAGCCCGGCATCCCGGAAACTAGCCGGTTAATTTGGTTTAAACCCTCCCACCCCGGATTGTAACCCCCCTCATTGGTT\r\n",
+    "output": "17\r\n"
+  },
+  {
+    "input": "TTCCCAGAGAAAAAAAGGGGCCCAAATGCCCTAAAAACCCCCTTTGCCCCCCAACCCCTTTTTAAAATAAAAAGGGGCCCATTCCCTTAAAAATTTTTTG\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "AGCCGCCCCCCCAAAAAAGGGGGAAAAAAAAAAAAAAAAAAAAACTTTTGGAAACCCCCCCCTTTTTTTTTTTTTTTTTTTTTTTTTGGGGAAGGGGGGG\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "AAAAAAAAAAAAAAAAAATTTTTTTTTTTTTTTTGGGGGGGGGGGGGGGGGGGGGGGTTTTTTTTTTTTTTGGGGGGGGGGGGGGGGGGGGAAAAATTTT\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "AACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTAACCGGTTCCGG\r\n",
+    "output": "50\r\n"
+  },
+  {
+    "input": "A\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "TTT\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "G\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "T\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "C\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "AA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "GGG\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "AAG\r\n",
+    "output": "1\r\n"
+  }
+]

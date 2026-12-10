@@ -1,0 +1,6 @@
+r = lambda: map(int, input().split())
+a1, b1 = r()
+a2, b2 = r()
+a3, b3 = r()
+f = lambda x1, y1, x2, y2: a1 >= x1 + x2 and b1 >= max(y1, y2) or b1 >= y1 + y2 and a1 >= max(x1, x2)
+print("YES" if f(a2, b2, a3, b3) or f(a2, b2, b3, a3) or f(b2, a2, a3, b3) or f(b2, a2, b3, a3) else "NO")

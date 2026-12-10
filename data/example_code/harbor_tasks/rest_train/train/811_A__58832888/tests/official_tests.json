@@ -1,0 +1,170 @@
+[
+  {
+    "input": "1 1\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "7 6\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "25 38\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "8311 2468\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "250708 857756\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "957985574 24997558\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "999963734 999994456\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "1000000000 1000000000\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "946 879\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "10819 45238\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "101357 236928\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "1033090 7376359\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "9754309 9525494\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "90706344 99960537\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "965161805 908862070\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "9 11\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "3 2\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "6 6\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "4 4\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "5 5\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "5 4\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "12345680 1\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "9 10\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "678 76687\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "1 678\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "45 1678\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "3 3\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "10 11\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "2 1\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "1 2\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "2 2\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "4 5\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "9 6\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "1 5\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "7 8\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "1000000000 999982505\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "12 12\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "1000 950\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "10 9\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "100 9\r\n",
+    "output": "Valera\r\n"
+  },
+  {
+    "input": "1000 996\r\n",
+    "output": "Vladik\r\n"
+  },
+  {
+    "input": "9 5\r\n",
+    "output": "Valera\r\n"
+  }
+]

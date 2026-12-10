@@ -1,0 +1,82 @@
+[
+  {
+    "input": "... ... ...\r\n... ... ...\r\n... ... ...\r\n\r\n... ... ...\r\n... ... ...\r\n... x.. ...\r\n\r\n... ... ...\r\n... ... ...\r\n... ... ...\r\n6 4\r\n",
+    "output": "... ... ... \r\n... ... ... \r\n... ... ... \r\n\r\n... ... ... \r\n... ... ... \r\n... x.. ... \r\n\r\n!!! ... ... \r\n!!! ... ... \r\n!!! ... ... \r\n\r\n"
+  },
+  {
+    "input": "xoo x.. x..\r\nooo ... ...\r\nooo ... ...\r\n\r\nx.. x.. x..\r\n... ... ...\r\n... ... ...\r\n\r\nx.. x.. x..\r\n... ... ...\r\n... ... ...\r\n7 4\r\n",
+    "output": "xoo x!! x!! \r\nooo !!! !!! \r\nooo !!! !!! \r\n\r\nx!! x!! x!! \r\n!!! !!! !!! \r\n!!! !!! !!! \r\n\r\nx!! x!! x!! \r\n!!! !!! !!! \r\n!!! !!! !!! \r\n\r\n"
+  },
+  {
+    "input": "o.. ... ...\r\n... ... ...\r\n... ... ...\r\n\r\n... xxx ...\r\n... xox ...\r\n... ooo ...\r\n\r\n... ... ...\r\n... ... ...\r\n... ... ...\r\n5 5\r\n",
+    "output": "o!! !!! !!! \r\n!!! !!! !!! \r\n!!! !!! !!! \r\n\r\n!!! xxx !!! \r\n!!! xox !!! \r\n!!! ooo !!! \r\n\r\n!!! !!! !!! \r\n!!! !!! !!! \r\n!!! !!! !!! \r\n\r\n"
+  },
+  {
+    "input": ".o. .o. ..x\r\n..x .xx ..o\r\n... ... ...\r\n\r\n... ... xxo\r\n..x o.o oxo\r\n.x. .o. xoo\r\n\r\n... o.. ...\r\n..o .xx ..x\r\n... ... ...\r\n5 9\r\n",
+    "output": "!o! !o! !!x \r\n!!x !xx !!o \r\n!!! !!! !!! \r\n\r\n!!! !!! xxo \r\n!!x o!o oxo \r\n!x! !o! xoo \r\n\r\n!!! o!! !!! \r\n!!o !xx !!x \r\n!!! !!! !!! \r\n\r\n"
+  },
+  {
+    "input": "... .o. ...\r\n... ... ...\r\n... ... ...\r\n\r\n... ... ...\r\n... ... ...\r\n... .x. ..x\r\n\r\n.x. ... ...\r\n..o ... .o.\r\n... o.o xx.\r\n1 5\r\n",
+    "output": "... !o! ... \r\n... !!! ... \r\n... !!! ... \r\n\r\n... ... ... \r\n... ... ... \r\n... .x. ..x \r\n\r\n.x. ... ... \r\n..o ... .o. \r\n... o.o xx. \r\n\r\n"
+  },
+  {
+    "input": "ooo oxx xxo\r\nx.x oox xox\r\noox xo. xxx\r\n\r\nxxo xxx o.o\r\nxoo xo. oxo\r\nooo xox ox.\r\n\r\nxoo xoo .oo\r\nxox xox ox.\r\noxx xox oxo\r\n1 3\r\n",
+    "output": "ooo oxx xxo \r\nx!x oox xox \r\noox xo! xxx \r\n\r\nxxo xxx o!o \r\nxoo xo! oxo \r\nooo xox ox! \r\n\r\nxoo xoo !oo \r\nxox xox ox! \r\noxx xox oxo \r\n\r\n"
+  },
+  {
+    "input": "... ... ...\r\n..o ... ..o\r\n... .x. ..x\r\n\r\nx.. ... ...\r\n.x. .ox oo.\r\n... .xo ..x\r\n\r\n... ... .ox\r\n... ox. ..x\r\n... ..o .o.\r\n2 3\r\n",
+    "output": "... ... ... \r\n..o ... ..o \r\n... .x. ..x \r\n\r\nx.. ... !!! \r\n.x. .ox oo! \r\n... .xo !!x \r\n\r\n... ... .ox \r\n... ox. ..x \r\n... ..o .o. \r\n\r\n"
+  },
+  {
+    "input": "xox o.x xxo\r\nxox xox oxo\r\nxxx .xx xoo\r\n\r\nooo oox o.x\r\n.xx xx. oo.\r\nooo xox ooo\r\n\r\nooo oxo xox\r\nx.x xox xox\r\noxo x.o xxo\r\n1 7\r\n",
+    "output": "xox o!x xxo \r\nxox xox oxo \r\nxxx !xx xoo \r\n\r\nooo oox o!x \r\n!xx xx! oo! \r\nooo xox ooo \r\n\r\nooo oxo xox \r\nx!x xox xox \r\noxo x!o xxo \r\n\r\n"
+  },
+  {
+    "input": "ox. x.o ..x\r\n... ..o .o.\r\n.o. ... x.o\r\n\r\nx.x .oo ...\r\n..o ox. .xx\r\n..x o.x .o.\r\n\r\n... ... .x.\r\nox. xx. .o.\r\n... ... ..o\r\n9 9\r\n",
+    "output": "ox. x.o ..x \r\n... ..o .o. \r\n.o. ... x.o \r\n\r\nx.x .oo ... \r\n..o ox. .xx \r\n..x o.x .o. \r\n\r\n... ... !x! \r\nox. xx. !o! \r\n... ... !!o \r\n\r\n"
+  },
+  {
+    "input": "xx. oxx .xo\r\nxxx o.o xox\r\nxoo xoo xoo\r\n\r\nooo o.x xox\r\no.. xoo .xo\r\noxx .x. xoo\r\n\r\nooo oxo oxx\r\nxxx xox ..o\r\noo. oxx xx.\r\n3 8\r\n",
+    "output": "xx! oxx !xo \r\nxxx o!o xox \r\nxoo xoo xoo \r\n\r\nooo o!x xox \r\no!! xoo !xo \r\noxx !x! xoo \r\n\r\nooo oxo oxx \r\nxxx xox !!o \r\noo! oxx xx! \r\n\r\n"
+  },
+  {
+    "input": "... xo. o..\r\noo. ..o xx.\r\n..x x.. ..o\r\n\r\n.ox .xx ...\r\no.x xox xo.\r\nxox .xo ..o\r\n\r\n..o ... xxo\r\no.. .o. oxo\r\n..o x.. ..x\r\n8 9\r\n",
+    "output": "... xo. o.. \r\noo. ..o xx. \r\n..x x.. ..o \r\n\r\n.ox .xx !!! \r\no.x xox xo! \r\nxox .xo !!o \r\n\r\n..o ... xxo \r\no.. .o. oxo \r\n..o x.. ..x \r\n\r\n"
+  },
+  {
+    "input": "oox xoo xxx\r\nooo xxo oxo\r\nxxx xoo xxo\r\n\r\noxo oxx xoo\r\nxoo oox xox\r\nxox oox oox\r\n\r\nxxo xoo oxo\r\noxx xxx xxx\r\noxo oxo oo.\r\n1 5\r\n",
+    "output": "oox xoo xxx \r\nooo xxo oxo \r\nxxx xoo xxo \r\n\r\noxo oxx xoo \r\nxoo oox xox \r\nxox oox oox \r\n\r\nxxo xoo oxo \r\noxx xxx xxx \r\noxo oxo oo! \r\n\r\n"
+  },
+  {
+    "input": ".oo x.o xoo\r\n.o. xxx .x.\r\n..o x.o xxx\r\n\r\n..o .oo .xx\r\n.x. xox o.o\r\n.xo o.o .x.\r\n\r\n.o. xo. xxx\r\n.xo o.. .xo\r\n..o ..o xox\r\n1 8\r\n",
+    "output": ".oo x!o xoo \r\n.o. xxx .x. \r\n..o x!o xxx \r\n\r\n..o .oo .xx \r\n.x. xox o.o \r\n.xo o.o .x. \r\n\r\n.o. xo. xxx \r\n.xo o.. .xo \r\n..o ..o xox \r\n\r\n"
+  },
+  {
+    "input": "xxo xoo xxo\r\nooo ooo xxx\r\noox oxo oxx\r\n\r\noxo oxo xxx\r\nxoo oxx oxo\r\nxxx oxx ooo\r\n\r\noxx xoo xxo\r\nxxx oox xox\r\nxxo o.o oxo\r\n9 6\r\n",
+    "output": "xxo xoo xxo \r\nooo ooo xxx \r\noox oxo oxx \r\n\r\noxo oxo xxx \r\nxoo oxx oxo \r\nxxx oxx ooo \r\n\r\noxx xoo xxo \r\nxxx oox xox \r\nxxo o!o oxo \r\n\r\n"
+  },
+  {
+    "input": "ox. o.x .o.\r\nxxo xoo .oo\r\n.xx oox o..\r\n\r\nxx. oox oxx\r\noox oxx xxo\r\nxo. oxo x.x\r\n\r\no.x .x. xx.\r\n.xo ox. ooo\r\n.ox xo. ..o\r\n6 2\r\n",
+    "output": "ox. o.x .o. \r\nxxo xoo .oo \r\n.xx oox o.. \r\n\r\nxx. oox oxx \r\noox oxx xxo \r\nxo. oxo x.x \r\n\r\no.x !x! xx. \r\n.xo ox! ooo \r\n.ox xo! ..o \r\n\r\n"
+  },
+  {
+    "input": "oxo xoo ox.\r\nxxx xoo xxo\r\nxoo xxx xox\r\n\r\nxxx xxx xoo\r\nooo o.o oxx\r\nxxo ooo xxx\r\n\r\nooo oox ooo\r\nooo oxo xxx\r\nxxo xox xxo\r\n6 1\r\n",
+    "output": "oxo xoo ox! \r\nxxx xoo xxo \r\nxoo xxx xox \r\n\r\nxxx xxx xoo \r\nooo o!o oxx \r\nxxo ooo xxx \r\n\r\nooo oox ooo \r\nooo oxo xxx \r\nxxo xox xxo \r\n\r\n"
+  },
+  {
+    "input": ".xo oxx xoo\r\nooo .xo xxx\r\noxo oox xoo\r\n\r\nx.o xoo xxx\r\nxo. oxo oxx\r\nx.x xoo o.o\r\n\r\nxoo xox oxx\r\nooo .x. .xx\r\nxox x.. xoo\r\n6 5\r\n",
+    "output": ".xo oxx xoo \r\nooo .xo xxx \r\noxo oox xoo \r\n\r\nx.o xoo xxx \r\nxo. oxo oxx \r\nx.x xoo o.o \r\n\r\nxoo xox oxx \r\nooo !x! .xx \r\nxox x!! xoo \r\n\r\n"
+  },
+  {
+    "input": "oxo xox ooo\r\n.xo xxo oxx\r\nxxx oxo xxx\r\n\r\nxxo oxx .xx\r\nxo. xoo oxx\r\noxo oxx xox\r\n\r\nxoo ooo oox\r\nooo ooo xxo\r\nxxx x.o oxo\r\n2 2\r\n",
+    "output": "oxo xox ooo \r\n!xo xxo oxx \r\nxxx oxo xxx \r\n\r\nxxo oxx !xx \r\nxo! xoo oxx \r\noxo oxx xox \r\n\r\nxoo ooo oox \r\nooo ooo xxo \r\nxxx x!o oxo \r\n\r\n"
+  },
+  {
+    "input": "xox xxx xoo\r\nxoo xxx oxo\r\nxoo oox xoo\r\n\r\noxo oox xox\r\noxo xox xox\r\noox xoo oox\r\n\r\no.o xox oox\r\noox xxo xxo\r\nxox xxx oxo\r\n3 4\r\n",
+    "output": "xox xxx xoo \r\nxoo xxx oxo \r\nxoo oox xoo \r\n\r\noxo oox xox \r\noxo xox xox \r\noox xoo oox \r\n\r\no!o xox oox \r\noox xxo xxo \r\nxox xxx oxo \r\n\r\n"
+  },
+  {
+    "input": "ooo xxx .x.\r\nxxo oox ooo\r\n.o. oox xxx\r\n\r\nxox oxx xxo\r\nxxx oxx oxx\r\noxx ooo ooo\r\n\r\n.oo xoo xo.\r\nxxo oox ooo\r\nxox xxx xxo\r\n5 1\r\n",
+    "output": "ooo xxx !x! \r\nxxo oox ooo \r\n!o! oox xxx \r\n\r\nxox oxx xxo \r\nxxx oxx oxx \r\noxx ooo ooo \r\n\r\n!oo xoo xo! \r\nxxo oox ooo \r\nxox xxx xxo \r\n\r\n"
+  }
+]

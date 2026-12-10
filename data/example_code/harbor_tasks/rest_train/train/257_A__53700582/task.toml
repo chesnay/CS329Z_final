@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/257_A__53700582"
+description = "Repair Codeforces 257/A starting from submission 53700582"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "greedy", "implementation", "sortings"]
+
+[metadata]
+difficulty = 1100
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "257/A"
+faulty_submission_id = "53700582"
+faulty_verdict = "WRONG_ANSWER"
+split = "train"
+
+[verifier]
+timeout_sec = 204.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

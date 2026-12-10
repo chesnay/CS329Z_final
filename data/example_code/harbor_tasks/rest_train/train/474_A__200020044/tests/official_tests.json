@@ -1,0 +1,126 @@
+[
+  {
+    "input": "R\r\ns;;upimrrfod;pbr\r\n",
+    "output": "allyouneedislove\r\n"
+  },
+  {
+    "input": "R\r\nwertyuiop;lkjhgfdsxcvbnm,.\r\n",
+    "output": "qwertyuiolkjhgfdsazxcvbnm,\r\n"
+  },
+  {
+    "input": "L\r\nzxcvbnm,kjhgfdsaqwertyuio\r\n",
+    "output": "xcvbnm,.lkjhgfdswertyuiop\r\n"
+  },
+  {
+    "input": "R\r\nbubbuduppudup\r\n",
+    "output": "vyvvysyooysyo\r\n"
+  },
+  {
+    "input": "L\r\ngggggggggggggggggggggggggggggggggggggggggg\r\n",
+    "output": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh\r\n"
+  },
+  {
+    "input": "R\r\ngggggggggggggggggggggggggggggggggggggggggg\r\n",
+    "output": "ffffffffffffffffffffffffffffffffffffffffff\r\n"
+  },
+  {
+    "input": "L\r\nggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg\r\n",
+    "output": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh\r\n"
+  },
+  {
+    "input": "R\r\nggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg\r\n",
+    "output": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\r\n"
+  },
+  {
+    "input": "L\r\nxgwurenkxkiau,c,vonei.zltazmnkhqtwuogkgvgckvja,z.rhanuy.ybebmzcfwozkwvuuiolaqlgvvvewnbuinrncgjwjdsfw\r\n",
+    "output": "cheitrmlclosi.v.bpmro/x;ysx,mljwyeiphlhbhvlbks.x/tjsmiu/unrn,xvgepxlebiiop;sw;hbbbremniomtmvhkekfdge\r\n"
+  },
+  {
+    "input": "L\r\nuoz.vmks,wxrb,nwcvdzh.m,hwsios.lvu,ktes,,ythddhm.sh,d,c,cfj.wqam,bowofbyx,jathqayhreqvixvbmgdokofmym\r\n",
+    "output": "ipx/b,ld.ectn.mevbfxj/,.jedopd/;bi.lyrd..uyjffj,/dj.f.v.vgk/ews,.npepgnuc.ksyjwsujtrwbocbn,hfplpg,u,\r\n"
+  },
+  {
+    "input": "R\r\noedjyrvuw/rn.v.hdwndbiposiewgsn.pnyf;/tsdohp,hrtd/mx,;coj./billd..mwbneohcikrdes/ucjr,wspthleyp,..f,\r\n",
+    "output": "iwshtecyq.eb,c,gsqbsvuoiauwqfab,obtdl.rasigomgers.nzmlxih,.vukks,,nqvbwigxujeswa.yxhemqaorgkwtom,,dm\r\n"
+  },
+  {
+    "input": "R\r\nvgj;o;ijrtfyck,dthccioltcx,crub;oceooognsuvfx/kgo.fbsudv,yod.erdrxhbeiyltxhnrobbb;ydrgroefcr/f;uvdjd\r\n",
+    "output": "cfhliluherdtxjmsrgxxuikrxzmxeyvlixwiiifbaycdz.jfi,dvayscmtis,wesezgvwutkrzgbeivvvltsefeiwdxe.dlycshs\r\n"
+  },
+  {
+    "input": "L\r\nqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq\r\n",
+    "output": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\r\n"
+  },
+  {
+    "input": "L\r\noooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo\r\n",
+    "output": "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp\r\n"
+  },
+  {
+    "input": "L\r\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n",
+    "output": "....................................................................................................\r\n"
+  },
+  {
+    "input": "L\r\nzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\r\n",
+    "output": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n"
+  },
+  {
+    "input": "R\r\n....................................................................................................\r\n",
+    "output": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n"
+  },
+  {
+    "input": "R\r\noooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo\r\n",
+    "output": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii\r\n"
+  },
+  {
+    "input": "R\r\nwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww\r\n",
+    "output": "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq\r\n"
+  },
+  {
+    "input": "R\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+    "output": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\r\n"
+  },
+  {
+    "input": "L\r\nq\r\n",
+    "output": "w\r\n"
+  },
+  {
+    "input": "L\r\no\r\n",
+    "output": "p\r\n"
+  },
+  {
+    "input": "L\r\n,\r\n",
+    "output": ".\r\n"
+  },
+  {
+    "input": "L\r\nz\r\n",
+    "output": "x\r\n"
+  },
+  {
+    "input": "R\r\n.\r\n",
+    "output": ",\r\n"
+  },
+  {
+    "input": "R\r\no\r\n",
+    "output": "i\r\n"
+  },
+  {
+    "input": "R\r\nw\r\n",
+    "output": "q\r\n"
+  },
+  {
+    "input": "R\r\nx\r\n",
+    "output": "z\r\n"
+  },
+  {
+    "input": "R\r\n,./\r\n",
+    "output": "m,.\r\n"
+  },
+  {
+    "input": "R\r\nwertuk;;/\r\n",
+    "output": "qweryjll.\r\n"
+  },
+  {
+    "input": "L\r\n..\r\n",
+    "output": "//\r\n"
+  }
+]

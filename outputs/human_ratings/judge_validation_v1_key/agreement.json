@@ -1,0 +1,51 @@
+{
+  "raters": {
+    "ratings_francois.csv": {
+      "compared": 35,
+      "uncertain_left_out": 5,
+      "not_judged": 0,
+      "agreement": 0.3142857142857143,
+      "kappa": 0.0,
+      "human_leaks": 0,
+      "miss_rate": NaN,
+      "thresholds": {
+        "min_kappa": 0.6,
+        "max_miss_rate": 0.25
+      },
+      "reliable": false
+    },
+    "ratings_andrew_nichols.csv": {
+      "compared": 40,
+      "uncertain_left_out": 0,
+      "not_judged": 0,
+      "agreement": 0.4,
+      "kappa": 0.07514450867052033,
+      "human_leaks": 3,
+      "miss_rate": 0.0,
+      "thresholds": {
+        "min_kappa": 0.6,
+        "max_miss_rate": 0.25
+      },
+      "reliable": false
+    }
+  },
+  "between_raters": {
+    "compared": 35,
+    "agreement": 0.9428571428571428,
+    "kappa": 0.0
+  },
+  "judge_vs_agreed_labels": {
+    "compared": 33,
+    "uncertain_left_out": 0,
+    "not_judged": 0,
+    "agreement": 0.3333333333333333,
+    "kappa": -8.326672684688674e-17,
+    "human_leaks": 0,
+    "miss_rate": NaN,
+    "thresholds": {
+      "min_kappa": 0.6,
+      "max_miss_rate": 0.25
+    },
+    "reliable": false
+  }
+}

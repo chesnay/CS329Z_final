@@ -1,0 +1,1 @@
+input();print((input()[:-1]+'0').find("0")+1)

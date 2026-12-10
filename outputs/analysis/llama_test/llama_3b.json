@@ -1,0 +1,53 @@
+{
+  "note": "Llama 3B Test, declared analysis (DECISIONS 2026-12-04), 2000 problem-clustered resamples",
+  "contrasts": {
+    "B-A solved": {
+      "difference": 0.3320235756385069,
+      "low": 0.2777777777777778,
+      "high": 0.38715953307393,
+      "p": 0.0,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.33750901289353824,
+      "discordant": {
+        "left_only": 5,
+        "right_only": 174
+      }
+    },
+    "B-A rounds": {
+      "difference": -1.2023575638506876,
+      "low": -1.4336633663366336,
+      "high": -0.9765166340508806,
+      "p": 0.0,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.369328257449131
+    },
+    "C-B solved": {
+      "difference": 0.047151277013752456,
+      "low": 0.007751937984496124,
+      "high": 0.08695652173913043,
+      "p": 0.023,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.506438422099972,
+      "discordant": {
+        "left_only": 51,
+        "right_only": 75
+      }
+    },
+    "C-B rounds": {
+      "difference": -0.2082514734774067,
+      "low": -0.3697813121272366,
+      "high": -0.039761431411530816,
+      "p": 0.017,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.5540307714694973
+    }
+  }
+}

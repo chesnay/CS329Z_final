@@ -1,0 +1,218 @@
+[
+  {
+    "input": "radar\r\n",
+    "output": "rr\r\n"
+  },
+  {
+    "input": "bowwowwow\r\n",
+    "output": "wwwww\r\n"
+  },
+  {
+    "input": "codeforces\r\n",
+    "output": "s\r\n"
+  },
+  {
+    "input": "mississipp\r\n",
+    "output": "ssss\r\n"
+  },
+  {
+    "input": "tourist\r\n",
+    "output": "u\r\n"
+  },
+  {
+    "input": "romka\r\n",
+    "output": "r\r\n"
+  },
+  {
+    "input": "helloworld\r\n",
+    "output": "w\r\n"
+  },
+  {
+    "input": "zzzzzzzazz\r\n",
+    "output": "zzzzzzzzz\r\n"
+  },
+  {
+    "input": "testcase\r\n",
+    "output": "tt\r\n"
+  },
+  {
+    "input": "hahahahaha\r\n",
+    "output": "hhhhh\r\n"
+  },
+  {
+    "input": "abbbbbbbbb\r\n",
+    "output": "bbbbbbbbb\r\n"
+  },
+  {
+    "input": "zaz\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "aza\r\n",
+    "output": "z\r\n"
+  },
+  {
+    "input": "dcbaedcba\r\n",
+    "output": "e\r\n"
+  },
+  {
+    "input": "abcdeabcd\r\n",
+    "output": "e\r\n"
+  },
+  {
+    "input": "edcbabcde\r\n",
+    "output": "ee\r\n"
+  },
+  {
+    "input": "aaaaaaaaab\r\n",
+    "output": "b\r\n"
+  },
+  {
+    "input": "testzzzzzz\r\n",
+    "output": "zzzzzz\r\n"
+  },
+  {
+    "input": "zzzzzzwait\r\n",
+    "output": "zzzzzz\r\n"
+  },
+  {
+    "input": "rrrrrqponm\r\n",
+    "output": "rrrrr\r\n"
+  },
+  {
+    "input": "zzyzyy\r\n",
+    "output": "zzz\r\n"
+  },
+  {
+    "input": "aababb\r\n",
+    "output": "bbb\r\n"
+  },
+  {
+    "input": "zanzibar\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "hhgfedcbaa\r\n",
+    "output": "hh\r\n"
+  },
+  {
+    "input": "aabcdefghh\r\n",
+    "output": "hh\r\n"
+  },
+  {
+    "input": "aruaru\r\n",
+    "output": "uu\r\n"
+  },
+  {
+    "input": "uraura\r\n",
+    "output": "uu\r\n"
+  },
+  {
+    "input": "aru\r\n",
+    "output": "u\r\n"
+  },
+  {
+    "input": "aburvabur\r\n",
+    "output": "v\r\n"
+  },
+  {
+    "input": "ura\r\n",
+    "output": "u\r\n"
+  },
+  {
+    "input": "eurottat\r\n",
+    "output": "u\r\n"
+  },
+  {
+    "input": "referee\r\n",
+    "output": "rr\r\n"
+  },
+  {
+    "input": "joking\r\n",
+    "output": "o\r\n"
+  },
+  {
+    "input": "seriously\r\n",
+    "output": "y\r\n"
+  },
+  {
+    "input": "sets\r\n",
+    "output": "t\r\n"
+  },
+  {
+    "input": "test\r\n",
+    "output": "tt\r\n"
+  },
+  {
+    "input": "klmgameklm\r\n",
+    "output": "mmm\r\n"
+  },
+  {
+    "input": "dfkjafdkdd\r\n",
+    "output": "kk\r\n"
+  },
+  {
+    "input": "zzzzzzzzzz\r\n",
+    "output": "zzzzzzzzzz\r\n"
+  },
+  {
+    "input": "aaaaaaaaaa\r\n",
+    "output": "aaaaaaaaaa\r\n"
+  },
+  {
+    "input": "buzz\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "b\r\n",
+    "output": "b\r\n"
+  },
+  {
+    "input": "y\r\n",
+    "output": "y\r\n"
+  },
+  {
+    "input": "yy\r\n",
+    "output": "yy\r\n"
+  },
+  {
+    "input": "zz\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "bb\r\n",
+    "output": "bb\r\n"
+  },
+  {
+    "input": "aa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "z\r\n",
+    "output": "z\r\n"
+  },
+  {
+    "input": "zz\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "zzazazzzaz\r\n",
+    "output": "zzzzzzz\r\n"
+  },
+  {
+    "input": "hellhellhe\r\n",
+    "output": "llll\r\n"
+  },
+  {
+    "input": "hellohello\r\n",
+    "output": "oo\r\n"
+  },
+  {
+    "input": "refer\r\n",
+    "output": "rr\r\n"
+  }
+]

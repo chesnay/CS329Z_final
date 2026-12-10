@@ -1,0 +1,1 @@
+s,v=map(int,input().split());p=(s+1)//2;print(2*v-[1,2*p][v>p])

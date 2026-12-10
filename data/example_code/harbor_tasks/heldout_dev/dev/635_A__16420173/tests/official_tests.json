@@ -1,0 +1,90 @@
+[
+  {
+    "input": "2 2 1 1\r\n1 2\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "3 2 3 3\r\n1 1\r\n3 1\r\n2 2\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3 2 3 2\r\n1 1\r\n3 1\r\n2 2\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "1 1 1 1\r\n1 1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "10 10 10 10\r\n6 1\r\n3 8\r\n10 6\r\n10 3\r\n10 4\r\n8 9\r\n2 3\r\n5 7\r\n5 9\r\n5 1\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "10 10 10 1\r\n8 2\r\n9 10\r\n6 8\r\n10 7\r\n1 8\r\n4 4\r\n6 3\r\n2 3\r\n8 8\r\n7 2\r\n",
+    "output": "2073\r\n"
+  },
+  {
+    "input": "5 9 2 2\r\n4 6\r\n1 5\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "6 4 10 2\r\n2 3\r\n2 1\r\n1 2\r\n6 1\r\n1 4\r\n4 4\r\n2 4\r\n1 1\r\n6 3\r\n4 2\r\n",
+    "output": "103\r\n"
+  },
+  {
+    "input": "8 2 4 4\r\n3 2\r\n3 1\r\n2 2\r\n7 1\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "2 6 2 2\r\n1 2\r\n1 5\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "7 5 3 1\r\n5 5\r\n4 5\r\n1 4\r\n",
+    "output": "135\r\n"
+  },
+  {
+    "input": "10 10 10 6\r\n3 4\r\n10 9\r\n6 5\r\n4 9\r\n2 10\r\n10 10\r\n9 8\r\n8 2\r\n5 6\r\n1 5\r\n",
+    "output": "78\r\n"
+  },
+  {
+    "input": "10 10 10 4\r\n5 7\r\n9 7\r\n5 8\r\n3 7\r\n8 9\r\n6 10\r\n3 2\r\n10 8\r\n4 1\r\n8 10\r\n",
+    "output": "414\r\n"
+  },
+  {
+    "input": "10 10 10 1\r\n8 10\r\n2 9\r\n1 10\r\n3 1\r\n8 5\r\n10 1\r\n4 10\r\n10 2\r\n5 3\r\n9 3\r\n",
+    "output": "1787\r\n"
+  },
+  {
+    "input": "10 10 10 3\r\n2 7\r\n6 3\r\n10 2\r\n2 4\r\n7 8\r\n1 2\r\n3 1\r\n7 6\r\n6 8\r\n9 7\r\n",
+    "output": "751\r\n"
+  },
+  {
+    "input": "10 10 10 2\r\n4 4\r\n1 7\r\n10 5\r\n2 8\r\n5 5\r\n6 9\r\n7 3\r\n9 5\r\n5 3\r\n6 6\r\n",
+    "output": "1416\r\n"
+  },
+  {
+    "input": "10 10 10 10\r\n8 2\r\n1 4\r\n9 9\r\n5 2\r\n1 7\r\n1 5\r\n3 10\r\n6 9\r\n7 8\r\n3 3\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "10 10 10 10\r\n1 9\r\n5 2\r\n5 1\r\n8 5\r\n9 10\r\n10 2\r\n5 4\r\n4 3\r\n3 6\r\n1 5\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "10 10 10 10\r\n5 6\r\n4 4\r\n8 9\r\n5 7\r\n9 2\r\n6 4\r\n7 3\r\n6 10\r\n10 3\r\n3 8\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "10 10 10 1\r\n9 3\r\n7 5\r\n8 2\r\n3 8\r\n1 6\r\n3 9\r\n7 3\r\n10 4\r\n5 3\r\n1 3\r\n",
+    "output": "1987\r\n"
+  },
+  {
+    "input": "10 10 10 1\r\n1 10\r\n10 8\r\n7 4\r\n7 2\r\n1 3\r\n6 6\r\n10 1\r\n2 7\r\n9 3\r\n3 10\r\n",
+    "output": "1991\r\n"
+  },
+  {
+    "input": "10 10 10 1\r\n4 5\r\n9 6\r\n3 6\r\n6 10\r\n5 2\r\n1 7\r\n4 9\r\n10 8\r\n8 1\r\n2 9\r\n",
+    "output": "2082\r\n"
+  }
+]

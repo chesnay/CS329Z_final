@@ -1,0 +1,398 @@
+[
+  {
+    "input": "abccaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abbcca\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcda\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "kyw\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "fccf\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "mnlm\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "gqrk\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "glxlg\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "czhfc\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "broon\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "rmggmr\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "wvxxzw\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ukvciu\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "vrnwnrv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "vlkjkav\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "guayhmg\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "lkvhhvkl\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ffdsslff\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "galjjtyw\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "uosgwgsou\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "qjwmjmljq\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ustrvrodf\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "a\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "qjfyjjyfjq\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ysxibbixsq\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "howfslfwmh\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ekhajrjahke\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ucnolsloncw\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "jrzsfrrkrtj\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "typayzzyapyt\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "uwdhkzokhdwu\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xokxpyyuafij\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "eusneioiensue\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "fuxpuajabpxuf\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "guvggtfhlgruy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "cojhkhxxhkhjoc\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "mhifbmmmmbmihm\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "kxfqqncnebpami\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "scfwrjevejrwfcs\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "thdaonpepdoadht\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "jsfzcbnhsccuqsj\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nm\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "jdj\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "bbcaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcde\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdf\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abecd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abccacb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aabc\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "anpqb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "c\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abcdefg\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aanbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aabbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaabbab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ab\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "aabbc\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ecabd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdrty\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdmnp\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bbbbbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcxuio\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdabcde\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcxpoi\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aba\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "aacbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcedca\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abbcs\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaabccc\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "paxkxbq\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "z\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "b\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abcdefghi\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcqr\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdc\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aabcd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abbba\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "aaabbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaacbbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abbzcca\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abxab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bbb\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "abcrtyu\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "cbacb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "acbb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ww\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaaaaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "jizzz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaakcba\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "acbak\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bddeffd\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "afghqwe\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "abcdfga\r\n",
+    "output": "NO\r\n"
+  }
+]

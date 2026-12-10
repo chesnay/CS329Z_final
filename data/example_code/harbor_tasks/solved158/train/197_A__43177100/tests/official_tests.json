@@ -1,0 +1,382 @@
+[
+  {
+    "input": "5 5 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "6 7 4\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "100 100 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "1 1 100\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "13 7 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "23 7 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "9 9 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "13 13 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "21 21 10\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "20 21 10\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "20 20 10\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "9 13 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "19 7 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "19 19 10\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "19 20 10\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "19 21 10\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 100 1\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "2 100 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "3 100 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "100 100 49\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "100 100 50\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "100 100 51\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "100 99 50\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "4 10 5\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "8 11 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "3 12 5\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "14 15 5\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "61 2 3\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "82 20 5\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 80 10\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "2 1 20\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "78 82 5\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "8 55 7\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "75 55 43\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "34 43 70\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "86 74 36\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "86 74 37\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "86 74 38\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "24 70 11\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "24 70 12\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "24 70 13\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "78 95 38\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "78 95 39\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "78 95 40\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "88 43 21\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "88 43 22\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "88 43 23\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "30 40 14\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "30 40 15\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "30 40 16\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "2 5 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "5 100 3\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "44 58 5\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "4 4 6\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "10 20 6\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "100 1 1\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "60 60 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "100 1 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "2 4 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "10 90 11\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "20 5 6\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 44 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "10 5 5\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "5 100 4\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "99 99 50\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 100 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "100 20 12\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "10 2 4\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 50 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "10 4 3\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "74 1 1\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "6 6 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "10 10 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "21 41 5\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "13 1 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 100 3\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "1 64 2\r\n",
+    "output": "Second\r\n"
+  },
+  {
+    "input": "3 4 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 15 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 16 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 15 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 16 1\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 15 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 16 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 15 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 16 2\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 15 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 16 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 15 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 16 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "15 17 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "16 17 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "17 17 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "17 15 3\r\n",
+    "output": "First\r\n"
+  },
+  {
+    "input": "17 16 3\r\n",
+    "output": "First\r\n"
+  }
+]

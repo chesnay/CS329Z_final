@@ -1,0 +1,26 @@
+{
+  "solved_by_smart_coder": 107,
+  "tasks": 106,
+  "left_out": [
+    {
+      "problem_id": "208/A",
+      "reason": "starter already passes"
+    }
+  ],
+  "n_attempts": 5,
+  "temperature": 0.7,
+  "models": [
+    {
+      "slug": "llama-3.2-1b",
+      "model": "openrouter/meta-llama/llama-3.2-1b-instruct"
+    },
+    {
+      "slug": "ministral-3b",
+      "model": "openrouter/mistralai/ministral-3b-2512"
+    },
+    {
+      "slug": "llama-3.2-3b",
+      "model": "openrouter/meta-llama/llama-3.2-3b-instruct"
+    }
+  ]
+}

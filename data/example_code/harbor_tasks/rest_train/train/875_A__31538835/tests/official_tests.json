@@ -1,0 +1,74 @@
+[
+  {
+    "input": "21\r\n",
+    "output": "1\r\n15\r\n"
+  },
+  {
+    "input": "20\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "1\r\n1\r\n"
+  },
+  {
+    "input": "3\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "100000001\r\n",
+    "output": "2\r\n99999937\r\n100000000\r\n"
+  },
+  {
+    "input": "1000000000\r\n",
+    "output": "1\r\n999999932\r\n"
+  },
+  {
+    "input": "999999979\r\n",
+    "output": "2\r\n999999899\r\n999999908\r\n"
+  },
+  {
+    "input": "9\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10\r\n",
+    "output": "1\r\n5\r\n"
+  },
+  {
+    "input": "11\r\n",
+    "output": "1\r\n10\r\n"
+  },
+  {
+    "input": "39\r\n",
+    "output": "1\r\n33\r\n"
+  },
+  {
+    "input": "66\r\n",
+    "output": "1\r\n60\r\n"
+  },
+  {
+    "input": "75\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "100\r\n",
+    "output": "1\r\n86\r\n"
+  },
+  {
+    "input": "101\r\n",
+    "output": "2\r\n91\r\n100\r\n"
+  },
+  {
+    "input": "2014\r\n",
+    "output": "2\r\n1988\r\n2006\r\n"
+  },
+  {
+    "input": "999999994\r\n",
+    "output": "0\r\n"
+  }
+]

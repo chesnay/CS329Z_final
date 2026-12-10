@@ -1,0 +1,170 @@
+[
+  {
+    "input": "3 4\r\nS...\r\n....\r\n..S.\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "2 2\r\n..\r\n..\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "2 2\r\nSS\r\nSS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "7 3\r\nS..\r\nS..\r\nS..\r\nS..\r\nS..\r\nS..\r\nS..\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "3 5\r\n..S..\r\nSSSSS\r\n..S..\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 10\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\nSSSSSSSSSS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 10\r\n.....SSSSS\r\n.....SSSSS\r\n.....SSSSS\r\n.....SSSSS\r\n.....SSSSS\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n",
+    "output": "75\r\n"
+  },
+  {
+    "input": "10 10\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\nS...SSSSSS\r\n",
+    "output": "30\r\n"
+  },
+  {
+    "input": "10 10\r\nSSSSSSSSSS\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n..........\r\n",
+    "output": "90\r\n"
+  },
+  {
+    "input": "8 9\r\n.........\r\n.........\r\n.........\r\n.........\r\n.........\r\n.........\r\nSSSSSSSSS\r\n.........\r\n",
+    "output": "63\r\n"
+  },
+  {
+    "input": "5 6\r\nSSSSSS\r\n......\r\nSSSSSS\r\nSSSSSS\r\n......\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "10 10\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n....S..S..\r\n",
+    "output": "80\r\n"
+  },
+  {
+    "input": "9 5\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\nSSSSS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "9 9\r\n...S.....\r\nS.S.....S\r\n.S....S..\r\n.S.....SS\r\n.........\r\n..S.S..S.\r\n.SS......\r\n....S....\r\n..S...S..\r\n",
+    "output": "17\r\n"
+  },
+  {
+    "input": "5 6\r\nSSSSSS\r\nSSSSSS\r\nSSSSSS\r\nSS.S..\r\nS.S.SS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "9 8\r\n........\r\n.......S\r\n........\r\nS.......\r\n........\r\n........\r\nS.......\r\n........\r\n.......S\r\n",
+    "output": "64\r\n"
+  },
+  {
+    "input": "9 7\r\n......S\r\n......S\r\nS.S.S..\r\n.......\r\n.......\r\n.S.....\r\n.S....S\r\n..S....\r\n.S....S\r\n",
+    "output": "28\r\n"
+  },
+  {
+    "input": "10 10\r\n..S..SS..S\r\nS.........\r\n.S.......S\r\n....S.....\r\n.S........\r\n...S.SS...\r\n.....S..S.\r\n......S...\r\n..S....SS.\r\n...S......\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 10\r\n.......S..\r\n..........\r\n.S........\r\nS..S......\r\nS....S....\r\nS......S..\r\n.......S..\r\n..S.......\r\n.....S....\r\n...S.S....\r\n",
+    "output": "46\r\n"
+  },
+  {
+    "input": "10 6\r\n...S..\r\n.....S\r\n...S..\r\n.S....\r\n......\r\n......\r\n.S....\r\n.S...S\r\n......\r\n......\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "6 10\r\n..........\r\nS.........\r\n......S...\r\n.S........\r\n.........S\r\n..S.......\r\n",
+    "output": "35\r\n"
+  },
+  {
+    "input": "9 6\r\n....S.\r\n...S.S\r\n.S..S.\r\nS.....\r\n...S..\r\n..S...\r\n.....S\r\n......\r\n......\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "5 10\r\nS.S.......\r\n...SS.....\r\n.SSS......\r\n.........S\r\n..........\r\n",
+    "output": "26\r\n"
+  },
+  {
+    "input": "10 10\r\n.....S....\r\n....SS..S.\r\n.S...S....\r\n........SS\r\n.S.......S\r\nSS..S.....\r\n.SS.....SS\r\nS..S......\r\n.......SSS\r\nSSSSS....S\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "5 7\r\nS...SSS\r\nS.S..S.\r\nS.S.S..\r\nS.S.S..\r\n.......\r\n",
+    "output": "15\r\n"
+  },
+  {
+    "input": "6 7\r\n..S.SS.\r\n......S\r\n....S.S\r\nSS..S..\r\nS..SS.S\r\n.....S.\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10 6\r\n.SSSSS\r\nSSS.SS\r\nSSSSSS\r\nS.SSSS\r\nSSSSS.\r\nS.SSSS\r\nSS.SSS\r\n.SSS.S\r\n.SSS..\r\nSS..SS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2 4\r\n....\r\n....\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "2 2\r\n..\r\n..\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "3 3\r\n...\r\n...\r\n...\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "3 2\r\nS.\r\n.S\r\nS.\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "3 2\r\nS.\r\n.S\r\nS.\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "4 3\r\n.S.\r\nS.S\r\n.S.\r\nS.S\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2 3\r\n...\r\nSSS\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "4 3\r\nSSS\r\n...\r\n...\r\n...\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "2 4\r\nS.SS\r\nS.SS\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "2 2\r\n..\r\n.S\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "3 2\r\n.S\r\n.S\r\nSS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "4 4\r\nS.S.\r\nS.S.\r\n.SSS\r\nS...\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2 4\r\nSS.S\r\n..S.\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2 3\r\n...\r\nS..\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "2 4\r\n...S\r\n....\r\n",
+    "output": "7\r\n"
+  }
+]

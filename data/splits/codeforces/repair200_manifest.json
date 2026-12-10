@@ -1,0 +1,80 @@
+{
+  "script": "scripts/select_repair200.py",
+  "cases": "data/example_code/cases/train.jsonl",
+  "problems": "data/interim/codeforces_official_subset/problems.parquet",
+  "split": "train",
+  "draws_from": "usable train problems only; dev and test are not read",
+  "random_seed": null,
+  "order": "deterministic from verdict slice, rating band, rarest tag, and problem id",
+  "contest_cap": 2,
+  "quotas": {
+    "compilation_error": {
+      "1600-1900": 8,
+      "1200-1500": 12,
+      "800-1100": 10
+    },
+    "runtime_error": {
+      "1600-1900": 8,
+      "1200-1500": 12,
+      "800-1100": 10
+    },
+    "wrong_answer": {
+      "1600-1900": 40,
+      "1200-1500": 60,
+      "800-1100": 40
+    }
+  },
+  "count": 200,
+  "by_role": {
+    "wrong_answer": 140,
+    "compilation_error": 30,
+    "runtime_error": 30
+  },
+  "by_rating_band": {
+    "800-1100": 60,
+    "1600-1900": 56,
+    "1200-1500": 84
+  },
+  "by_role_and_band": {
+    "compilation_error|1200-1500": 12,
+    "compilation_error|1600-1900": 8,
+    "compilation_error|800-1100": 10,
+    "runtime_error|1200-1500": 12,
+    "runtime_error|1600-1900": 8,
+    "runtime_error|800-1100": 10,
+    "wrong_answer|1200-1500": 60,
+    "wrong_answer|1600-1900": 40,
+    "wrong_answer|800-1100": 40
+  },
+  "tags": {
+    "implementation": 92,
+    "math": 79,
+    "brute force": 51,
+    "greedy": 43,
+    "number theory": 25,
+    "constructive algorithms": 21,
+    "dp": 20,
+    "strings": 17,
+    "binary search": 17,
+    "sortings": 16,
+    "combinatorics": 14,
+    "geometry": 13,
+    "*special": 13,
+    "bitmasks": 8,
+    "dfs and similar": 6,
+    "games": 6,
+    "graphs": 5,
+    "expression parsing": 4,
+    "matrices": 2,
+    "(none)": 2,
+    "shortest paths": 2,
+    "dsu": 2,
+    "data structures": 1,
+    "two pointers": 1,
+    "graph matchings": 1,
+    "trees": 1
+  },
+  "contests": 163,
+  "max_problems_in_one_contest": 2,
+  "file": "data/splits/codeforces/repair200.jsonl"
+}

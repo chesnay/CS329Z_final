@@ -1,0 +1,382 @@
+[
+  {
+    "input": "xx..\r\n.oo.\r\nx...\r\noox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x.ox\r\nox..\r\nx.o.\r\noo.x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "x..x\r\n..oo\r\no...\r\nx.xo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o.x.\r\no...\r\n.x..\r\nooxx\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".xox\r\no.x.\r\nx.o.\r\n..o.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o.oo\r\n.x.o\r\nx.x.\r\n.x..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".xx.\r\n.xoo\r\n.oox\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xxox\r\no.x.\r\nx.oo\r\nxo.o\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".xox\r\n.x..\r\nxoo.\r\noox.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".oxx\r\nx...\r\n.o..\r\no...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "...x\r\n.x.o\r\n.o..\r\n.x.o\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "oo.x\r\nxo.o\r\no.xx\r\n.oxx\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".x.o\r\n..o.\r\n..ox\r\nxox.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "....\r\n.x..\r\nx...\r\n..oo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n....\r\n.x.o\r\n..xo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xo.x\r\n...o\r\n.oox\r\nx...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "o..o\r\nx..x\r\n.o.x\r\nxo..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ox.o\r\nx..x\r\nx..o\r\noo.x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".xox\r\n.x.o\r\nooxo\r\n..x.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x..o\r\no..o\r\n..x.\r\nx.xo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xxoo\r\no.oo\r\n...x\r\nx..x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xoox\r\n.xx.\r\no..o\r\n..xo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..o.\r\nxxox\r\n....\r\n.oxo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xoox\r\nxxox\r\noo..\r\n.ox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..ox\r\n.o..\r\nx..o\r\n.oxx\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".oo.\r\n.x..\r\nx...\r\nox..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o.xx\r\nxo.o\r\n...o\r\n..x.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x...\r\n.ox.\r\n.oo.\r\n.xox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xoxx\r\n..x.\r\no.oo\r\nx.o.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".x.x\r\n.o.o\r\no.xx\r\nx.oo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...o\r\nxo.x\r\n.x..\r\nxoo.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o...\r\n...o\r\noxx.\r\n.xxo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xxox\r\no..o\r\nx..o\r\noxox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "x...\r\no.ox\r\nxo..\r\n....\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "x.x.\r\nox.o\r\n.o.o\r\nxox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".oxx\r\n..xo\r\n.oox\r\n....\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xxo.\r\n...x\r\nooxx\r\n.o.o\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xoxo\r\no..x\r\n.xo.\r\nox..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".o..\r\nox..\r\n.o.x\r\n.x..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".oxo\r\nx...\r\n.o..\r\n.xox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".oxx\r\n..o.\r\n.o.x\r\n.ox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".xxo\r\n...o\r\n..ox\r\nox..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x...\r\nxo..\r\noxo.\r\n..ox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xoxo\r\nx.ox\r\n....\r\noxo.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x..o\r\nxo.x\r\no.xo\r\nxoox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".x..\r\no..x\r\n.oo.\r\nxox.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xxox\r\no.x.\r\nxo.o\r\nxo.o\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".xo.\r\nx.oo\r\n...x\r\n.o.x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ox.o\r\n...x\r\n..oo\r\nxxox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "oox.\r\nxoo.\r\no.x.\r\nx..x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "oxox\r\nx.oo\r\nooxx\r\nxxo.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "....\r\nxo.x\r\n..x.\r\noo..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": ".ox.\r\nx..o\r\nxo.x\r\noxo.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".xox\r\nxo..\r\n..oo\r\n.x..\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xxo.\r\n.oo.\r\n..x.\r\n..xo\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ox..\r\n..oo\r\n..x.\r\nxxo.\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "xxo.\r\nx..x\r\noo.o\r\noxox\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xx..\r\noxxo\r\nxo.o\r\noox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xox.\r\noox.\r\n....\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x..o\r\no..o\r\no..x\r\nxxox\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "oxo.\r\nxx.x\r\nooxx\r\n.o.o\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".o.x\r\no..o\r\nx..x\r\n..xo\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "x.x.\r\n...o\r\n.o..\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xo..\r\n....\r\nx...\r\n..o.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "xo..\r\n....\r\n..xo\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ox.x\r\n...o\r\n....\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".x..\r\no.o.\r\n.x..\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".x..\r\no...\r\n...x\r\n.o..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..xo\r\n....\r\nx.o.\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o.x.\r\n....\r\n.ox.\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...x\r\n....\r\n.x.o\r\n..o.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o..x\r\n....\r\n...x\r\n..o.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o...\r\nx.x.\r\no...\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\nxo..\r\n..o.\r\nx...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".oo.\r\nx...\r\n....\r\n..x.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n.x.x\r\no.o.\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".o..\r\n.x..\r\n..o.\r\n.x..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..o.\r\n.x..\r\n....\r\no..x\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n.oxo\r\n....\r\nx...\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..o.\r\n..x.\r\n....\r\n.ox.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".o..\r\no..x\r\n....\r\n.x..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n..ox\r\n....\r\n.o.x\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "o...\r\n.o..\r\nx.x.\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n..oo\r\n.x.x\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".o..\r\n....\r\no...\r\nx.x.\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n.o..\r\n....\r\nox.x\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "oxo.\r\nxxox\r\noo.o\r\nxoxx\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "..xx\r\noo..\r\n....\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".xx.\r\n...x\r\noo.o\r\no..x\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "x...\r\n.x..\r\n....\r\noo..\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": ".oox\r\n..x.\r\n....\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "...x\r\no..x\r\n.o..\r\n....\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "oxox\r\n..ox\r\nxoxo\r\nxoxo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "....\r\n.ox.\r\n.o..\r\nx...\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "....\r\n...x\r\n...x\r\noo..\r\n",
+    "output": "YES\r\n"
+  }
+]

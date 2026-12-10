@@ -1,0 +1,62 @@
+# 448/A: Rewards
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 159548555 as WRONG_ANSWER. It passed 19 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 1.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+Bizon the Champion is called the Champion for a reason.
+
+Bizon the Champion has recently got a present — a new glass cupboard with n shelves and he decided to put all his presents there. All the presents can be divided into two types: medals and cups. Bizon the Champion has a1 first prize cups, a2 second prize cups and a3 third prize cups. Besides, he has b1 first prize medals, b2 second prize medals and b3 third prize medals.
+
+Naturally, the rewards in the cupboard must look good, that's why Bizon the Champion decided to follow the rules:
+
+- any shelf cannot contain both cups and medals at the same time;
+- no shelf can contain more than five cups;
+- no shelf can have more than ten medals.
+
+Help Bizon the Champion find out if we can put all the rewards so that all the conditions are fulfilled.
+
+## Input
+
+The first line contains integers a1, a2 and a3 (0 ≤ a1, a2, a3 ≤ 100). The second line contains integers b1, b2 and b3 (0 ≤ b1, b2, b3 ≤ 100). The third line contains integer n (1 ≤ n ≤ 100).
+
+The numbers in the lines are separated by single spaces.
+
+## Output
+
+Print "YES" (without the quotes) if all the rewards can be put on the shelves in the described manner. Otherwise, print "NO" (without the quotes).
+
+
+## Samples
+
+Sample 1 input:
+1 1 1
+1 1 1
+4
+
+Sample 1 output:
+YES
+
+Sample 2 input:
+1 1 3
+2 3 4
+2
+
+Sample 2 output:
+YES
+
+Sample 3 input:
+1 0 0
+1 0 0
+1
+
+Sample 3 output:
+NO
+
+## Teacher feedback
+
+try again

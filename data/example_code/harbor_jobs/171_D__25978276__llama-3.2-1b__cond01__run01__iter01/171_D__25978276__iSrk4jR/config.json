@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_tasks/train/171_D__25978276"
+    },
+    "trial_name": "171_D__25978276__iSrk4jR",
+    "trials_dir": "data/example_code/harbor_jobs/171_D__25978276__llama-3.2-1b__cond01__run01__iter01",
+    "agent": {
+        "name": "tagent.agents.rewrite_student:RewriteStudent",
+        "model_name": "openrouter/meta-llama/llama-3.2-1b-instruct"
+    },
+    "job_id": "f9a41e88-1221-429f-a1b4-4bf1ac75fd17"
+}

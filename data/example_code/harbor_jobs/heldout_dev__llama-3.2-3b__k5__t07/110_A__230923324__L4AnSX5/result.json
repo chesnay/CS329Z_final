@@ -1,0 +1,113 @@
+{
+    "id": "adf5b060-8b06-4d6b-ac53-43ff35c76510",
+    "task_name": "codeforces/110_A__230923324",
+    "trial_name": "110_A__230923324__L4AnSX5",
+    "trial_uri": "file://data/example_code/harbor_jobs/heldout_dev__llama-3.2-3b__k5__t07/110_A__230923324__L4AnSX5",
+    "task_id": {
+        "path": "data/example_code/harbor_tasks/heldout_dev/dev/110_A__230923324"
+    },
+    "source": "dev",
+    "task_checksum": "2f2eaf0b3bfd23fab3db5f3457c31fb6602c5eb0cb495372a79303b7cf2b4c79",
+    "config": {
+        "task": {
+            "path": "data/example_code/harbor_tasks/heldout_dev/dev/110_A__230923324",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "dev"
+        },
+        "trial_name": "110_A__230923324__L4AnSX5",
+        "trials_dir": "data/example_code/harbor_jobs/heldout_dev__llama-3.2-3b__k5__t07",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "tagent.agents.rewrite_student:RewriteStudent",
+            "import_path": null,
+            "model_name": "openrouter/meta-llama/llama-3.2-3b-instruct",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "temperature": 0.7
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "090285c7-938a-431a-8814-acf1beb63585"
+    },
+    "agent_info": {
+        "name": "rewrite-student",
+        "version": "1.0.0",
+        "model_info": {
+            "name": "meta-llama/llama-3.2-3b-instruct",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 782,
+        "n_cache_tokens": 48,
+        "n_output_tokens": 138,
+        "cost_usd": 0.00008464,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-11-05T16:57:13.403039Z",
+    "finished_at": "2026-11-05T16:57:30.992705Z",
+    "environment_setup": {
+        "started_at": "2026-11-05T16:57:13.404073Z",
+        "finished_at": "2026-11-05T16:57:16.936131Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-05T16:57:16.936188Z",
+        "finished_at": "2026-11-05T16:57:16.936257Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-05T16:57:16.936351Z",
+        "finished_at": "2026-11-05T16:57:17.834747Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-05T16:57:18.309669Z",
+        "finished_at": "2026-11-05T16:57:18.909280Z"
+    },
+    "step_results": null
+}

@@ -1,0 +1,238 @@
+[
+  {
+    "input": "12\r\ntoosmallword\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "35\r\nTheQuickBrownFoxJumpsOverTheLazyDog\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1\r\na\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nqwertyuiopasdfghjklzxcvbnm\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26\r\nABCDEFGHIJKLMNOPQRSTUVWXYZ\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "48\r\nthereisasyetinsufficientdataforameaningfulanswer\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30\r\nToBeOrNotToBeThatIsTheQuestion\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30\r\njackdawslovemybigsphinxofquarz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "31\r\nTHEFIVEBOXINGWIZARDSJUMPQUICKLY\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26\r\naaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nMGJYIZDKsbhpVeNFlquRTcWoAx\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26\r\nfWMOhAPsbIVtyUEZrGNQXDklCJ\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26\r\nngPMVFSThiRCwLEuyOAbKxQzDJ\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "25\r\nnxYTzLFwzNolAumjgcAboyxAj\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\npRWdodGdxUESvcScPGbUoooZsC\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "66\r\nBovdMlDzTaqKllZILFVfxbLGsRnzmtVVTmqiIDTYrossLEPlmsPrkUYtWEsGHVOnFj\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "100\r\nmKtsiDRJypUieHIkvJaMFkwaKxcCIbBszZQLIyPpCDCjhNpAnYFngLjRpnKWpKWtGnwoSteeZXuFHWQxxxOpFlNeYTwKocsXuCoa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "26\r\nEoqxUbsLjPytUHMiFnvcGWZdRK\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nvCUFRKElZOnjmXGylWQaHDiPst\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nWtrPuaHdXLKJMsnvQfgOiJZBEY\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\npGiFluRteQwkaVoPszJyNBChxM\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\ncTUpqjPmANrdbzSFhlWIoKxgVY\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nLndjgvAEuICHKxPwqYztosrmBN\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nMdaXJrCipnOZLykfqHWEStevbU\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nEjDWsVxfKTqGXRnUMOLYcIzPba\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nxKwzRMpunYaqsdfaBgJcVElTHo\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nnRYUQsTwCPLZkgshfEXvBdoiMa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nHNCQPfJutyAlDGsvRxZWMEbIdO\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nDaHJIpvKznQcmUyWsTGObXRFDe\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nkqvAnFAiRhzlJbtyuWedXSPcOG\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nhlrvgdwsIOyjcmUZXtAKEqoBpF\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\njLfXXiMhBTcAwQVReGnpKzdsYu\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nlNMcVuwItjxRBGAekjhyDsQOzf\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nRkSwbNoYldUGtAZvpFMcxhIJFE\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nDqspXZJTuONYieKgaHLMBwfVSC\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\necOyUkqNljFHRVXtIpWabGMLDz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nEKAvqZhBnPmVCDRlgWJfOusxYI\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\naLbgqeYchKdMrsZxIPFvTOWNjA\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nxfpBLsndiqtacOCHGmeWUjRkYz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nXsbRKtqleZPNIVCdfUhyagAomJ\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nAmVtbrwquEthZcjKPLiyDgSoNF\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nOhvXDcwqAUmSEPRZGnjFLiKtNB\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nEKWJqCFLRmstxVBdYuinpbhaOg\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nmnbvcxxlkjhgfdsapoiuytrewq\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\naAbcdefghijklmnopqrstuvwxy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "30\r\nABCDEFGHTYRIOPLabcdefghtyriopl\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "25\r\nabcdefghijklmnopqrstuvwxy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nabcdefhijklmnopqrstVxyzABC\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "25\r\nqwertyuiopasdfghjklxcvbnm\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "34\r\nTheQuickBrownFoxJumpsOverTheLayDog\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nabcdefghigklmnopqrstuvwxyz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nabcdefghijklmnopqrstuvwxyA\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "50\r\nqazwsxedcrfvtgbyhnujmikolQWERTYUIOASDFGHJKLZXCVBNM\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "35\r\nTheQuickBrownFoxJumpsOverTheLasyDog\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "25\r\nbcdefghijklmnopqrstuvwxyz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "38\r\nAbCdEfGhIjKlMnOpQrStVwXyZzzzzzzaaaaaaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nabcdefghiklmnopqrstvxyzABC\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "26\r\nabcdefghijklmnopqrstuvwxzZ\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "50\r\nabcdefghijklmnopqrstuvwxyABCDEFGHIJKLMNOPQRSTUVWXY\r\n",
+    "output": "NO\r\n"
+  }
+]

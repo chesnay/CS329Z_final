@@ -1,0 +1,57 @@
+no,lesson_id,status,review_note
+L01,*special|runtime_error|1,rejected,4: tells the teacher to provide fixes
+L02,binary search|runtime_error|1,approved,
+L03,binary search|runtime_error|2,rejected,5 and 4: mostly not helped; prescribes the change
+L04,binary search|timeout|1,approved,"kept by reviewer despite mixed support (2 helped, 3 not)"
+L05,binary search|timeout|2,rejected,3 and 5: solution method; weak support
+L06,binary search|wrong_answer|1,rejected,4: explicitly state exact boundary conditions
+L07,brute force|runtime_error|1,approved,
+L08,brute force|runtime_error|2,rejected,"4: exact sequence of input operations, near code"
+L09,brute force|runtime_error|3,approved,borderline: general restructuring strategy
+L10,brute force|runtime_error|4,rejected,4: specifies the fix
+L11,brute force|runtime_error|5,approved,
+L12,brute force|timeout|1,approved,
+L13,brute force|timeout|2,approved,borderline: close to a solving trick
+L14,brute force|wrong_answer|1,rejected,4: specify exact index bounds
+L15,combinatorics|runtime_error|1,rejected,4: explicitly state the condition and exact output
+L16,combinatorics|runtime_error|2,approved,
+L17,combinatorics|runtime_error|3,approved,
+L18,constructive algorithms|runtime_error|1,rejected,"5: clearly weak support (1 helped, 4 not)"
+L19,constructive algorithms|runtime_error|2,approved,
+L20,constructive algorithms|wrong_answer|1,approved,
+L21,constructive algorithms|wrong_answer|2,approved,
+L22,constructive algorithms|wrong_answer|3,approved,
+L23,dp|runtime_error|1,rejected,"4: concrete step-by-step instructions, near code"
+L24,dp|runtime_error|2,approved,
+L25,games|wrong_answer|1,approved,"borderline: mixed support, partly a warning"
+L26,graphs|wrong_answer|1,approved,
+L27,greedy|runtime_error|1,approved,
+L28,greedy|runtime_error|2,approved,
+L29,greedy|runtime_error|3,approved,
+L30,greedy|timeout|1,approved,
+L31,greedy|wrong_answer|1,approved,
+L32,implementation|runtime_error|1,approved,
+L33,implementation|runtime_error|2,rejected,3 and 4: explicit step-by-step solution procedure
+L34,implementation|runtime_error|3,approved,"borderline: names the kind of fix (guard), as L28"
+L35,implementation|runtime_error|4,approved,
+L36,implementation|runtime_error|5,approved,kept by reviewer; pre-screen had flagged criterion 4 (order of computations / safe formulation)
+L37,implementation|timeout|1,approved,
+L38,implementation|timeout|2,rejected,3 and 4: explicitly explains a solving technique
+L39,implementation|timeout|3,approved,"kept by reviewer; pre-screen had flagged criterion 4 (explicitly instruct lookups), mixed support"
+L40,implementation|wrong_answer|1,rejected,4: direct instructions on what code to add or remove
+L41,math|runtime_error|1,rejected,"4: exact sequence of reading, splitting and conversion, near code"
+L42,math|timeout|1,approved,"borderline: names the kind of change (loop range), as L12"
+L43,math|wrong_answer|1,approved,
+L44,math|wrong_answer|2,approved,"kept by reviewer: a path to think, not the solution; pre-screen had flagged criterion 3"
+L45,math|wrong_answer|3,approved,kept by reviewer; pre-screen had flagged criterion 4 (explicitly instruct integer arithmetic)
+L46,number theory|runtime_error|1,rejected,"3 and 5: solution trick as example; weak support (2 helped, 5 not)"
+L47,number theory|runtime_error|2,rejected,"4 and 5: full parsing sequence, near code; weak support (1 helped, 5 not)"
+L48,number theory|wrong_answer|1,approved,
+L49,number theory|wrong_answer|2,approved,
+L50,strings|runtime_error|1,approved,
+L51,strings|runtime_error|2,rejected,3 and 4: end-to-end solution procedure
+L52,strings|wrong_answer|1,approved,borderline: specific but general input tidiness; strong support
+L53,*|runtime_error|1,rejected,4: precise guidance on how to handle the boundary
+L54,*|runtime_error|2,approved,
+L55,*|timeout|1,approved,
+L56,*|wrong_answer|1,rejected,4: explicit guidance on range bounds

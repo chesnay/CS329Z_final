@@ -1,0 +1,1 @@
+i=input;exec(int(i())*"print('YNEOS'[int(i())in[1,2,4,5,8,11]::2]);")

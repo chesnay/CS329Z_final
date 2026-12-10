@@ -1,0 +1,15 @@
+{
+    "job_name": "171_D__25978276__llama-3.2-3b__cond01__run01__iter01",
+    "jobs_dir": "data/example_code/harbor_jobs",
+    "agents": [
+        {
+            "name": "tagent.agents.rewrite_student:RewriteStudent",
+            "model_name": "openrouter/meta-llama/llama-3.2-3b-instruct"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "data/example_code/harbor_tasks/train/171_D__25978276"
+        }
+    ]
+}

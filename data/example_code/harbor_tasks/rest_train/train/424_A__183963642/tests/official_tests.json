@@ -1,0 +1,130 @@
+[
+  {
+    "input": "4\r\nxxXx\r\n",
+    "output": "1\r\nXxXx\r\n"
+  },
+  {
+    "input": "2\r\nXX\r\n",
+    "output": "1\r\nxX\r\n"
+  },
+  {
+    "input": "6\r\nxXXxXx\r\n",
+    "output": "0\r\nxXXxXx\r\n"
+  },
+  {
+    "input": "4\r\nxXXX\r\n",
+    "output": "1\r\nxxXX\r\n"
+  },
+  {
+    "input": "2\r\nXx\r\n",
+    "output": "0\r\nXx\r\n"
+  },
+  {
+    "input": "22\r\nXXxXXxxXxXxXXXXXXXXXxx\r\n",
+    "output": "4\r\nxxxxxxxXxXxXXXXXXXXXxx\r\n"
+  },
+  {
+    "input": "30\r\nXXxXxxXXXXxxXXxxXXxxxxXxxXXXxx\r\n",
+    "output": "0\r\nXXxXxxXXXXxxXXxxXXxxxxXxxXXXxx\r\n"
+  },
+  {
+    "input": "104\r\nxxXxXxxXXXxxXxXxxXXXxxxXxxXXXxxXXXxXxXxXXxxXxxxxxXXXXxXXXXxXXXxxxXxxxxxxxXxxXxXXxxXXXXxXXXxxXXXXXXXXXxXX\r\n",
+    "output": "4\r\nxxxxxxxxxXxxXxXxxXXXxxxXxxXXXxxXXXxXxXxXXxxXxxxxxXXXXxXXXXxXXXxxxXxxxxxxxXxxXxXXxxXXXXxXXXxxXXXXXXXXXxXX\r\n"
+  },
+  {
+    "input": "78\r\nxxxXxxXxXxxXxxxxxXxXXXxXXXXxxxxxXxXXXxxXxXXXxxxxXxxXXXxxxxxxxxXXXXxXxXXxXXXxXX\r\n",
+    "output": "3\r\nXXXXxxXxXxxXxxxxxXxXXXxXXXXxxxxxXxXXXxxXxXXXxxxxXxxXXXxxxxxxxxXXXXxXxXXxXXXxXX\r\n"
+  },
+  {
+    "input": "200\r\nxxXXxxXXxXxxXxxXxXxxXxXxXxXxxxxxXXxXXxxXXXXxXXXxXXxXxXxxxxXxxXXXxxxXxXxxxXxxXXxXxXxxxxxxxXxxXxXxxXxXXXxxXxXXXXxxXxxxXxXXXXXXxXxXXxxxxXxxxXxxxXxXXXxXxXXXXxXXxxxXxXXxxXXxxxXxXxXXxXXXxXxXxxxXXxxxxXXxXXXX\r\n",
+    "output": "4\r\nXXXXXXXXxXxxXxxXxXxxXxXxXxXxxxxxXXxXXxxXXXXxXXXxXXxXxXxxxxXxxXXXxxxXxXxxxXxxXXxXxXxxxxxxxXxxXxXxxXxXXXxxXxXXXXxxXxxxXxXXXXXXxXxXXxxxxXxxxXxxxXxXXXxXxXXXXxXXxxxXxXXxxXXxxxXxXxXXxXXXxXxXxxxXXxxxxXXxXXXX\r\n"
+  },
+  {
+    "input": "198\r\nxXxxXxxXxxXXxXxXxXxxXXXxxXxxxxXXXXxxXxxxxXXXXxXxXXxxxXXXXXXXxXXXxxxxXXxXXxXxXXxxxxXxXXXXXXxXxxXxXxxxXxXXXXxxXXxxXxxxXXxXxXXxXxXXxXXXXxxxxxXxXXxxxXxXXXXxXxXXxxXxXXxXxXXxxxXxXXXXxXxxXxXXXxxxxXxXXXXxXx\r\n",
+    "output": "5\r\nxxxxxxxxxxxxxXxXxXxxXXXxxXxxxxXXXXxxXxxxxXXXXxXxXXxxxXXXXXXXxXXXxxxxXXxXXxXxXXxxxxXxXXXXXXxXxxXxXxxxXxXXXXxxXXxxXxxxXXxXxXXxXxXXxXXXXxxxxxXxXXxxxXxXXXXxXxXXxxXxXXxXxXXxxxXxXXXXxXxxXxXXXxxxxXxXXXXxXx\r\n"
+  },
+  {
+    "input": "200\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+    "output": "100\r\nXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n"
+  },
+  {
+    "input": "198\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+    "output": "99\r\nXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n"
+  },
+  {
+    "input": "200\r\nXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\r\n",
+    "output": "100\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\r\n"
+  },
+  {
+    "input": "198\r\nXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\r\n",
+    "output": "99\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\r\n"
+  },
+  {
+    "input": "2\r\nxx\r\n",
+    "output": "1\r\nXx\r\n"
+  },
+  {
+    "input": "2\r\nXx\r\n",
+    "output": "0\r\nXx\r\n"
+  },
+  {
+    "input": "2\r\nxX\r\n",
+    "output": "0\r\nxX\r\n"
+  },
+  {
+    "input": "4\r\nXXXX\r\n",
+    "output": "2\r\nxxXX\r\n"
+  },
+  {
+    "input": "4\r\nxxxx\r\n",
+    "output": "2\r\nXXxx\r\n"
+  },
+  {
+    "input": "4\r\nxxXX\r\n",
+    "output": "0\r\nxxXX\r\n"
+  },
+  {
+    "input": "4\r\nXXxx\r\n",
+    "output": "0\r\nXXxx\r\n"
+  },
+  {
+    "input": "4\r\nxXxx\r\n",
+    "output": "1\r\nXXxx\r\n"
+  },
+  {
+    "input": "4\r\nXxxx\r\n",
+    "output": "1\r\nXXxx\r\n"
+  },
+  {
+    "input": "4\r\nxxxX\r\n",
+    "output": "1\r\nXxxX\r\n"
+  },
+  {
+    "input": "4\r\nxxXx\r\n",
+    "output": "1\r\nXxXx\r\n"
+  },
+  {
+    "input": "4\r\nXXXx\r\n",
+    "output": "1\r\nxXXx\r\n"
+  },
+  {
+    "input": "4\r\nxXXX\r\n",
+    "output": "1\r\nxxXX\r\n"
+  },
+  {
+    "input": "4\r\nXxXX\r\n",
+    "output": "1\r\nxxXX\r\n"
+  },
+  {
+    "input": "4\r\nXXxX\r\n",
+    "output": "1\r\nxXxX\r\n"
+  },
+  {
+    "input": "4\r\nXxXx\r\n",
+    "output": "0\r\nXxXx\r\n"
+  },
+  {
+    "input": "6\r\nxXXxXX\r\n",
+    "output": "1\r\nxxXxXX\r\n"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "input": "3\r\n2\r\n3\r\n1\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "1\r\n2\r\n3\r\n5\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10\r\n1\r\n8\r\n3\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "7\r\n10\r\n5\r\n6\r\n",
+    "output": "30\r\n"
+  },
+  {
+    "input": "9\r\n9\r\n7\r\n5\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "9\r\n37\r\n85\r\n76\r\n",
+    "output": "296\r\n"
+  },
+  {
+    "input": "76\r\n46\r\n77\r\n11\r\n",
+    "output": "860\r\n"
+  },
+  {
+    "input": "80\r\n42\r\n1\r\n37\r\n",
+    "output": "79\r\n"
+  },
+  {
+    "input": "8\r\n80\r\n55\r\n1\r\n",
+    "output": "61\r\n"
+  },
+  {
+    "input": "10\r\n13\r\n72\r\n17\r\n",
+    "output": "117\r\n"
+  },
+  {
+    "input": "9\r\n24\r\n1\r\n63\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "65\r\n5\r\n8\r\n7\r\n",
+    "output": "320\r\n"
+  },
+  {
+    "input": "56\r\n8\r\n9\r\n3\r\n",
+    "output": "170\r\n"
+  },
+  {
+    "input": "59\r\n8\r\n1\r\n2\r\n",
+    "output": "58\r\n"
+  },
+  {
+    "input": "75\r\n50\r\n50\r\n5\r\n",
+    "output": "415\r\n"
+  },
+  {
+    "input": "75\r\n54\r\n76\r\n66\r\n",
+    "output": "3996\r\n"
+  },
+  {
+    "input": "73\r\n71\r\n69\r\n66\r\n",
+    "output": "4755\r\n"
+  },
+  {
+    "input": "83\r\n58\r\n88\r\n16\r\n",
+    "output": "1354\r\n"
+  },
+  {
+    "input": "74\r\n31\r\n11\r\n79\r\n",
+    "output": "803\r\n"
+  },
+  {
+    "input": "62\r\n27\r\n16\r\n72\r\n",
+    "output": "976\r\n"
+  },
+  {
+    "input": "72\r\n95\r\n27\r\n9\r\n",
+    "output": "657\r\n"
+  },
+  {
+    "input": "1\r\n2\r\n2\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n1\r\n1\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n1\r\n1\r\n99\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "100\r\n100\r\n100\r\n100\r\n",
+    "output": "9900\r\n"
+  },
+  {
+    "input": "2\r\n1\r\n1\r\n3\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "1\r\n3\r\n2\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n5\r\n6\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n2\r\n6\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n30\r\n20\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n15\r\n13\r\n11\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n100\r\n50\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n2\r\n3\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "5\r\n5\r\n5\r\n5\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "1\r\n100\r\n50\r\n5\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n5\r\n7\r\n3\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\n3\r\n4\r\n2\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "3\r\n3\r\n3\r\n3\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "1\r\n99\r\n98\r\n1\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "5\r\n3\r\n3\r\n1\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "2\r\n1\r\n1\r\n1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\n1\r\n7\r\n8\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\n2\r\n2\r\n1\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "2\r\n2\r\n3\r\n1\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "1\r\n5\r\n6\r\n2\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "100\r\n1\r\n1\r\n100\r\n",
+    "output": "99\r\n"
+  },
+  {
+    "input": "2\r\n3\r\n2\r\n1\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "1\r\n99\r\n98\r\n97\r\n",
+    "output": "0\r\n"
+  }
+]

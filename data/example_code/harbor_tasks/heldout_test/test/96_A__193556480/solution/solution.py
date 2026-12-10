@@ -1,0 +1,1 @@
+f=input();print(["NO","YES"][7*"1"in f or 7*"0"in f])

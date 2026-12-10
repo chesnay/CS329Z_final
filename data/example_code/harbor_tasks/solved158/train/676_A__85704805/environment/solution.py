@@ -1,0 +1,5 @@
+n = int(input())
+l = list(map(int,input().split()))
+a = l.index(1)
+b = l.index(n)
+print(max(abs(abs(n-a),abs(n-b),abs(1-a),abs(1-b))))

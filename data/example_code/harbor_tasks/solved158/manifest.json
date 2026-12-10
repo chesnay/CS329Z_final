@@ -1,0 +1,28 @@
+{
+  "solved_problems": 158,
+  "exported_this_run": 157,
+  "already_present": 0,
+  "tasks": 157,
+  "left_out": [
+    {
+      "problem_id": "195/B",
+      "reason": "The instruction contains a hidden expected output."
+    }
+  ],
+  "n_attempts": 5,
+  "temperature": 0.7,
+  "models": [
+    {
+      "slug": "llama-3.2-1b",
+      "model": "openrouter/meta-llama/llama-3.2-1b-instruct"
+    },
+    {
+      "slug": "ministral-3b",
+      "model": "openrouter/mistralai/ministral-3b-2512"
+    },
+    {
+      "slug": "llama-3.2-3b",
+      "model": "openrouter/meta-llama/llama-3.2-3b-instruct"
+    }
+  ]
+}

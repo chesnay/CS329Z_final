@@ -1,0 +1,142 @@
+[
+  {
+    "input": "[]()[]8<\r\n8<[]()8<\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "8<8<()\r\n[]8<[]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "()\r\n[]\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "()\r\n8<\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "8<\r\n[]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "[]8<()()()()8<8<8<[]\r\n()()[][][]8<[]()8<8<\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "()[]()()()\r\n[]()[][]8<\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "()\r\n8<\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "()[][]()()[][]()8<8<\r\n8<[]()()()8<[][]()()\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "()[][]8<\r\n8<()8<()\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "8<()8<8<8<8<()8<\r\n[]()()8<()[][][]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[][]8<8<8<8<\r\n8<[][]()8<()\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "[]\r\n()\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "8<8<8<[]\r\n[][][][]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "[][]8<[][]8<[]()()()\r\n()()[][]8<[]()8<[][]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "[]8<8<[]\r\n[]8<()[]\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "[]\r\n[]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[]8<[]()()()[]\r\n8<[]8<()8<()8<\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "[]()()()8<[]8<[]\r\n[][]8<[]()[][][]\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "8<()8<[]\r\n()[][]()\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "()[]()()8<[]8<[]\r\n()()()8<8<()8<[]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "8<()()()8<8<\r\n[]8<()()[][]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "()[]()()\r\n()()[]()\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[]8<[]8<[]()\r\n8<[]8<8<[]8<\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "8<()()[]()[]\r\n8<8<8<8<[][]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[][]()[]\r\n[]8<8<[]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[]()\r\n()()\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  },
+  {
+    "input": "()()()()8<()()()8<\r\n()[][][]8<()[][][]\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "[]8<\r\n8<()\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "8<8<8<\r\n[]()8<\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "[]\r\n[]\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "()\r\n()\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "8<\r\n8<\r\n",
+    "output": "TIE\r\n"
+  },
+  {
+    "input": "()\r\n[]\r\n",
+    "output": "TEAM 2 WINS\r\n"
+  },
+  {
+    "input": "8<\r\n[]\r\n",
+    "output": "TEAM 1 WINS\r\n"
+  }
+]

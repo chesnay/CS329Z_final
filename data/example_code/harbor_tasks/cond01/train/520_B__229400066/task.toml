@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/520_B__229400066"
+description = "Repair Codeforces 520/B starting from submission 229400066"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "dfs and similar", "graphs", "greedy", "implementation", "math", "shortest paths"]
+
+[metadata]
+difficulty = 1400
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "520/B"
+faulty_submission_id = "229400066"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 306.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

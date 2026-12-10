@@ -1,0 +1,154 @@
+[
+  {
+    "input": "4 of week\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "30 of month\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "17 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "31 of month\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "6 of week\r\n",
+    "output": "53\r\n"
+  },
+  {
+    "input": "1 of week\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "2 of week\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "3 of week\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "5 of week\r\n",
+    "output": "53\r\n"
+  },
+  {
+    "input": "7 of week\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "1 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "2 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "3 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "4 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "5 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "6 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "7 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "8 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "9 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "10 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "11 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "12 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "13 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "14 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "15 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "16 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "18 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "19 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "20 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "21 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "22 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "23 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "24 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "25 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "26 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "27 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "28 of month\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "29 of month\r\n",
+    "output": "12\r\n"
+  }
+]

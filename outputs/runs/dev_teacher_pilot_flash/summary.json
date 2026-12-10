@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "skipped_finished": 122,
+    "finished": 1,
+    "failed": 0,
+    "retries": 0,
+    "seconds": 87.0
+  },
+  "by_condition": {
+    "A1-1": {
+      "episodes": 123,
+      "solved": 104,
+      "rounds": 293,
+      "fallback_rounds": 0,
+      "teacher_attempts": 304,
+      "timeout_rounds": 15,
+      "cost_usd": 2.481,
+      "solved_rate": 0.846,
+      "timeout_rate": 0.051
+    }
+  }
+}

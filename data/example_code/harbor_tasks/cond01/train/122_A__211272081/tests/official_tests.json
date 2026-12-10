@@ -1,0 +1,146 @@
+[
+  {
+    "input": "47\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "16\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "78\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "48\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "100\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "107\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "77\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "477\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "480\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "49\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "56\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "124\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "1000\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "999\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "298\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "274\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "998\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "42\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "788\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "70\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "444\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "777\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "799\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "25\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "882\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "88\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "11\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "7\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "8\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "94\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "477\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "141\r\n",
+    "output": "YES\r\n"
+  }
+]

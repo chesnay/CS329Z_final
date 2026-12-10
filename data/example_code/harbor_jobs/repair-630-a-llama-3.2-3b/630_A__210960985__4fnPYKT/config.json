@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "data/example_code/harbor_trial/train/630_A__210960985"
+    },
+    "trial_name": "630_A__210960985__4fnPYKT",
+    "trials_dir": "data/example_code/harbor_jobs/repair-630-a-llama-3.2-3b",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openrouter/meta-llama/llama-3.2-3b-instruct"
+    },
+    "job_id": "29320e37-b2b8-40af-bbfc-e889fb1f229f"
+}

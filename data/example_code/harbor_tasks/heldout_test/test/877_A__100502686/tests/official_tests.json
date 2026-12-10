@@ -1,0 +1,222 @@
+[
+  {
+    "input": "Alex_and_broken_contest\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "NikitaAndString\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Danil_and_Olya\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Slava____and_the_game\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Olya_and_energy_drinks\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Danil_and_part_time_job\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Ann_and_books\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Olya\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Nikita\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Slava\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Vanya\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "I_dont_know_what_to_write_here\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "danil_and_work\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Ann\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Batman_Nananananananan_Batman\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Olya_Nikita_Ann_Slava_Danil\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "its_me_Mario\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "A\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Wake_up_Neo\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Hardest_problem_ever\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Nikita_Nikita\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "____________________________________________________________________________________________________\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Nikitb\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Unn\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "oLya_adn_smth\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "FloorISLava\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "ann\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "aa\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "AAnnnnn\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "AnnAnn\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Annn\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Dilzhan\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Danilaaa\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "AndAnn\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "OlyaAnnAnn\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "DanilDanilOlya\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "DDanil\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "AnnAnnDanil\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "And_Danil\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "abcddddDanil\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "DanilOlyaOlya\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Nikitaaa\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "aaabbba\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Ann_Ann_Danil\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "Danil_Danil_Nikita\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "AlexaaaaaaBBBBBOlyaDDDDD\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "IloveDaniland\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "AnAnn\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "Danil_Danil_Olya\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "DanilDanilSlava\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "DanilDanil\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "OlyOlya\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "NikitaNikitb\r\n",
+    "output": "YES"
+  },
+  {
+    "input": "ababaca\r\n",
+    "output": "NO"
+  },
+  {
+    "input": "AnnNikitaNikitaNikitaNikita__good_luck\r\n",
+    "output": "NO"
+  }
+]

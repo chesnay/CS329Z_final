@@ -1,0 +1,22 @@
+[
+  {
+    "input": "3\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "4\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "5\r\n",
+    "output": "1\r\n"
+  }
+]

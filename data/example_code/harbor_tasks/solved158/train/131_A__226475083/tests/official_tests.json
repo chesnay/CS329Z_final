@@ -1,0 +1,226 @@
+[
+  {
+    "input": "cAPS\r\n",
+    "output": "Caps"
+  },
+  {
+    "input": "Lock\r\n",
+    "output": "Lock\r\n"
+  },
+  {
+    "input": "cAPSlOCK\r\n",
+    "output": "cAPSlOCK\r\n"
+  },
+  {
+    "input": "CAPs\r\n",
+    "output": "CAPs\r\n"
+  },
+  {
+    "input": "LoCK\r\n",
+    "output": "LoCK\r\n"
+  },
+  {
+    "input": "OOPS\r\n",
+    "output": "oops"
+  },
+  {
+    "input": "oops\r\n",
+    "output": "oops\r\n"
+  },
+  {
+    "input": "a\r\n",
+    "output": "A"
+  },
+  {
+    "input": "A\r\n",
+    "output": "a"
+  },
+  {
+    "input": "aA\r\n",
+    "output": "Aa"
+  },
+  {
+    "input": "Zz\r\n",
+    "output": "Zz\r\n"
+  },
+  {
+    "input": "Az\r\n",
+    "output": "Az\r\n"
+  },
+  {
+    "input": "zA\r\n",
+    "output": "Za"
+  },
+  {
+    "input": "AAA\r\n",
+    "output": "aaa"
+  },
+  {
+    "input": "AAa\r\n",
+    "output": "AAa\r\n"
+  },
+  {
+    "input": "AaR\r\n",
+    "output": "AaR\r\n"
+  },
+  {
+    "input": "Tdr\r\n",
+    "output": "Tdr\r\n"
+  },
+  {
+    "input": "aTF\r\n",
+    "output": "Atf"
+  },
+  {
+    "input": "fYd\r\n",
+    "output": "fYd\r\n"
+  },
+  {
+    "input": "dsA\r\n",
+    "output": "dsA\r\n"
+  },
+  {
+    "input": "fru\r\n",
+    "output": "fru\r\n"
+  },
+  {
+    "input": "hYBKF\r\n",
+    "output": "Hybkf"
+  },
+  {
+    "input": "XweAR\r\n",
+    "output": "XweAR\r\n"
+  },
+  {
+    "input": "mogqx\r\n",
+    "output": "mogqx\r\n"
+  },
+  {
+    "input": "eOhEi\r\n",
+    "output": "eOhEi\r\n"
+  },
+  {
+    "input": "nkdku\r\n",
+    "output": "nkdku\r\n"
+  },
+  {
+    "input": "zcnko\r\n",
+    "output": "zcnko\r\n"
+  },
+  {
+    "input": "lcccd\r\n",
+    "output": "lcccd\r\n"
+  },
+  {
+    "input": "vwmvg\r\n",
+    "output": "vwmvg\r\n"
+  },
+  {
+    "input": "lvchf\r\n",
+    "output": "lvchf\r\n"
+  },
+  {
+    "input": "IUNVZCCHEWENCHQQXQYPUJCRDZLUXCLJHXPHBXEUUGNXOOOPBMOBRIBHHMIRILYJGYYGFMTMFSVURGYHUWDRLQVIBRLPEVAMJQYO\r\n",
+    "output": "iunvzcchewenchqqxqypujcrdzluxcljhxphbxeuugnxooopbmobribhhmirilyjgyygfmtmfsvurgyhuwdrlqvibrlpevamjqyo"
+  },
+  {
+    "input": "OBHSZCAMDXEJWOZLKXQKIVXUUQJKJLMMFNBPXAEFXGVNSKQLJGXHUXHGCOTESIVKSFMVVXFVMTEKACRIWALAGGMCGFEXQKNYMRTG\r\n",
+    "output": "obhszcamdxejwozlkxqkivxuuqjkjlmmfnbpxaefxgvnskqljgxhuxhgcotesivksfmvvxfvmtekacriwalaggmcgfexqknymrtg"
+  },
+  {
+    "input": "IKJYZIKROIYUUCTHSVSKZTETNNOCMAUBLFJCEVANCADASMZRCNLBZPQRXESHEEMOMEPCHROSRTNBIDXYMEPJSIXSZQEBTEKKUHFS\r\n",
+    "output": "ikjyzikroiyuucthsvskztetnnocmaublfjcevancadasmzrcnlbzpqrxesheemomepchrosrtnbidxymepjsixszqebtekkuhfs"
+  },
+  {
+    "input": "cTKDZNWVYRTFPQLDAUUNSPKTDJTUPPFPRXRSINTVFVNNQNKXWUZUDHZBUSOKTABUEDQKUIVRTTVUREEOBJTSDKJKVEGFXVHXEYPE\r\n",
+    "output": "Ctkdznwvyrtfpqldauunspktdjtuppfprxrsintvfvnnqnkxwuzudhzbusoktabuedqkuivrttvureeobjtsdkjkvegfxvhxeype"
+  },
+  {
+    "input": "uCKJZRGZJCPPLEEYJTUNKOQSWGBMTBQEVPYFPIPEKRVYQNTDPANOIXKMPINNFUSZWCURGBDPYTEKBEKCPMVZPMWAOSHJYMGKOMBQ\r\n",
+    "output": "Uckjzrgzjcppleeyjtunkoqswgbmtbqevpyfpipekrvyqntdpanoixkmpinnfuszwcurgbdpytekbekcpmvzpmwaoshjymgkombq"
+  },
+  {
+    "input": "KETAXTSWAAOBKUOKUQREHIOMVMMRSAEWKGXZKRASwTVNSSFSNIWYNPSTMRADOADEEBURRHPOOBIEUIBGYDJCEKPNLEUCANZYJKMR\r\n",
+    "output": "KETAXTSWAAOBKUOKUQREHIOMVMMRSAEWKGXZKRASwTVNSSFSNIWYNPSTMRADOADEEBURRHPOOBIEUIBGYDJCEKPNLEUCANZYJKMR\r\n"
+  },
+  {
+    "input": "ZEKGDMWJPVUWFlNXRLUmWKLMMYSLRQQIBRWDPKWITUIMZYYKOEYGREKHHZRZZUFPVTNIHKGTCCTLOKSZITXXZDMPITHNZUIGDZLE\r\n",
+    "output": "ZEKGDMWJPVUWFlNXRLUmWKLMMYSLRQQIBRWDPKWITUIMZYYKOEYGREKHHZRZZUFPVTNIHKGTCCTLOKSZITXXZDMPITHNZUIGDZLE\r\n"
+  },
+  {
+    "input": "TcMbVPCFvnNkCEUUCIFLgBJeCOKuJhIGwXFrhAZjuAhBraMSchBfWwIuHAEbgJOFzGtxDLDXzDSaPCFujGGxgxdlHUIQYRrMFCgJ\r\n",
+    "output": "TcMbVPCFvnNkCEUUCIFLgBJeCOKuJhIGwXFrhAZjuAhBraMSchBfWwIuHAEbgJOFzGtxDLDXzDSaPCFujGGxgxdlHUIQYRrMFCgJ\r\n"
+  },
+  {
+    "input": "xFGqoLILNvxARKuIntPfeukFtMbvzDezKpPRAKkIoIvwqNXnehRVwkkXYvuRCeoieBaBfTjwsYhDeCLvBwktntyluoxCYVioXGdm\r\n",
+    "output": "xFGqoLILNvxARKuIntPfeukFtMbvzDezKpPRAKkIoIvwqNXnehRVwkkXYvuRCeoieBaBfTjwsYhDeCLvBwktntyluoxCYVioXGdm\r\n"
+  },
+  {
+    "input": "udvqolbxdwbkijwvhlyaelhynmnfgszbhgshlcwdkaibceqomzujndixuzivlsjyjqxzxodzbukxxhwwultvekdfntwpzlhhrIjm\r\n",
+    "output": "udvqolbxdwbkijwvhlyaelhynmnfgszbhgshlcwdkaibceqomzujndixuzivlsjyjqxzxodzbukxxhwwultvekdfntwpzlhhrIjm\r\n"
+  },
+  {
+    "input": "jgpwhetqqoncighgzbbaLwwwxkxivuwtokehrgprfgewzcwxkavwoflcgsgbhoeamzbefzoonwsyzisetoydrpufktzgbaycgaeg\r\n",
+    "output": "jgpwhetqqoncighgzbbaLwwwxkxivuwtokehrgprfgewzcwxkavwoflcgsgbhoeamzbefzoonwsyzisetoydrpufktzgbaycgaeg\r\n"
+  },
+  {
+    "input": "vyujsazdstbnkxeunedfbolicojzjpufgfemhtmdrswvmuhoivjvonacefqenbqudelmdegxqtbwezsbydmanzutvdgkgrjxzlnc\r\n",
+    "output": "vyujsazdstbnkxeunedfbolicojzjpufgfemhtmdrswvmuhoivjvonacefqenbqudelmdegxqtbwezsbydmanzutvdgkgrjxzlnc\r\n"
+  },
+  {
+    "input": "pivqnuqkaofcduvbttztjbuavrqwiqrwkfncmvatoxruelyoecnkpqraiahumiaiqeyjapbqyrsxcdgjbihivtqezvasfmzntdfv\r\n",
+    "output": "pivqnuqkaofcduvbttztjbuavrqwiqrwkfncmvatoxruelyoecnkpqraiahumiaiqeyjapbqyrsxcdgjbihivtqezvasfmzntdfv\r\n"
+  },
+  {
+    "input": "upvtbsxswbohxshdrbjxcungzquhuomgxwlryvshshsfvqbrxvcikbglietlpqkiwbhiqpmdwuqosbtdvyxekkaqiwrbsibpoect\r\n",
+    "output": "upvtbsxswbohxshdrbjxcungzquhuomgxwlryvshshsfvqbrxvcikbglietlpqkiwbhiqpmdwuqosbtdvyxekkaqiwrbsibpoect\r\n"
+  },
+  {
+    "input": "cTKDZNWVYRTFPQLDAUUNSPKTDJTUPPFPRXRSINTVFVNNQNKXWUZUDHZBUSOKTABUEDQKUIVRTTVUREEOBJTSDKJKVEGFXVHXEYPE\r\n",
+    "output": "Ctkdznwvyrtfpqldauunspktdjtuppfprxrsintvfvnnqnkxwuzudhzbusoktabuedqkuivrttvureeobjtsdkjkvegfxvhxeype"
+  },
+  {
+    "input": "JEGDOFJOFGJHFROGHOFGMHOFGHORGFHMOu\r\n",
+    "output": "JEGDOFJOFGJHFROGHOFGMHOFGHORGFHMOu\r\n"
+  },
+  {
+    "input": "aBACABa\r\n",
+    "output": "aBACABa\r\n"
+  },
+  {
+    "input": "AAAAAAAAAAAAAAAAAAAAAAAAaa\r\n",
+    "output": "AAAAAAAAAAAAAAAAAAAAAAAAaa\r\n"
+  },
+  {
+    "input": "aaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r\n",
+    "output": "aaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r\n"
+  },
+  {
+    "input": "dDDDDDDDDDDDDD\r\n",
+    "output": "Dddddddddddddd"
+  },
+  {
+    "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n",
+    "output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\r\n"
+  },
+  {
+    "input": "z\r\n",
+    "output": "Z"
+  },
+  {
+    "input": "AZ\r\n",
+    "output": "az"
+  },
+  {
+    "input": "Z\r\n",
+    "output": "z"
+  },
+  {
+    "input": "aAAAA\r\n",
+    "output": "Aaaaa"
+  },
+  {
+    "input": "F\r\n",
+    "output": "f"
+  }
+]

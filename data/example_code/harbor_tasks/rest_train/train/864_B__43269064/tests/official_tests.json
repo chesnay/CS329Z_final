@@ -1,0 +1,290 @@
+[
+  {
+    "input": "11\r\naaaaBaabAbA\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "12\r\nzACaAbbaazzC\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "3\r\nABC\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "1\r\na\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\naz\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "200\r\nXbTJZqcbpYuZQEoUrbxlPXAPCtVLrRExpQzxzqzcqsqzsiisswqitswzCtJQxOavicSdBIodideVRKHPojCNHmbnrLgwJlwOpyrJJIhrUePszxSjJGeUgTtOfewPQnPVWhZAtogRPrJLwyShNQaeNsvrJwjuuBOMPCeSckBMISQzGngfOmeyfDObncyeNsihYVtQbSEh\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "2\r\nAZ\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "28\r\nAabcBabcCBNMaaaaabbbbbcccccc\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "200\r\nrsgraosldglhdoorwhkrsehjpuxrjuwgeanjgezhekprzarelduuaxdnspzjuooguuwnzkowkuhzduakdrzpnslauejhrrkalwpurpuuswdgeadlhjwzjgegwpknepazwwleulppwrlgrgedlwdzuodzropsrrkxusjnuzshdkjrxxpgzanzdrpnggdwxarpwohxdepJ\r\n",
+    "output": "17\r\n"
+  },
+  {
+    "input": "1\r\nk\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "1\r\nH\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "2\r\nzG\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\ngg\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "2\r\nai\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "20\r\npEjVrKWLIFCZjIHgggVU\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "20\r\niFSiiigiYFSKmDnMGcgM\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "20\r\nedxedxxxCQiIVmYEUtLi\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "20\r\nprnchweyabjvzkoqiltm\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "35\r\nQLDZNKFXKVSVLUVHRTDPQYMSTDXBELXBOTS\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "35\r\nbvZWiitgxodztelnYUyljYGnCoWluXTvBLp\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "35\r\nBTexnaeplecllxwlanarpcollawHLVMHIIF\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "35\r\nhhwxqysolegsthsvfcqiryenbujbrrScobu\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "26\r\npbgfqosklxjuzmdheyvawrictn\r\n",
+    "output": "26\r\n"
+  },
+  {
+    "input": "100\r\nchMRWwymTDuZDZuSTvUmmuxvSscnTasyjlwwodhzcoifeahnbmcifyeobbydwparebduoLDCgHlOsPtVRbYGGQXfnkdvrWKIwCRl\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "100\r\nhXYLXKUMBrGkjqQJTGbGWAfmztqqapdbjbhcualhypgnaieKXmhzGMnqXVlcPesskfaEVgvWQTTShRRnEtFahWDyuBzySMpugxCM\r\n",
+    "output": "19\r\n"
+  },
+  {
+    "input": "100\r\nucOgELrgjMrFOgtHzqgvUgtHngKJxdMFKBjfcCppciqmGZXXoiSZibgpadshyljqrwxbomzeutvnhTLGVckZUmyiFPLlwuLBFito\r\n",
+    "output": "23\r\n"
+  },
+  {
+    "input": "200\r\nWTCKAKLVGXSYFVMVJDUYERXNMVNTGWXUGRFCGMYXJQGLODYZTUIDENHYEGFKXFIEUILAMESAXAWZXVCZPJPEYUXBITHMTZOTMKWITGRSFHODKVJHPAHVVWTCTHIVAWAREQXWMPUWQSTPPJFHKGKELBTPUYDAVIUMGASPUEDIODRYXIWCORHOSLIBLOZUNJPHHMXEXOAY\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "200\r\neLCCuYMPPwQoNlCpPOtKWJaQJmWfHeZCKiMSpILHSKjFOYGpRMzMCfMXdDuQdBGNsCNrHIVJzEFfBZcNMwNcFjOFVJvEtUQmLbFNKVHgNDyFkFVQhUTUQDgXhMjJZgFSSiHhMKuTgZQYJqAqKBpHoHddddddddddddddddXSSYNKNnRrKuOjAVKZlRLzCjExPdHaDHBT\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "200\r\nitSYxgOLlwOoAkkkkkzzzzzzzzkzkzkzkkkkkzkzzkzUDJSKybRPBvaIDsNuWImPJvrHkKiMeYukWmtHtgZSyQsgYanZvXNbKXBlFLSUcqRnGWSriAvKxsTkDJfROqaKdzXhvJsPEDATueCraWOGEvRDWjPwXuiNpWsEnCuhDcKWOQxjBkdBqmFatWFkgKsbZuLtRGtY\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "200\r\noggqoqqogoqoggggoggqgooqggogogooogqqgggoqgggqoqogogggogggqgooqgqggqqqoqgqgoooqgqogqoggoqqgqoqgoooqoogooqoogqoqoqqgoqgoqgggogqqqoqoggoqoqqoqggqoggooqqqoqggoggqqqqqqqqqgogqgggggooogogqgggqogqgoqoqogoooq\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "200\r\nCtclUtUnmqFniaLqGRmMoUMeLyFfAgWxIZxdrBarcRQprSOGcdUYsmDbooSuOvBLgrYlgaIjJtFgcxJKHGkCXpYfVKmUbouuIqGstFrrwJzYQqjjqqppqqqqqpqqqjpjjpjqjXRYkfPhGAatOigFuItkKxkjCBLdiNMVGjmdWNMgOOvmaJEdGsWNoaERrINNKqKeQajv\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "200\r\nmeZNrhqtSTSmktGQnnNOTcnyAMTKSixxKQKiagrMqRYBqgbRlsbJhvtNeHVUuMCyZLCnsIixRYrYEAkfQOxSVqXkrPqeCZQksInzRsRKBgvIqlGVPxPQnypknSXjgMjsjElcqGsaJRbegJVAKtWcHoOnzHqzhoKReqBBsOhZYLaYJhmqOMQsizdCsQfjUDHcTtHoeYwu\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "200\r\neTtezDHXMMBtFUaohwuYdRVloYwZLiaboJTMWLImSCrDTDFpAYJsQBzdwkEvcoYfWmKZfqZwfGHigaEpwAVoVPDSkDJsRzjjdyAcqfVIUcwiJuHyTisFCCNHIFyfDWOyMMRtTWmQFCRNtmwMTzQSZdOFfojwvAtxTrSgaDLzzBwDkxPoCYuSxpwRbnhfsERywPyUlJBC\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "200\r\nvFAYTHJLZaivWzSYmiuDBDUFACDSVbkImnVaXBpCgrbgmTfXKJfoglIkZxWPSeVSFPnHZDNUAqLyhjLXSuAqGLskBlDxjxGPJyGdwzlPfIekwsblIrkxzfhJeNoHywdfAGlJzqXOfQaKceSqViVFTRJEGfACnsFeSFpOYisIHJciqTMNAmgeXeublTvfWoPnddtvKIyF\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "200\r\ngnDdkqJjYvduVYDSsswZDvoCouyaYZTfhmpSakERWLhufZtthWsfbQdTGwhKYjEcrqWBOyxBbiFhdLlIjChLOPiOpYmcrJgDtXsJfmHtLrabyGKOfHQRukEtTzwoqBHfmyVXPebfcpGQacLkGWFwerszjdHpTBXGssYXmGHlcCBgBXyGJqxbVhvDffLyCrZnxonABEXV\r\n",
+    "output": "7\r\n"
+  },
+  {
+    "input": "200\r\nBmggKNRZBXPtJqlJaXLdKKQLDJvXpDuQGupiRQfDwCJCJvAlDDGpPZNOvXkrdKOFOEFBVfrsZjWyHPoKGzXmTAyPJGEmxCyCXpeAdTwbrMtWLmlmGNqxvuxmqpmtpuhrmxxtrquSLFYVlnSYgRJDYHWgHBbziBLZRwCIJNvbtsEdLLxmTbnjkoqSPAuzEeTYLlmejOUH\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "200\r\nMkuxcDWdcnqsrlTsejehQKrTwoOBRCUAywqSnZkDLRmVBDVoOqdZHbrInQQyeRFAjiYYmHGrBbWgWstCPfLPRdNVDXBdqFJsGQfSXbufsiogybEhKDlWfPazIuhpONwGzZWaQNwVnmhTqWdewaklgjwaumXYDGwjSeEcYXjkVtLiYSWULEnTFukIlWQGWsXwWRMJGTcI\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "200\r\nOgMBgYeuMJdjPtLybvwmGDrQEOhliaabEtwulzNEjsfnaznXUMoBbbxkLEwSQzcLrlJdjJCLGVNBxorghPxTYCoqniySJMcilpsqpBAbqdzqRUDVaYOgqGhGrxlIJkyYgkOdTUgRZwpgIkeZFXojLXpDilzirHVVadiHaMrxhzodzpdvhvrzdzxbhmhdpxqqpoDegfFQ\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "200\r\nOLaJOtwultZLiZPSYAVGIbYvbIuZkqFZXwfsqpsavCDmBMStAuUFLBVknWDXNzmiuUYIsUMGxtoadWlPYPqvqSvpYdOiJRxFzGGnnmstniltvitnrmyrblnqyruylummmlsqtqitlbulvtuitiqimuintbimqyurviuntqnnvslynlNYMpYVKYwKVTbIUVdlNGrcFZON\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "200\r\nzdqzfjWCocqbUbVYaLrBFEwoQiMdlVssRjIctSenAIqPgPJhjPyvvgRFlplFXKTctqFUPlVyMxEfZDfFbUjOMCYFkrFeoZegnSzuKrbWQqcJWfeFauSqYeSCdiPiWroksbkdskrasekytdvnygetyabnteaybdZAoBntIxZJTTsTblLAosqwHQEXTSqjEQqzNGRgdaVG\r\n",
+    "output": "13\r\n"
+  },
+  {
+    "input": "200\r\nGqxrcpJdPhHQUhCwJAOhrKsIttEjqYjygzoyvslFXvybQiWHjViWlOrHvMlDzWaiurjYKsmlrwqAhjZPHZaFMWFlgFJYntZLgPzuksawCmWOHFyANczsdkkusKLQOOHiJsJDvzsVRaUNWLKMRTbmoLwFOJxakhxsenjkzzucpothHNpNtMMfLdmiFyblVUmeIBdpFYIQ\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "200\r\nGAcmlaqfjSAQLvXlkhxujXgSbxdFAwnoxDuldDvYmpUhTWJdcEQSdARLrozJzIgFVCkzPUztWIpaGfiKeqzoXinEjVuoKqyBHmtFjBWcRdBmyjviNlGAIkpikjAimmBgayfphrstfbjexjbttzfzfzaysxfyrjazfhtpghnbbeffjhxrjxpttesgzrnrfbgzzsRsCgmz\r\n",
+    "output": "15\r\n"
+  },
+  {
+    "input": "200\r\neybfkeyfccebifebaukyeraeuxaeprnibicxknepxurnlrbuyuykexbiycpnbbafxnpbrkctpkteetrfptiyaceoylnclytirfkcxboeyufplnbtbikireyulxfaknppuicnabixrnpoicexcaelttlllttfboniebinulkoxuilpnnkrpectutnctoykpPJsflVwmDo\r\n",
+    "output": "16\r\n"
+  },
+  {
+    "input": "200\r\nfEyHTWhrGQezPcvGDrqJEnPVQRxiaGPbWoPVYGMlGIWuAAWdFzIiRTEjsyivewudtzuiuhulqywpzmdopjykvtkjzlyhhzspmovwHtiMtZYkYBozzkGfGmrizjuQYVaewYqglzMAkQSZERgWPYVxfoGLzNbWAJZutTuGxeBzRIdKAKVPbqlTJVqiKnpFbTWawutdSjux\r\n",
+    "output": "18\r\n"
+  },
+  {
+    "input": "200\r\nutxfRatSRtHcDvHfsBBCwsUFcAmrFxHfbMjWhAjfdoQkNfQWfgQEeBVZJavMlpmptFHJGxBFaHfxLAGcZJsUukXLBMfwWlqnnQxKtgnQDqtiJBnoAnxxFBlPJJnuWkdOzYGBRMwSSrjDAVZqYhtopxDVrBAJsIODCUadfEDDzeyroijgwqhaucmnstclNRVxoTYzMSlK\r\n",
+    "output": "19\r\n"
+  },
+  {
+    "input": "200\r\nYRvIopNqSTYDhViTqCLMwEbTTIdHkoeuBmAJWhgtOgVxlcHSsavDNzMfpwTghkBvYEtCYQxicLUxdgAcaCzOOgbQYsfnaTXFlFxbeEiGwdNvxwHzkTdKtWlqzalwniDDBDipkxfflpaqkfkgfezbkxdvzemlfohwtgytzzywmwhvzUgPlPdeAVqTPAUZbogQheRXetvT\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "200\r\nPUVgmHVAXlBaxUIthvGXCVOuIcukqODzMYigUBAZNJcJoayfRXVFfLgKmHdtevsEjoexdSwqvtAeoiyqjnBKoyKduwPCBNEDdkTpjlOOdOlJIEWovEGoDzwhtITNpVamnXVSxPmZTbuhnEbtebgqYEXFbyagmztkxmcgshnxqrowthegiepvLLUIbBalXAJAbGplWMbt\r\n",
+    "output": "21\r\n"
+  },
+  {
+    "input": "200\r\nPQNfMSHpPaOhjCpYPkOgzCpgOhgsmyaTHrlxgogmhdficyeszcbujjrxeihgrzszsjehsupezxlpcpsemesxcwwwllhisjpnepdoefpdzfptdrmETROYtOUjiUsPwrNkUfmeTFgSIJMjTuCFBgfkTQEYJijBaPnaVltQJhKufDKrdMAFnBflaekZErAuKkGhGMLLOEzZ\r\n",
+    "output": "22\r\n"
+  },
+  {
+    "input": "200\r\nBmrFQLXLcKnPBEdQVHVplsEIsrxSlfEbbYXjMrouIwHSyfqjxoerueuanalzliouwllrhzfytmgtfoxeuhjfaaabwjdlimcluabajcoxwgqjotcjdftwqbxhwjnbwoeillzbftzynhfyyqiuszjreujwyhdrdhyyxsglgdjbtghlqutjstmsaowcqchzbdzoeqIqbQUY\r\n",
+    "output": "23\r\n"
+  },
+  {
+    "input": "200\r\nZlJwrzzglgkjqtmoseaapqtqxbrorjptpejjmchztutkglqjxxqgnuxeadxksnclizglywqmtxdhrbbmooxijiymikyIOlSBShUOGUghPJtSxmToNUHDdQIMoFzPOVYAtLRtXyuOErmpYQFAeKMJKlqZCEVEuhSCCtBnQnOncTqYpaLbhutwhplyJGxtuXQiEfuvOzWr\r\n",
+    "output": "24\r\n"
+  },
+  {
+    "input": "200\r\nNcYVomemswLCUqVRSDKHCknlBmqeSWhVyRzQrnZaOANnTGqsRFMjpczllcEVebqpxdavzppvztxsnfmtcharzqlginndyjkawzurqkxJLXiXKNZTIIxhSQghDpjwzatEqnLMTLxwoEKpHytvWkKFDUcZjLShCiVdocxRvvJtbXHCDGpJvMwRKWLhcTFtswdLUHkbhfau\r\n",
+    "output": "25\r\n"
+  },
+  {
+    "input": "200\r\nDxNZuvkTkQEqdWIkLzcKAwfqvZQiptnTazydSCTIfGjDhLMrlPZiKEsqIdDhgKPAlEvXyzNwWtYorotgkcwydpabjqnzubaksdchucxtkmjzfretdmvlxgklyvicrtftvztsbiUaQorfNIYUOdwQDRsKpxLUiLknbLbinilpPXPTTwLAnXVpMHBaAcKWgDBeOFabPtXU\r\n",
+    "output": "26\r\n"
+  },
+  {
+    "input": "4\r\nabbc\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "3\r\naaa\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\naba\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3\r\nabb\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3\r\nbba\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3\r\nAaa\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nAba\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3\r\naBa\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\naAa\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\naAb\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\naaA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\naaB\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nabA\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "3\r\nbbA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nAaA\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nBaB\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "3\r\nAAB\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "3\r\nZZZ\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "5\r\naBacd\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "5\r\naAabc\r\n",
+    "output": "3\r\n"
+  }
+]

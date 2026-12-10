@@ -1,0 +1,146 @@
+[
+  {
+    "input": "3\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "5\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "7\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "11\r\n",
+    "output": "4\r\n"
+  },
+  {
+    "input": "17\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "19\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "1583\r\n",
+    "output": "672\r\n"
+  },
+  {
+    "input": "997\r\n",
+    "output": "328\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "1987\r\n",
+    "output": "660\r\n"
+  },
+  {
+    "input": "1993\r\n",
+    "output": "656\r\n"
+  },
+  {
+    "input": "1997\r\n",
+    "output": "996\r\n"
+  },
+  {
+    "input": "1999\r\n",
+    "output": "648\r\n"
+  },
+  {
+    "input": "1297\r\n",
+    "output": "432\r\n"
+  },
+  {
+    "input": "163\r\n",
+    "output": "54\r\n"
+  },
+  {
+    "input": "1259\r\n",
+    "output": "576\r\n"
+  },
+  {
+    "input": "821\r\n",
+    "output": "320\r\n"
+  },
+  {
+    "input": "29\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "43\r\n",
+    "output": "12\r\n"
+  },
+  {
+    "input": "1949\r\n",
+    "output": "972\r\n"
+  },
+  {
+    "input": "1879\r\n",
+    "output": "624\r\n"
+  },
+  {
+    "input": "1759\r\n",
+    "output": "584\r\n"
+  },
+  {
+    "input": "1597\r\n",
+    "output": "432\r\n"
+  },
+  {
+    "input": "1619\r\n",
+    "output": "808\r\n"
+  },
+  {
+    "input": "1277\r\n",
+    "output": "560\r\n"
+  },
+  {
+    "input": "1097\r\n",
+    "output": "544\r\n"
+  },
+  {
+    "input": "953\r\n",
+    "output": "384\r\n"
+  },
+  {
+    "input": "751\r\n",
+    "output": "200\r\n"
+  },
+  {
+    "input": "607\r\n",
+    "output": "200\r\n"
+  },
+  {
+    "input": "509\r\n",
+    "output": "252\r\n"
+  },
+  {
+    "input": "431\r\n",
+    "output": "168\r\n"
+  },
+  {
+    "input": "317\r\n",
+    "output": "156\r\n"
+  },
+  {
+    "input": "211\r\n",
+    "output": "48\r\n"
+  },
+  {
+    "input": "127\r\n",
+    "output": "36\r\n"
+  },
+  {
+    "input": "101\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "31\r\n",
+    "output": "8\r\n"
+  }
+]

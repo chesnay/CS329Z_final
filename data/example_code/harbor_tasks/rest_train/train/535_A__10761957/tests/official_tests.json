@@ -1,0 +1,402 @@
+[
+  {
+    "input": "6\r\n",
+    "output": "six\r\n"
+  },
+  {
+    "input": "99\r\n",
+    "output": "ninety-nine\r\n"
+  },
+  {
+    "input": "20\r\n",
+    "output": "twenty\r\n"
+  },
+  {
+    "input": "10\r\n",
+    "output": "ten\r\n"
+  },
+  {
+    "input": "15\r\n",
+    "output": "fifteen\r\n"
+  },
+  {
+    "input": "27\r\n",
+    "output": "twenty-seven\r\n"
+  },
+  {
+    "input": "40\r\n",
+    "output": "forty\r\n"
+  },
+  {
+    "input": "63\r\n",
+    "output": "sixty-three\r\n"
+  },
+  {
+    "input": "0\r\n",
+    "output": "zero\r\n"
+  },
+  {
+    "input": "1\r\n",
+    "output": "one\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "two\r\n"
+  },
+  {
+    "input": "8\r\n",
+    "output": "eight\r\n"
+  },
+  {
+    "input": "9\r\n",
+    "output": "nine\r\n"
+  },
+  {
+    "input": "11\r\n",
+    "output": "eleven\r\n"
+  },
+  {
+    "input": "12\r\n",
+    "output": "twelve\r\n"
+  },
+  {
+    "input": "13\r\n",
+    "output": "thirteen\r\n"
+  },
+  {
+    "input": "14\r\n",
+    "output": "fourteen\r\n"
+  },
+  {
+    "input": "16\r\n",
+    "output": "sixteen\r\n"
+  },
+  {
+    "input": "17\r\n",
+    "output": "seventeen\r\n"
+  },
+  {
+    "input": "18\r\n",
+    "output": "eighteen\r\n"
+  },
+  {
+    "input": "19\r\n",
+    "output": "nineteen\r\n"
+  },
+  {
+    "input": "21\r\n",
+    "output": "twenty-one\r\n"
+  },
+  {
+    "input": "29\r\n",
+    "output": "twenty-nine\r\n"
+  },
+  {
+    "input": "30\r\n",
+    "output": "thirty\r\n"
+  },
+  {
+    "input": "32\r\n",
+    "output": "thirty-two\r\n"
+  },
+  {
+    "input": "38\r\n",
+    "output": "thirty-eight\r\n"
+  },
+  {
+    "input": "43\r\n",
+    "output": "forty-three\r\n"
+  },
+  {
+    "input": "47\r\n",
+    "output": "forty-seven\r\n"
+  },
+  {
+    "input": "50\r\n",
+    "output": "fifty\r\n"
+  },
+  {
+    "input": "54\r\n",
+    "output": "fifty-four\r\n"
+  },
+  {
+    "input": "56\r\n",
+    "output": "fifty-six\r\n"
+  },
+  {
+    "input": "60\r\n",
+    "output": "sixty\r\n"
+  },
+  {
+    "input": "66\r\n",
+    "output": "sixty-six\r\n"
+  },
+  {
+    "input": "70\r\n",
+    "output": "seventy\r\n"
+  },
+  {
+    "input": "76\r\n",
+    "output": "seventy-six\r\n"
+  },
+  {
+    "input": "80\r\n",
+    "output": "eighty\r\n"
+  },
+  {
+    "input": "82\r\n",
+    "output": "eighty-two\r\n"
+  },
+  {
+    "input": "90\r\n",
+    "output": "ninety\r\n"
+  },
+  {
+    "input": "91\r\n",
+    "output": "ninety-one\r\n"
+  },
+  {
+    "input": "95\r\n",
+    "output": "ninety-five\r\n"
+  },
+  {
+    "input": "71\r\n",
+    "output": "seventy-one\r\n"
+  },
+  {
+    "input": "46\r\n",
+    "output": "forty-six\r\n"
+  },
+  {
+    "input": "84\r\n",
+    "output": "eighty-four\r\n"
+  },
+  {
+    "input": "22\r\n",
+    "output": "twenty-two\r\n"
+  },
+  {
+    "input": "23\r\n",
+    "output": "twenty-three\r\n"
+  },
+  {
+    "input": "24\r\n",
+    "output": "twenty-four\r\n"
+  },
+  {
+    "input": "25\r\n",
+    "output": "twenty-five\r\n"
+  },
+  {
+    "input": "26\r\n",
+    "output": "twenty-six\r\n"
+  },
+  {
+    "input": "28\r\n",
+    "output": "twenty-eight\r\n"
+  },
+  {
+    "input": "31\r\n",
+    "output": "thirty-one\r\n"
+  },
+  {
+    "input": "33\r\n",
+    "output": "thirty-three\r\n"
+  },
+  {
+    "input": "34\r\n",
+    "output": "thirty-four\r\n"
+  },
+  {
+    "input": "35\r\n",
+    "output": "thirty-five\r\n"
+  },
+  {
+    "input": "36\r\n",
+    "output": "thirty-six\r\n"
+  },
+  {
+    "input": "37\r\n",
+    "output": "thirty-seven\r\n"
+  },
+  {
+    "input": "39\r\n",
+    "output": "thirty-nine\r\n"
+  },
+  {
+    "input": "65\r\n",
+    "output": "sixty-five\r\n"
+  },
+  {
+    "input": "68\r\n",
+    "output": "sixty-eight\r\n"
+  },
+  {
+    "input": "41\r\n",
+    "output": "forty-one\r\n"
+  },
+  {
+    "input": "42\r\n",
+    "output": "forty-two\r\n"
+  },
+  {
+    "input": "44\r\n",
+    "output": "forty-four\r\n"
+  },
+  {
+    "input": "45\r\n",
+    "output": "forty-five\r\n"
+  },
+  {
+    "input": "48\r\n",
+    "output": "forty-eight\r\n"
+  },
+  {
+    "input": "49\r\n",
+    "output": "forty-nine\r\n"
+  },
+  {
+    "input": "51\r\n",
+    "output": "fifty-one\r\n"
+  },
+  {
+    "input": "52\r\n",
+    "output": "fifty-two\r\n"
+  },
+  {
+    "input": "53\r\n",
+    "output": "fifty-three\r\n"
+  },
+  {
+    "input": "55\r\n",
+    "output": "fifty-five\r\n"
+  },
+  {
+    "input": "57\r\n",
+    "output": "fifty-seven\r\n"
+  },
+  {
+    "input": "58\r\n",
+    "output": "fifty-eight\r\n"
+  },
+  {
+    "input": "59\r\n",
+    "output": "fifty-nine\r\n"
+  },
+  {
+    "input": "61\r\n",
+    "output": "sixty-one\r\n"
+  },
+  {
+    "input": "62\r\n",
+    "output": "sixty-two\r\n"
+  },
+  {
+    "input": "64\r\n",
+    "output": "sixty-four\r\n"
+  },
+  {
+    "input": "67\r\n",
+    "output": "sixty-seven\r\n"
+  },
+  {
+    "input": "69\r\n",
+    "output": "sixty-nine\r\n"
+  },
+  {
+    "input": "72\r\n",
+    "output": "seventy-two\r\n"
+  },
+  {
+    "input": "73\r\n",
+    "output": "seventy-three\r\n"
+  },
+  {
+    "input": "74\r\n",
+    "output": "seventy-four\r\n"
+  },
+  {
+    "input": "75\r\n",
+    "output": "seventy-five\r\n"
+  },
+  {
+    "input": "77\r\n",
+    "output": "seventy-seven\r\n"
+  },
+  {
+    "input": "78\r\n",
+    "output": "seventy-eight\r\n"
+  },
+  {
+    "input": "79\r\n",
+    "output": "seventy-nine\r\n"
+  },
+  {
+    "input": "81\r\n",
+    "output": "eighty-one\r\n"
+  },
+  {
+    "input": "83\r\n",
+    "output": "eighty-three\r\n"
+  },
+  {
+    "input": "85\r\n",
+    "output": "eighty-five\r\n"
+  },
+  {
+    "input": "86\r\n",
+    "output": "eighty-six\r\n"
+  },
+  {
+    "input": "87\r\n",
+    "output": "eighty-seven\r\n"
+  },
+  {
+    "input": "88\r\n",
+    "output": "eighty-eight\r\n"
+  },
+  {
+    "input": "89\r\n",
+    "output": "eighty-nine\r\n"
+  },
+  {
+    "input": "92\r\n",
+    "output": "ninety-two\r\n"
+  },
+  {
+    "input": "93\r\n",
+    "output": "ninety-three\r\n"
+  },
+  {
+    "input": "94\r\n",
+    "output": "ninety-four\r\n"
+  },
+  {
+    "input": "96\r\n",
+    "output": "ninety-six\r\n"
+  },
+  {
+    "input": "7\r\n",
+    "output": "seven\r\n"
+  },
+  {
+    "input": "97\r\n",
+    "output": "ninety-seven\r\n"
+  },
+  {
+    "input": "98\r\n",
+    "output": "ninety-eight\r\n"
+  },
+  {
+    "input": "3\r\n",
+    "output": "three\r\n"
+  },
+  {
+    "input": "4\r\n",
+    "output": "four\r\n"
+  },
+  {
+    "input": "5\r\n",
+    "output": "five\r\n"
+  }
+]

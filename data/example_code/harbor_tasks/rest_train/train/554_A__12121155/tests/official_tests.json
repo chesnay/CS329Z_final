@@ -1,0 +1,134 @@
+[
+  {
+    "input": "a\r\n",
+    "output": "51\r\n"
+  },
+  {
+    "input": "hi\r\n",
+    "output": "76\r\n"
+  },
+  {
+    "input": "y\r\n",
+    "output": "51\r\n"
+  },
+  {
+    "input": "kgan\r\n",
+    "output": "126\r\n"
+  },
+  {
+    "input": "zoabkyuvus\r\n",
+    "output": "276\r\n"
+  },
+  {
+    "input": "spyemhyznjieyhhbk\r\n",
+    "output": "451\r\n"
+  },
+  {
+    "input": "xulsyfkuizjauadjjopu\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "e\r\n",
+    "output": "51\r\n"
+  },
+  {
+    "input": "zv\r\n",
+    "output": "76\r\n"
+  },
+  {
+    "input": "jgv\r\n",
+    "output": "101\r\n"
+  },
+  {
+    "input": "zsfo\r\n",
+    "output": "126\r\n"
+  },
+  {
+    "input": "jselr\r\n",
+    "output": "151\r\n"
+  },
+  {
+    "input": "dwemig\r\n",
+    "output": "176\r\n"
+  },
+  {
+    "input": "mddoxsf\r\n",
+    "output": "201\r\n"
+  },
+  {
+    "input": "jgirkrmi\r\n",
+    "output": "226\r\n"
+  },
+  {
+    "input": "spkxurcum\r\n",
+    "output": "251\r\n"
+  },
+  {
+    "input": "fykkiubdkt\r\n",
+    "output": "276\r\n"
+  },
+  {
+    "input": "fznbcxsxygs\r\n",
+    "output": "301\r\n"
+  },
+  {
+    "input": "qcrvrdqcbtou\r\n",
+    "output": "326\r\n"
+  },
+  {
+    "input": "qktrbjzrqgmlr\r\n",
+    "output": "351\r\n"
+  },
+  {
+    "input": "foamodbvptlxxg\r\n",
+    "output": "376\r\n"
+  },
+  {
+    "input": "ydzpjhsidipricw\r\n",
+    "output": "401\r\n"
+  },
+  {
+    "input": "lpfpndmjfvqejdgf\r\n",
+    "output": "426\r\n"
+  },
+  {
+    "input": "ofkvparuvjtggnmab\r\n",
+    "output": "451\r\n"
+  },
+  {
+    "input": "xxncfutrtxcwdzwbgs\r\n",
+    "output": "476\r\n"
+  },
+  {
+    "input": "zovhffccflkgqncsdte\r\n",
+    "output": "501\r\n"
+  },
+  {
+    "input": "cskgsxywlvfeicoueglr\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "gggggggggggggggggggg\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "qdqdddqddqqddqddqdqd\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "takttttaakaaktakttkt\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "coccoooogogcgocccmcg\r\n",
+    "output": "526\r\n"
+  },
+  {
+    "input": "kskkskkkssksssk\r\n",
+    "output": "401\r\n"
+  },
+  {
+    "input": "lllllllllllllll\r\n",
+    "output": "401\r\n"
+  }
+]

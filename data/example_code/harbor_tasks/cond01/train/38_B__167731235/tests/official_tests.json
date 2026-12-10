@@ -1,0 +1,162 @@
+[
+  {
+    "input": "a1\r\nb2\r\n",
+    "output": "44\r\n"
+  },
+  {
+    "input": "a8\r\nd4\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "a8\r\nf1\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "f8\r\nh3\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "g8\r\nb7\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "h1\r\ng5\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "c6\r\nb5\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "c1\r\nd2\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "g3\r\nh4\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "e3\r\ng5\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "f8\r\na3\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "a2\r\nh8\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "a3\r\nc5\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "g1\r\ne6\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "e1\r\na7\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "b5\r\nc1\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "b2\r\ne1\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "h8\r\ng2\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "a3\r\nd6\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "g6\r\nb7\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "c8\r\ne6\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "e6\r\nf2\r\n",
+    "output": "35\r\n"
+  },
+  {
+    "input": "b6\r\nd8\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "a4\r\nd1\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "b5\r\nh8\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "h6\r\na1\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "c3\r\na8\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "g5\r\nd2\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "b6\r\ng7\r\n",
+    "output": "39\r\n"
+  },
+  {
+    "input": "h6\r\na8\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "a8\r\nb7\r\n",
+    "output": "44\r\n"
+  },
+  {
+    "input": "c8\r\nb2\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "e4\r\nc1\r\n",
+    "output": "37\r\n"
+  },
+  {
+    "input": "f1\r\nc3\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "a3\r\nc8\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "e8\r\nb6\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "a1\r\nb7\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "g2\r\nb7\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "e1\r\nd6\r\n",
+    "output": "38\r\n"
+  },
+  {
+    "input": "e5\r\nh6\r\n",
+    "output": "39\r\n"
+  }
+]

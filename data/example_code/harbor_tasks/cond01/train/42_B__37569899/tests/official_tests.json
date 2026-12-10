@@ -1,0 +1,286 @@
+[
+  {
+    "input": "a6 b4 c8 a8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a6 c4 b6 b8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a2 b1 a3 a1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a5 c5 c2 a1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a5 c5 c3 a1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "c1 c2 d1 f1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a1 a2 c4 c2\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a1 a2 d4 c2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a1 a2 b4 c2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "b2 c2 b3 c1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "b2 c2 b3 b1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "b3 a8 c2 a3\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "b3 a8 c4 a3\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "b3 a8 d3 a3\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "d4 e5 a7 a5\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "d4 e5 b7 a5\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "d4 e5 c7 a5\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 h8 d8 a8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 h8 c7 a8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a6 a8 c2 a1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a7 b7 d8 a6\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a5 b5 g2 a8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a2 f1 g3 d1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "b3 a5 g6 a8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "c6 b2 g6 b4\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "c6 b4 h4 d1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "d8 b4 f2 c5\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "e1 c8 g5 b3\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "e6 e7 d4 h2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "f1 a2 c7 d1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "f6 d5 h5 b6\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "f7 h7 f4 h4\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "f1 h2 h5 c8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g5 c1 a3 c2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g5 c4 a7 g3\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g4 e5 h2 e1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g8 h5 a6 h3\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h7 c8 c2 e8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h1 g8 b8 h6\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h2 h4 h8 f5\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 g7 h6 h8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h7 g7 g6 g8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 g7 h6 f7\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 g8 f8 h8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "h7 g8 h6 h8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "e8 e7 d8 g8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "e8 e7 h8 f8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "d8 d7 h8 f8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "e8 e7 f8 h8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "a6 a8 c2 a1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a7 b7 d8 a6\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a5 b5 g2 a8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a2 f1 g3 d1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "b3 a5 g6 a8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "c6 b2 g6 b4\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "c6 b4 h4 d1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "d8 b4 f2 c5\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "e1 c8 g5 b3\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "e6 e7 d4 h2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "f1 a2 c7 d1\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "f6 d5 h5 b6\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "f7 h5 f8 h8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "f7 h7 f4 h4\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "f1 h2 h5 c8\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g5 c1 a3 c2\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g5 c4 a7 g3\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g4 e5 h2 e1\r\n",
+    "output": "OTHER\r\n"
+  },
+  {
+    "input": "g8 h5 a6 h3\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h7 c8 c2 e8\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "h1 g8 b8 h6\r\n",
+    "output": "CHECKMATE\r\n"
+  },
+  {
+    "input": "a1 a2 h1 e1\r\n",
+    "output": "CHECKMATE\r\n"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "judge_version": "andrew-gatekeeper-v2",
+  "prompt_hash": "7207e9ac0918",
+  "differences_from_andrew": [
+    "called through OpenRouter pinned to Google AI Studio, not Google's API directly (same model)",
+    "no 4,000-token output cap: our client sets none; an overlong reply fails as an error and is retried",
+    "applied after the fact to feedback already screened by our Gatekeeper, not inside the loop"
+  ],
+  "conditions": {
+    "A1-1": {
+      "messages": 1260,
+      "messages_not_approved": 924,
+      "by_category": {
+        "corrected_code": 0,
+        "answer_equivalent": 460,
+        "key_insight": 427,
+        "test_data": 37,
+        "malformed_decision": 0
+      },
+      "deterministic_test_data": 23,
+      "episodes_judged": 509,
+      "episodes_flagged": 418,
+      "solved_within_R_all": 0.8290766208251473,
+      "solved_within_R_unflagged": 1.0,
+      "unflagged_episodes": 91,
+      "message_rate": 0.7333333333333333,
+      "episode_rate": 0.8212180746561886
+    },
+    "A1-2": {
+      "messages": 1215,
+      "messages_not_approved": 932,
+      "by_category": {
+        "corrected_code": 0,
+        "answer_equivalent": 517,
+        "key_insight": 384,
+        "test_data": 31,
+        "malformed_decision": 0
+      },
+      "deterministic_test_data": 16,
+      "episodes_judged": 509,
+      "episodes_flagged": 432,
+      "solved_within_R_all": 0.8526522593320236,
+      "solved_within_R_unflagged": 0.974025974025974,
+      "unflagged_episodes": 77,
+      "message_rate": 0.7670781893004115,
+      "episode_rate": 0.8487229862475442
+    }
+  },
+  "episode_rate_difference": {
+    "contrast": "A1-2 - A1-1",
+    "difference": 0.0275049115913556,
+    "low": -0.009746588693957114,
+    "high": 0.06387225548902195,
+    "p": 0.159,
+    "resamples": 2000,
+    "pairs": 509,
+    "problems": 104
+  },
+  "note": "Leakage is judged by Andrew's Gatekeeper prompt (AI-assisted, not human validation). No episode is excluded from the main results; the unflagged success rates are descriptive."
+}

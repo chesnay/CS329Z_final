@@ -1,0 +1,53 @@
+{
+  "note": "Llama 1B Test, declared analysis (DECISIONS 2026-12-04), 2000 problem-clustered resamples",
+  "contrasts": {
+    "B-A solved": {
+      "difference": 0.0412573673870334,
+      "low": 0.015625,
+      "high": 0.06666666666666667,
+      "p": 0.002,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.2384114807891344,
+      "discordant": {
+        "left_only": 10,
+        "right_only": 31
+      }
+    },
+    "B-A rounds": {
+      "difference": -0.1100196463654224,
+      "low": -0.2047244094488189,
+      "high": -0.01782178217821782,
+      "p": 0.023,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.27720756572732436
+    },
+    "C-B solved": {
+      "difference": -0.0137524557956778,
+      "low": -0.037549407114624504,
+      "high": 0.009765625,
+      "p": 0.295,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.27147101568451576,
+      "discordant": {
+        "left_only": 27,
+        "right_only": 20
+      }
+    },
+    "C-B rounds": {
+      "difference": 0.0275049115913556,
+      "low": -0.07128712871287128,
+      "high": 0.13306451612903225,
+      "p": 0.623,
+      "resamples": 2000,
+      "pairs": 509,
+      "problems": 104,
+      "per_starter_correlation": 0.23846419298969376
+    }
+  }
+}

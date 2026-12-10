@@ -1,0 +1,36 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "codeforces/63_E__70344670"
+description = "Repair Codeforces 63/E starting from submission 70344670"
+authors = [{ name = "Codeforces authors" }, { name = "Tagent export", role = "Harbor port" }]
+keywords = ["codeforces", "python", "repair", "bitmasks", "dfs and similar", "dp", "games", "implementation"]
+
+[metadata]
+difficulty = 2000
+category = "repair"
+source = "open-r1/codeforces"
+source_task_id = "63/E"
+faulty_submission_id = "70344670"
+faulty_verdict = "COMPILATION_ERROR"
+split = "train"
+
+[verifier]
+timeout_sec = 720.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

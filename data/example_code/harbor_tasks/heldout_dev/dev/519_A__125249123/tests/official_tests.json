@@ -1,0 +1,262 @@
+[
+  {
+    "input": "...QK...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n...rk...\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "rnbqkbnr\r\npppppppp\r\n........\r\n........\r\n........\r\n........\r\nPPPPPPPP\r\nRNBQKBNR\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "rppppppr\r\n...k....\r\n........\r\n........\r\n........\r\n........\r\nK...Q...\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "....bQ.K\r\n.B......\r\n.....P..\r\n........\r\n........\r\n........\r\n...N.P..\r\n.....R..\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "b....p..\r\nR.......\r\n.pP...b.\r\npp......\r\nq.PPNpPR\r\n..K..rNn\r\nP.....p.\r\n...Q..B.\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "...Nn...\r\n........\r\n........\r\n........\r\n.R....b.\r\n........\r\n........\r\n......p.\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "...p..Kn\r\n.....Pq.\r\n.R.rN...\r\n...b.PPr\r\np....p.P\r\n...B....\r\np.b.....\r\n..N.....\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "q.......\r\nPPPPPPPP\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "q.......\r\nPPPPPPPP\r\nP.......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "q.......\r\nPPPPPPPP\r\nPP......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "r.......\r\nPPPP....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "r.......\r\nPPPPP...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "r.......\r\nPPPPPP..\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "b.......\r\nPP......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "b.......\r\nPPP.....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "b.......\r\nPPPP....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "n.......\r\nPP......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "n.......\r\nPPP.....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "n.......\r\nPPPP....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "Q.......\r\npppppppp\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "Q.......\r\npppppppp\r\np.......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "Q.......\r\npppppppp\r\npp......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "R.......\r\npppp....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "R.......\r\nppppp...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "R.......\r\npppppp..\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "B.......\r\npp......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "B.......\r\nppp.....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "B.......\r\npppp....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "N.......\r\npp......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "N.......\r\nppp.....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "N.......\r\npppp....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "qqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "QQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "qqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nqqqqqqqq\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\nQQQQQQQQ\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "..KQBN..\r\n........\r\n........\r\n....q...\r\n..p.....\r\n....k...\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "..K....Q\r\n........\r\n....q...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "KKKKKKK.\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nq.......\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "QQQQQQQQ\r\nQQQQQQQQ\r\n........\r\n........\r\n........\r\n........\r\nrrrrrr..\r\nrrrrrrrr\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "P.......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "...b....\r\n...np...\r\n........\r\n........\r\n........\r\n...N....\r\n...B....\r\n...R....\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nNN......\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n.......n\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "n.......\r\nn.......\r\nn.......\r\nn.......\r\nn.......\r\nn.......\r\nn.......\r\nn.......\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "NNNNNNNN\r\nNNNNNNNN\r\nNNNNNNNN\r\nNNNNNNNN\r\nNNNNNNNN\r\nNNNNNNNN\r\nKk......\r\nq.......\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\nNN......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "K.......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "Q.......\r\nkkk.....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "Kn......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nn.......\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "KKKKKKKK\r\npppppppp\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "........\r\n...b....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n.......K\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n......Kp\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n.......Q\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n......Bp\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "...k....\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n...P....\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nkkkkkB..\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "....K...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n...p....\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "PPPPPPP.\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\nq.......\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "Kb......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "N.......\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n",
+    "output": "White\r\n"
+  },
+  {
+    "input": "QqPQNN.Q\r\n.qBbr.qB\r\np.RKBpNK\r\nPknBr.nq\r\nKqKRNKKk\r\n.BqPqkb.\r\nPBNPr.rk\r\nBpBKrPRR\r\n",
+    "output": "Black\r\n"
+  },
+  {
+    "input": "....K...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n...Kk...\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n.......K\r\n",
+    "output": "Draw\r\n"
+  },
+  {
+    "input": "...Rp...\r\n........\r\n........\r\n........\r\n........\r\n........\r\n........\r\n...r....\r\n",
+    "output": "Black\r\n"
+  }
+]

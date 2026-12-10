@@ -1,0 +1,642 @@
+[
+  {
+    "input": "05:39\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "13:31\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "23:59\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "13:32\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "14:40\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "14:00\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "05:50\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "12:22\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "12:34\r\n",
+    "output": "57\r\n"
+  },
+  {
+    "input": "05:30\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "14:14\r\n",
+    "output": "27\r\n"
+  },
+  {
+    "input": "01:10\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "02:20\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "03:30\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "04:40\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "10:01\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "11:11\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "12:21\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "14:41\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "15:51\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "20:02\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "21:12\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "22:22\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "23:32\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "01:11\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "02:21\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "03:31\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "04:41\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "05:51\r\n",
+    "output": "250\r\n"
+  },
+  {
+    "input": "10:02\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "11:12\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "14:42\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "15:52\r\n",
+    "output": "250\r\n"
+  },
+  {
+    "input": "20:03\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "21:13\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "22:23\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "23:33\r\n",
+    "output": "27\r\n"
+  },
+  {
+    "input": "00:00\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "00:01\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "22:21\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "20:01\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "11:10\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "06:59\r\n",
+    "output": "182\r\n"
+  },
+  {
+    "input": "02:00\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "02:19\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "17:31\r\n",
+    "output": "151\r\n"
+  },
+  {
+    "input": "19:00\r\n",
+    "output": "62\r\n"
+  },
+  {
+    "input": "13:37\r\n",
+    "output": "64\r\n"
+  },
+  {
+    "input": "07:59\r\n",
+    "output": "122\r\n"
+  },
+  {
+    "input": "04:20\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "07:10\r\n",
+    "output": "171\r\n"
+  },
+  {
+    "input": "06:00\r\n",
+    "output": "241\r\n"
+  },
+  {
+    "input": "06:01\r\n",
+    "output": "240\r\n"
+  },
+  {
+    "input": "08:15\r\n",
+    "output": "106\r\n"
+  },
+  {
+    "input": "06:59\r\n",
+    "output": "182\r\n"
+  },
+  {
+    "input": "01:00\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "07:00\r\n",
+    "output": "181\r\n"
+  },
+  {
+    "input": "06:10\r\n",
+    "output": "231\r\n"
+  },
+  {
+    "input": "18:52\r\n",
+    "output": "70\r\n"
+  },
+  {
+    "input": "09:59\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "19:00\r\n",
+    "output": "62\r\n"
+  },
+  {
+    "input": "15:52\r\n",
+    "output": "250\r\n"
+  },
+  {
+    "input": "06:50\r\n",
+    "output": "191\r\n"
+  },
+  {
+    "input": "00:00\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "19:20\r\n",
+    "output": "42\r\n"
+  },
+  {
+    "input": "05:51\r\n",
+    "output": "250\r\n"
+  },
+  {
+    "input": "06:16\r\n",
+    "output": "225\r\n"
+  },
+  {
+    "input": "10:10\r\n",
+    "output": "61\r\n"
+  },
+  {
+    "input": "17:11\r\n",
+    "output": "171\r\n"
+  },
+  {
+    "input": "18:00\r\n",
+    "output": "122\r\n"
+  },
+  {
+    "input": "00:01\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "05:04\r\n",
+    "output": "46\r\n"
+  },
+  {
+    "input": "16:00\r\n",
+    "output": "242\r\n"
+  },
+  {
+    "input": "23:31\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "17:25\r\n",
+    "output": "157\r\n"
+  },
+  {
+    "input": "23:32\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "23:58\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "02:21\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "01:11\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "23:46\r\n",
+    "output": "14\r\n"
+  },
+  {
+    "input": "00:09\r\n",
+    "output": "61\r\n"
+  },
+  {
+    "input": "09:20\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "05:59\r\n",
+    "output": "242\r\n"
+  },
+  {
+    "input": "18:59\r\n",
+    "output": "63\r\n"
+  },
+  {
+    "input": "02:02\r\n",
+    "output": "18\r\n"
+  },
+  {
+    "input": "00:30\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "05:54\r\n",
+    "output": "247\r\n"
+  },
+  {
+    "input": "19:59\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "16:59\r\n",
+    "output": "183\r\n"
+  },
+  {
+    "input": "17:51\r\n",
+    "output": "131\r\n"
+  },
+  {
+    "input": "09:30\r\n",
+    "output": "31\r\n"
+  },
+  {
+    "input": "10:01\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "16:55\r\n",
+    "output": "187\r\n"
+  },
+  {
+    "input": "20:02\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "16:12\r\n",
+    "output": "230\r\n"
+  },
+  {
+    "input": "20:00\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "01:01\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "23:01\r\n",
+    "output": "31\r\n"
+  },
+  {
+    "input": "06:05\r\n",
+    "output": "236\r\n"
+  },
+  {
+    "input": "19:19\r\n",
+    "output": "43\r\n"
+  },
+  {
+    "input": "17:00\r\n",
+    "output": "182\r\n"
+  },
+  {
+    "input": "07:50\r\n",
+    "output": "131\r\n"
+  },
+  {
+    "input": "21:20\r\n",
+    "output": "62\r\n"
+  },
+  {
+    "input": "23:23\r\n",
+    "output": "9\r\n"
+  },
+  {
+    "input": "19:30\r\n",
+    "output": "32\r\n"
+  },
+  {
+    "input": "00:59\r\n",
+    "output": "11\r\n"
+  },
+  {
+    "input": "22:59\r\n",
+    "output": "33\r\n"
+  },
+  {
+    "input": "18:18\r\n",
+    "output": "104\r\n"
+  },
+  {
+    "input": "17:46\r\n",
+    "output": "136\r\n"
+  },
+  {
+    "input": "07:30\r\n",
+    "output": "151\r\n"
+  },
+  {
+    "input": "17:16\r\n",
+    "output": "166\r\n"
+  },
+  {
+    "input": "06:06\r\n",
+    "output": "235\r\n"
+  },
+  {
+    "input": "23:30\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "05:57\r\n",
+    "output": "244\r\n"
+  },
+  {
+    "input": "19:46\r\n",
+    "output": "16\r\n"
+  },
+  {
+    "input": "11:10\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "17:07\r\n",
+    "output": "175\r\n"
+  },
+  {
+    "input": "18:53\r\n",
+    "output": "69\r\n"
+  },
+  {
+    "input": "07:06\r\n",
+    "output": "175\r\n"
+  },
+  {
+    "input": "17:50\r\n",
+    "output": "132\r\n"
+  },
+  {
+    "input": "09:15\r\n",
+    "output": "46\r\n"
+  },
+  {
+    "input": "09:55\r\n",
+    "output": "6\r\n"
+  },
+  {
+    "input": "20:05\r\n",
+    "output": "67\r\n"
+  },
+  {
+    "input": "22:55\r\n",
+    "output": "37\r\n"
+  },
+  {
+    "input": "10:00\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "07:55\r\n",
+    "output": "126\r\n"
+  },
+  {
+    "input": "07:40\r\n",
+    "output": "141\r\n"
+  },
+  {
+    "input": "19:08\r\n",
+    "output": "54\r\n"
+  },
+  {
+    "input": "23:24\r\n",
+    "output": "8\r\n"
+  },
+  {
+    "input": "16:15\r\n",
+    "output": "227\r\n"
+  },
+  {
+    "input": "07:20\r\n",
+    "output": "161\r\n"
+  },
+  {
+    "input": "23:10\r\n",
+    "output": "22\r\n"
+  },
+  {
+    "input": "06:51\r\n",
+    "output": "190\r\n"
+  },
+  {
+    "input": "16:30\r\n",
+    "output": "212\r\n"
+  },
+  {
+    "input": "17:54\r\n",
+    "output": "128\r\n"
+  },
+  {
+    "input": "07:07\r\n",
+    "output": "174\r\n"
+  },
+  {
+    "input": "08:01\r\n",
+    "output": "120\r\n"
+  },
+  {
+    "input": "09:58\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "18:03\r\n",
+    "output": "119\r\n"
+  },
+  {
+    "input": "07:59\r\n",
+    "output": "122\r\n"
+  },
+  {
+    "input": "05:55\r\n",
+    "output": "246\r\n"
+  },
+  {
+    "input": "07:39\r\n",
+    "output": "142\r\n"
+  },
+  {
+    "input": "05:52\r\n",
+    "output": "249\r\n"
+  },
+  {
+    "input": "12:02\r\n",
+    "output": "19\r\n"
+  },
+  {
+    "input": "08:59\r\n",
+    "output": "62\r\n"
+  },
+  {
+    "input": "09:21\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "16:04\r\n",
+    "output": "238\r\n"
+  },
+  {
+    "input": "04:00\r\n",
+    "output": "40\r\n"
+  },
+  {
+    "input": "18:21\r\n",
+    "output": "101\r\n"
+  },
+  {
+    "input": "09:13\r\n",
+    "output": "48\r\n"
+  },
+  {
+    "input": "17:20\r\n",
+    "output": "162\r\n"
+  },
+  {
+    "input": "06:15\r\n",
+    "output": "226\r\n"
+  },
+  {
+    "input": "19:21\r\n",
+    "output": "41\r\n"
+  },
+  {
+    "input": "16:02\r\n",
+    "output": "240\r\n"
+  },
+  {
+    "input": "15:59\r\n",
+    "output": "243\r\n"
+  },
+  {
+    "input": "06:07\r\n",
+    "output": "234\r\n"
+  },
+  {
+    "input": "08:08\r\n",
+    "output": "113\r\n"
+  },
+  {
+    "input": "09:09\r\n",
+    "output": "52\r\n"
+  },
+  {
+    "input": "02:19\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "21:59\r\n",
+    "output": "23\r\n"
+  }
+]

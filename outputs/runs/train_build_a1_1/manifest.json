@@ -1,0 +1,48 @@
+{
+  "schema": "tagent-trace-v1",
+  "created": "2026-12-01T12:44:08Z",
+  "settings": {
+    "run_id": "train_build_a1_1",
+    "starters_file": "data/splits/codeforces/starters_train.jsonl",
+    "starters_sha256": "ba6eb27f83e5bfc308e63b5501ebbe97bce3b66c9cac02a975a2be290c7077d8",
+    "problems": null,
+    "conditions": [
+      "A1-1"
+    ],
+    "ranks": 5,
+    "repetitions": 1,
+    "round_limit": 5,
+    "seed": 20261130,
+    "max_attempts": 3,
+    "aggregation": "majority",
+    "memory_snapshot": null,
+    "pool": null,
+    "models": {
+      "student": {
+        "model_id": "openrouter/mistralai/ministral-3b-2512",
+        "temperature": 0.7,
+        "structured": false
+      },
+      "teacher": {
+        "model_id": "openrouter/google/gemini-3.8-flash",
+        "temperature": 0.7,
+        "structured": true,
+        "reasoning_effort": "medium"
+      },
+      "gatekeeper": {
+        "model_id": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+        "quantizations": [
+          "bf16",
+          "fp16",
+          "fp8"
+        ],
+        "temperature": 0.7,
+        "structured": true
+      }
+    }
+  },
+  "code": {
+    "commit": "69eaf1606ce82159649d830b480f018343d1210d",
+    "code_sha256": "8e012d227b94594428e089e6bed036ff2c2a0068cdf3e33f4a7cb36d9c5d66a8"
+  }
+}

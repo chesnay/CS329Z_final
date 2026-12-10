@@ -1,0 +1,258 @@
+[
+  {
+    "input": "harry potter\r\n",
+    "output": "hap\r\n"
+  },
+  {
+    "input": "tom riddle\r\n",
+    "output": "tomr\r\n"
+  },
+  {
+    "input": "a qdpinbmcrf\r\n",
+    "output": "aq\r\n"
+  },
+  {
+    "input": "wixjzniiub ssdfodfgap\r\n",
+    "output": "wis\r\n"
+  },
+  {
+    "input": "z z\r\n",
+    "output": "zz\r\n"
+  },
+  {
+    "input": "ertuyivhfg v\r\n",
+    "output": "ertuv\r\n"
+  },
+  {
+    "input": "asdfghjkli ware\r\n",
+    "output": "asdfghjkliw\r\n"
+  },
+  {
+    "input": "udggmyop ze\r\n",
+    "output": "udggmyopz\r\n"
+  },
+  {
+    "input": "fapkdme rtzxovx\r\n",
+    "output": "fapkdmer\r\n"
+  },
+  {
+    "input": "mybiqxmnqq l\r\n",
+    "output": "ml\r\n"
+  },
+  {
+    "input": "dtbqya fyyymv\r\n",
+    "output": "df\r\n"
+  },
+  {
+    "input": "fyclu zokbxiahao\r\n",
+    "output": "fycluz\r\n"
+  },
+  {
+    "input": "qngatnviv rdych\r\n",
+    "output": "qngar\r\n"
+  },
+  {
+    "input": "ttvnhrnng lqkfulhrn\r\n",
+    "output": "tl\r\n"
+  },
+  {
+    "input": "fya fgx\r\n",
+    "output": "ff\r\n"
+  },
+  {
+    "input": "nuis zvjjqlre\r\n",
+    "output": "nuisz\r\n"
+  },
+  {
+    "input": "ly qtsmze\r\n",
+    "output": "lq\r\n"
+  },
+  {
+    "input": "d kgfpjsurfw\r\n",
+    "output": "dk\r\n"
+  },
+  {
+    "input": "lwli ewrpu\r\n",
+    "output": "le\r\n"
+  },
+  {
+    "input": "rr wldsfubcs\r\n",
+    "output": "rrw\r\n"
+  },
+  {
+    "input": "h qart\r\n",
+    "output": "hq\r\n"
+  },
+  {
+    "input": "vugvblnzx kqdwdulm\r\n",
+    "output": "vk\r\n"
+  },
+  {
+    "input": "xohesmku ef\r\n",
+    "output": "xe\r\n"
+  },
+  {
+    "input": "twvvsl wtcyawv\r\n",
+    "output": "tw\r\n"
+  },
+  {
+    "input": "obljndajv q\r\n",
+    "output": "obljndajq\r\n"
+  },
+  {
+    "input": "jjxwj kxccwx\r\n",
+    "output": "jjk\r\n"
+  },
+  {
+    "input": "sk fftzmv\r\n",
+    "output": "sf\r\n"
+  },
+  {
+    "input": "cgpegngs aufzxkyyrw\r\n",
+    "output": "ca\r\n"
+  },
+  {
+    "input": "reyjzjdvq skuch\r\n",
+    "output": "res\r\n"
+  },
+  {
+    "input": "ardaae mxgdulijf\r\n",
+    "output": "am\r\n"
+  },
+  {
+    "input": "bgopsdfji uaps\r\n",
+    "output": "bgopsdfjiu\r\n"
+  },
+  {
+    "input": "amolfed pun\r\n",
+    "output": "amolfedp\r\n"
+  },
+  {
+    "input": "badkiln yort\r\n",
+    "output": "badkilny\r\n"
+  },
+  {
+    "input": "aaaaaaaaaz york\r\n",
+    "output": "aaaaaaaaay\r\n"
+  },
+  {
+    "input": "bbbbcbbbbd c\r\n",
+    "output": "bbbbc\r\n"
+  },
+  {
+    "input": "aa ab\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "ab b\r\n",
+    "output": "ab\r\n"
+  },
+  {
+    "input": "aaaaa ab\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aa a\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aba b\r\n",
+    "output": "ab\r\n"
+  },
+  {
+    "input": "aaaaaaa aaaaaa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a a\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a aa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a b\r\n",
+    "output": "ab\r\n"
+  },
+  {
+    "input": "b a\r\n",
+    "output": "ba\r\n"
+  },
+  {
+    "input": "z a\r\n",
+    "output": "za\r\n"
+  },
+  {
+    "input": "aaa a\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aa aa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a aaa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aaaaaaaaaa aaaaaaaaaa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aaaaaaaaaa a\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "a aaaaaaaaaa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "zzaa b\r\n",
+    "output": "zb\r\n"
+  },
+  {
+    "input": "ca cf\r\n",
+    "output": "cac\r\n"
+  },
+  {
+    "input": "abhi ia\r\n",
+    "output": "abhi\r\n"
+  },
+  {
+    "input": "aaaa aaaab\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "aar raa\r\n",
+    "output": "aar\r\n"
+  },
+  {
+    "input": "harry hotter\r\n",
+    "output": "hah\r\n"
+  },
+  {
+    "input": "aaaaaaa a\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "apple pie\r\n",
+    "output": "ap\r\n"
+  },
+  {
+    "input": "aaa aaa\r\n",
+    "output": "aa\r\n"
+  },
+  {
+    "input": "kabc buba\r\n",
+    "output": "kab\r\n"
+  },
+  {
+    "input": "asd ss\r\n",
+    "output": "as\r\n"
+  },
+  {
+    "input": "bbb b\r\n",
+    "output": "bb\r\n"
+  }
+]

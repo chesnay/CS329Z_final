@@ -1,0 +1,194 @@
+[
+  {
+    "input": "7\r\naogogob\r\n",
+    "output": "a***b\r\n"
+  },
+  {
+    "input": "13\r\nogogmgogogogo\r\n",
+    "output": "***gmg***\r\n"
+  },
+  {
+    "input": "9\r\nogoogoogo\r\n",
+    "output": "*********\r\n"
+  },
+  {
+    "input": "32\r\nabcdefogoghijklmnogoopqrstuvwxyz\r\n",
+    "output": "abcdef***ghijklmn***opqrstuvwxyz\r\n"
+  },
+  {
+    "input": "100\r\nggogogoooggogooggoggogggggogoogoggooooggooggoooggogoooggoggoogggoogoggogggoooggoggoggogggogoogggoooo\r\n",
+    "output": "gg***oogg***oggoggoggggg******ggooooggooggooogg***ooggoggoogggo***ggogggoooggoggoggoggg***ogggoooo\r\n"
+  },
+  {
+    "input": "10\r\nogooggoggo\r\n",
+    "output": "***oggoggo\r\n"
+  },
+  {
+    "input": "20\r\nooggooogooogooogooog\r\n",
+    "output": "ooggoo***o***o***oog\r\n"
+  },
+  {
+    "input": "30\r\ngoggogoooggooggggoggoggoogoggo\r\n",
+    "output": "gogg***ooggooggggoggoggo***ggo\r\n"
+  },
+  {
+    "input": "40\r\nogggogooggoogoogggogooogogggoogggooggooo\r\n",
+    "output": "oggg***oggo***oggg***o***gggoogggooggooo\r\n"
+  },
+  {
+    "input": "50\r\noggggogoogggggggoogogggoooggooogoggogooogogggogooo\r\n",
+    "output": "ogggg***ogggggggo***gggoooggoo***gg***o***ggg***oo\r\n"
+  },
+  {
+    "input": "60\r\nggoooogoggogooogogooggoogggggogogogggggogggogooogogogggogooo\r\n",
+    "output": "ggooo***gg***o***oggooggggg***gggggoggg***o***ggg***oo\r\n"
+  },
+  {
+    "input": "70\r\ngogoooggggoggoggggggoggggoogooogogggggooogggogoogoogoggogggoggogoooooo\r\n",
+    "output": "g***ooggggoggoggggggoggggo***o***gggggoooggg*********ggogggogg***ooooo\r\n"
+  },
+  {
+    "input": "80\r\nooogoggoooggogogoggooooogoogogooogoggggogggggogoogggooogooooooggoggoggoggogoooog\r\n",
+    "output": "oo***ggooogg***ggoooo******o***ggggoggggg***ogggoo***oooooggoggoggogg***ooog\r\n"
+  },
+  {
+    "input": "90\r\nooogoggggooogoggggoooogggggooggoggoggooooooogggoggogggooggggoooooogoooogooggoooogggggooooo\r\n",
+    "output": "oo***ggggoo***ggggoooogggggooggoggoggooooooogggoggogggooggggooooo***oo***oggoooogggggooooo\r\n"
+  },
+  {
+    "input": "100\r\ngooogoggooggggoggoggooooggogoogggoogogggoogogoggogogogoggogggggogggggoogggooogogoggoooggogoooooogogg\r\n",
+    "output": "goo***ggooggggoggoggoooogg***ogggo***gggo***gg***ggogggggogggggoogggoo***ggooogg***oooo***gg\r\n"
+  },
+  {
+    "input": "100\r\ngoogoogggogoooooggoogooogoogoogogoooooogooogooggggoogoggogooogogogoogogooooggoggogoooogooooooggogogo\r\n",
+    "output": "go***oggg***ooooggo***o*********oooo***o***oggggo***gg***o******oooggogg***oo***ooooogg***\r\n"
+  },
+  {
+    "input": "100\r\ngoogoggggogggoooggoogoogogooggoggooggggggogogggogogggoogogggoogoggoggogooogogoooogooggggogggogggoooo\r\n",
+    "output": "go***ggggogggoooggo******oggoggoogggggg***ggg***gggo***gggo***ggogg***o***oo***oggggogggogggoooo\r\n"
+  },
+  {
+    "input": "100\r\nogogogogogoggogogogogogogoggogogogoogoggoggooggoggogoogoooogogoogggogogogogogoggogogogogogogogogogoe\r\n",
+    "output": "***gg***gg******ggoggooggogg******oo***oggg***gg***e\r\n"
+  },
+  {
+    "input": "5\r\nogoga\r\n",
+    "output": "***ga\r\n"
+  },
+  {
+    "input": "1\r\no\r\n",
+    "output": "o\r\n"
+  },
+  {
+    "input": "100\r\nogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogog\r\n",
+    "output": "***g\r\n"
+  },
+  {
+    "input": "99\r\nogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogogo\r\n",
+    "output": "***\r\n"
+  },
+  {
+    "input": "5\r\nggggg\r\n",
+    "output": "ggggg\r\n"
+  },
+  {
+    "input": "6\r\ngoogoo\r\n",
+    "output": "go***o\r\n"
+  },
+  {
+    "input": "7\r\nooogooo\r\n",
+    "output": "oo***oo\r\n"
+  },
+  {
+    "input": "8\r\ngggggggg\r\n",
+    "output": "gggggggg\r\n"
+  },
+  {
+    "input": "9\r\nogggogggg\r\n",
+    "output": "ogggogggg\r\n"
+  },
+  {
+    "input": "10\r\nogogoggogo\r\n",
+    "output": "***gg***\r\n"
+  },
+  {
+    "input": "11\r\noooggooggog\r\n",
+    "output": "oooggooggog\r\n"
+  },
+  {
+    "input": "12\r\nogggooooggog\r\n",
+    "output": "ogggooooggog\r\n"
+  },
+  {
+    "input": "13\r\nogoggogogooog\r\n",
+    "output": "***gg***oog\r\n"
+  },
+  {
+    "input": "15\r\nggooogoooggoggg\r\n",
+    "output": "ggoo***ooggoggg\r\n"
+  },
+  {
+    "input": "14\r\noogooooggooggo\r\n",
+    "output": "o***oooggooggo\r\n"
+  },
+  {
+    "input": "1\r\na\r\n",
+    "output": "a\r\n"
+  },
+  {
+    "input": "1\r\ng\r\n",
+    "output": "g\r\n"
+  },
+  {
+    "input": "1\r\nz\r\n",
+    "output": "z\r\n"
+  },
+  {
+    "input": "46\r\nsdfkogogogogergergogogergerogogogogoergoegogog\r\n",
+    "output": "sdfk***gergerg***gerger***ergoeg***g\r\n"
+  },
+  {
+    "input": "86\r\ngdfggogogodfogogdofgoodfogodgodgfogoogdodhbofgobgbgfogoogdfogogogogogoogggsgfosogodgon\r\n",
+    "output": "gdfgg***df***gdofgoodf***dgodgf***ogdodhbofgobgbgf***ogdf***ogggsgfos***dgon\r\n"
+  },
+  {
+    "input": "83\r\nergegergoogogogerogoerorogroeorgefxcfgzdgawofqpwzxcvbnmsdfkfpweoriqgtogooggsdgogoog\r\n",
+    "output": "ergegergo***ger***erorogroeorgefxcfgzdgawofqpwzxcvbnmsdfkfpweoriqgt***oggsdg***og\r\n"
+  },
+  {
+    "input": "2\r\nog\r\n",
+    "output": "og\r\n"
+  },
+  {
+    "input": "4\r\nogog\r\n",
+    "output": "***g\r\n"
+  },
+  {
+    "input": "4\r\nogoo\r\n",
+    "output": "***o\r\n"
+  },
+  {
+    "input": "29\r\naaaogogogogogogogogogogogobbb\r\n",
+    "output": "aaa***bbb\r\n"
+  },
+  {
+    "input": "11\r\nogogogogogo\r\n",
+    "output": "***\r\n"
+  },
+  {
+    "input": "9\r\nogogogogo\r\n",
+    "output": "***\r\n"
+  },
+  {
+    "input": "3\r\nogo\r\n",
+    "output": "***\r\n"
+  },
+  {
+    "input": "15\r\nogogogogogogogo\r\n",
+    "output": "***\r\n"
+  },
+  {
+    "input": "25\r\nogogogogogogogogogogogogo\r\n",
+    "output": "***\r\n"
+  }
+]

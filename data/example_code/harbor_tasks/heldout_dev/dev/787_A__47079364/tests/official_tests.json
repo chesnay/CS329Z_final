@@ -1,0 +1,234 @@
+[
+  {
+    "input": "20 2\r\n9 19\r\n",
+    "output": "82\r\n"
+  },
+  {
+    "input": "2 1\r\n16 12\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "39 52\r\n88 78\r\n",
+    "output": "1222\r\n"
+  },
+  {
+    "input": "59 96\r\n34 48\r\n",
+    "output": "1748\r\n"
+  },
+  {
+    "input": "87 37\r\n91 29\r\n",
+    "output": "211\r\n"
+  },
+  {
+    "input": "11 81\r\n49 7\r\n",
+    "output": "301\r\n"
+  },
+  {
+    "input": "39 21\r\n95 89\r\n",
+    "output": "3414\r\n"
+  },
+  {
+    "input": "59 70\r\n48 54\r\n",
+    "output": "1014\r\n"
+  },
+  {
+    "input": "87 22\r\n98 32\r\n",
+    "output": "718\r\n"
+  },
+  {
+    "input": "15 63\r\n51 13\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "39 7\r\n97 91\r\n",
+    "output": "1255\r\n"
+  },
+  {
+    "input": "18 18\r\n71 71\r\n",
+    "output": "1278\r\n"
+  },
+  {
+    "input": "46 71\r\n16 49\r\n",
+    "output": "209\r\n"
+  },
+  {
+    "input": "70 11\r\n74 27\r\n",
+    "output": "2321\r\n"
+  },
+  {
+    "input": "94 55\r\n20 96\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "18 4\r\n77 78\r\n",
+    "output": "1156\r\n"
+  },
+  {
+    "input": "46 44\r\n23 55\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "74 88\r\n77 37\r\n",
+    "output": "1346\r\n"
+  },
+  {
+    "input": "94 37\r\n34 7\r\n",
+    "output": "789\r\n"
+  },
+  {
+    "input": "22 81\r\n80 88\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "46 30\r\n34 62\r\n",
+    "output": "674\r\n"
+  },
+  {
+    "input": "40 4\r\n81 40\r\n",
+    "output": "364\r\n"
+  },
+  {
+    "input": "69 48\r\n39 9\r\n",
+    "output": "48\r\n"
+  },
+  {
+    "input": "89 93\r\n84 87\r\n",
+    "output": "5967\r\n"
+  },
+  {
+    "input": "17 45\r\n42 65\r\n",
+    "output": "317\r\n"
+  },
+  {
+    "input": "41 85\r\n95 46\r\n",
+    "output": "331\r\n"
+  },
+  {
+    "input": "69 30\r\n41 16\r\n",
+    "output": "1410\r\n"
+  },
+  {
+    "input": "93 74\r\n99 93\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "17 19\r\n44 75\r\n",
+    "output": "427\r\n"
+  },
+  {
+    "input": "45 63\r\n98 53\r\n",
+    "output": "3483\r\n"
+  },
+  {
+    "input": "69 11\r\n48 34\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "55 94\r\n3 96\r\n",
+    "output": "204\r\n"
+  },
+  {
+    "input": "100 100\r\n100 100\r\n",
+    "output": "100\r\n"
+  },
+  {
+    "input": "1 1\r\n1 1\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "1 1\r\n1 100\r\n",
+    "output": "100\r\n"
+  },
+  {
+    "input": "1 100\r\n100 1\r\n",
+    "output": "101\r\n"
+  },
+  {
+    "input": "98 1\r\n99 100\r\n",
+    "output": "9703\r\n"
+  },
+  {
+    "input": "98 1\r\n99 2\r\n",
+    "output": "9605\r\n"
+  },
+  {
+    "input": "97 2\r\n99 100\r\n",
+    "output": "4852\r\n"
+  },
+  {
+    "input": "3 3\r\n3 1\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "3 2\r\n7 2\r\n",
+    "output": "2\r\n"
+  },
+  {
+    "input": "2 3\r\n2 5\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "2 3\r\n2 3\r\n",
+    "output": "3\r\n"
+  },
+  {
+    "input": "100 3\r\n100 5\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "6 10\r\n12 14\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "4 2\r\n4 4\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "2 3\r\n2 2\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "2 3\r\n4 99\r\n",
+    "output": "99\r\n"
+  },
+  {
+    "input": "1 5\r\n1 5\r\n",
+    "output": "5\r\n"
+  },
+  {
+    "input": "1 100\r\n3 1\r\n",
+    "output": "100\r\n"
+  },
+  {
+    "input": "2 2\r\n2 1\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "2 10\r\n6 20\r\n",
+    "output": "20\r\n"
+  },
+  {
+    "input": "2 2\r\n2 10\r\n",
+    "output": "10\r\n"
+  },
+  {
+    "input": "3 7\r\n3 6\r\n",
+    "output": "-1\r\n"
+  },
+  {
+    "input": "1 100\r\n1 100\r\n",
+    "output": "100\r\n"
+  },
+  {
+    "input": "7 25\r\n39 85\r\n",
+    "output": "319\r\n"
+  },
+  {
+    "input": "84 82\r\n38 6\r\n",
+    "output": "82\r\n"
+  },
+  {
+    "input": "7 7\r\n7 14\r\n",
+    "output": "14\r\n"
+  }
+]

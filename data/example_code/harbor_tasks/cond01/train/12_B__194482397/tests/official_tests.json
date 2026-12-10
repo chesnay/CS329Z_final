@@ -1,0 +1,130 @@
+[
+  {
+    "input": "3310\r\n1033\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "4\r\n5\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "40\r\n04\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "12\r\n12\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "432\r\n234\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "17109\r\n01179\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "888\r\n888\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "912\r\n9123\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "0\r\n00\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "11110\r\n1111\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "7391\r\n1397\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "201\r\n102\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "111111111\r\n111111111\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "32352320\r\n22203335\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "1000000000\r\n1\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "994321\r\n123499\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "10101\r\n10101\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "666\r\n0666\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "2\r\n02\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "313\r\n133\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "987235645\r\n234556789\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "90812\r\n010289\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "123\r\n321\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "707\r\n770\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "77774444\r\n47474747\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "1270\r\n1027\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "320\r\n23\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "123456789\r\n123456789\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "918273645\r\n546372819\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "300000003\r\n30000003\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  },
+  {
+    "input": "0\r\n0\r\n",
+    "output": "OK\r\n"
+  },
+  {
+    "input": "0\r\n7\r\n",
+    "output": "WRONG_ANSWER\r\n"
+  }
+]

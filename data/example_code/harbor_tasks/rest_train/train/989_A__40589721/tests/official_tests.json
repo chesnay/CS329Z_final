@@ -1,0 +1,150 @@
+[
+  {
+    "input": ".BAC.\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "AA..CB\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": ".\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "ACB.AAAAAA\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "B.BC.BBBCA\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "BA..CAB..B\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "CACCBAA.BC\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": ".CAACCBBA.CBB.AC..BABCCBCCB..B.BC..CBC.CA.CC.C.CC.B.A.CC.BBCCBB..ACAACAC.CBCCB.AABAAC.CBCC.BA..CCBC.\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "A\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "..\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "BC\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "CAB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "A.CB\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "B.ACAA.CA..CBCBBAA.B.CCBCB.CAC.ABC...BC.BCCC.BC.CB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "B.B...CC.B..CCCB.CB..CBCB..CBCC.CCBC.B.CB..CA.C.C.\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "AA.CBAABABCCC..B..B.ABBABAB.B.B.CCA..CB.B...A..CBC\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "CA.ABB.CC.B.C.BBBABAAB.BBBAACACAAA.C.AACA.AAC.C.BCCB.CCBC.C..CCACA.CBCCB.CCAABAAB.AACAA..A.AAA.\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": ".CBBBB.ACC.C..ABBAAB.ACAACCCAABAAAB.AACAAA.B.BAAA.CCAC.B.ACACCCCAAAACCBC.ABBAB.BCBCB.CAAACCCC.A.....\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "CBC...AC.BBBB.BBABABA.CAAACC.AAABB..A.BA..BC.CBBBC.BBBBCCCAA.ACCBB.AB.C.BA..CC..AAAC...AB.A.AAABBA.A\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "CC.AAAC.BA.BBB.AABABBCCAA.A.CBCCB.B.BC.ABCBCBBAA.CACA.CCCA.CB.CCB.A.BCCCB...C.A.BCCBC..B.ABABB.C.BCB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "CCC..A..CACACCA.CA.ABAAB.BBA..C.AAA...ACB.ACA.CA.B.AB.A..C.BC.BC.A.C....ABBCCACCCBCC.BBBAA.ACCACB.BB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "BC.ABACAACC..AC.A..CCCAABBCCACAC.AA.CC.BAABABABBCBB.BA..C.C.C.A.BBA.C..BC.ACACCC.AAAACCCCC.AAC.AC.AB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "ACAC.BAA.C..CAAC..ABBAACC..BAA...CC...ACCBBCA.BAABABAACCAC.A.BBCACCC..BCB.BABAAAACCBCB.BCAABBC.C.BBB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "CCAC.BCBC.A.ABBAB.C.C.BC.CCABBCBCCBC..B.AA.C.BC...B..BAA.ACCCCBBB.AAAACA.CAACCB.CCB.CC.BCCAB.BBBBABB\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": ".AACAA.AAAAC.BBBB.BC...CCACCACAAA.A..CCA..BCC.AB.ABAAB..AABA...B.C.CBAB.BAAB.A.C.AAC.BBBA.ACAAA.BB.C\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "CC.ACCC.BCCCCAA.BBAACB.ABABAAAA.A.CBAB.CBACBBC..C.CA.AAA..AA..ABBB.A.C..CBBCAAACC.B..CC.AC..CAABACB.\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "....................................................................................................\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": ".BAB.\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "BBBBBBBBB\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "..AAC..\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": ".AAABBBCCC.\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "AAABC\r\n",
+    "output": "Yes\r\n"
+  },
+  {
+    "input": "BBB\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "AAAAABABAAAAA\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "AABBCC\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": ".BA\r\n",
+    "output": "No\r\n"
+  },
+  {
+    "input": "CAAAAB\r\n",
+    "output": "No\r\n"
+  }
+]

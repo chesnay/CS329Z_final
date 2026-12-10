@@ -1,0 +1,326 @@
+[
+  {
+    "input": "3 3\r\n><>\r\nv^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 6\r\n<><>\r\nv^v^v^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 2\r\n<>\r\nv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 2\r\n>>\r\n^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 3\r\n>><\r\n^^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3 4\r\n>><\r\n^v^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "3 8\r\n>><\r\nv^^^^^^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "7 2\r\n<><<<<>\r\n^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 5\r\n><<<\r\n^^^^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 20\r\n><\r\n^v^^v^^v^^^v^vv^vv^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 20\r\n<>\r\nv^vv^v^^vvv^^^v^vvv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 2\r\n<><<><<>><<<>><><<<<\r\n^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 2\r\n><>><>><>><<<><<><><\r\n^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "11 12\r\n><<<><><<>>\r\nvv^^^^vvvvv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 18\r\n<<>>\r\nv^v^v^^vvvv^v^^vv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "16 11\r\n<<<<>><><<<<<><<\r\nvv^v^vvvv^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "14 7\r\n><<<<>>>>>>><<\r\nvv^^^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "5 14\r\n<<><>\r\nv^vv^^vv^v^^^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "8 18\r\n>>>><>>>\r\nv^vv^v^^^^^vvv^^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "18 18\r\n<<><>><<>><>><><<<\r\n^^v^v^vvvv^v^vv^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 18\r\n<<<>\r\n^^^^^vv^vv^^vv^v^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "19 18\r\n><><>>><<<<<>>><<<>\r\n^^v^^v^^v^vv^v^vvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "14 20\r\n<<<><><<>><><<\r\nvvvvvvv^v^vvvv^^^vv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "18 18\r\n><>>><<<>><><>>>><\r\nvv^^^^v^v^^^^v^v^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "8 18\r\n<><<<>>>\r\n^^^^^^v^^^vv^^vvvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "11 12\r\n><><><<><><\r\n^^v^^^^^^^^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4 18\r\n<<>>\r\nv^v^v^^vvvv^v^^vv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "16 11\r\n>><<><<<<>>><><<\r\n^^^^vvvv^vv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "14 7\r\n<><><<<>>>><>>\r\nvv^^v^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "5 14\r\n>>>><\r\n^v^v^^^vv^vv^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "8 18\r\n<<<><>>>\r\nv^^vvv^^v^v^vvvv^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "18 18\r\n><><<><><>>><>>>><\r\n^^vvv^v^^^v^vv^^^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4 18\r\n<<>>\r\nv^v^v^^vvvv^v^^vv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "19 18\r\n>>>><><<>>><<<><<<<\r\n^v^^^^vv^^v^^^^v^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "14 20\r\n<>><<<><<>>>>>\r\nvv^^v^^^^v^^vv^^vvv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "18 18\r\n><><<><><>>><>>>><\r\n^^vvv^v^^^v^vv^^^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "8 18\r\n<<<><>>>\r\nv^^vvv^^v^v^vvvv^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 19\r\n<><>>>>><<<<<><<>>>>\r\nv^vv^^vvvvvv^vvvv^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 19\r\n<<<><<<>><<<>><><><>\r\nv^v^vvv^vvv^^^vvv^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "19 20\r\n<><<<><><><<<<<<<<>\r\n^v^^^^v^^vvvv^^^^vvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "19 20\r\n>>>>>>>><>>><><<<><\r\n^v^v^^^vvv^^^v^^vvvv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n<<<>>>><>><<>><<>>>>\r\n^vvv^^^^vv^^^^^v^^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n>>><><<><<<<<<<><<><\r\nvv^vv^vv^^^^^vv^^^^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><<><<<<<<<>>><>>><<\r\n^^^^^^^^vvvv^vv^vvvv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n<>>>>>>>><>>><>><<<>\r\nvv^^vv^^^^v^vv^v^^^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n><>><<>><>>>>>>>><<>\r\n^^v^vv^^^vvv^v^^^vv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<<<><<>><><<<>><<><\r\nv^^^^vvv^^^vvvv^v^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><<<><<><>>><><<<<<<\r\nvv^^vvv^^v^^v^vv^vvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<>>><>>>><<<<>>><<>\r\nv^vv^^^^^vvv^^v^^v^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><<><<><<<<<<>><><>>\r\nv^^^v^vv^^v^^vvvv^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<<<<<<<><>><><>><<<\r\n^vvv^^^v^^^vvv^^^^^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n>>><<<<<>>><><><<><<\r\n^^^vvv^^^v^^v^^v^vvv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n<><<<><><>><><><<<<>\r\n^^^vvvv^vv^v^^^^v^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n>>>>>>>>>><>>><>><>>\r\n^vvv^^^vv^^^^^^vvv^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<><>><><<<<<>><<>>><\r\nv^^^v^v^v^vvvv^^^vv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><<<><<<><<<><>>>><<\r\nvvvv^^^^^vv^v^^vv^v^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<><<<<<<>>>>><<<>>>\r\nvvvvvv^v^vvv^^^^^^^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n><<><<>>>>><><>><>>>\r\nv^^^^vvv^^^^^v^v^vv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<>>><>><<>>>><<<><<\r\n^^vvv^^vvvv^vv^^v^v^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><<>><>>>><<><>><><<\r\n^v^^^^^^vvvv^v^v^v^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<<><<<<><><<>>><>>>>\r\n^^vvvvv^v^^^^^^^vvv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n>><<<<<<><>>>><>>><>\r\n^^^v^v^vv^^vv^vvv^^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n>>>>>>>>>>>>>>>>>>>>\r\nvvvvvvvvvvvvvvvvvvvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 2\r\n><\r\nv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 2\r\n<>\r\n^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 3\r\n>><\r\nvvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "2 3\r\n<>\r\nv^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4 4\r\n>>><\r\nvvv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n<><><><><><><><><><>\r\nvvvvvvvvvvvvvvvvvvvv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 4\r\n<>>>\r\nv^^^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "20 20\r\n<><><><><><><><><><>\r\nv^v^v^v^v^v^v^v^v^v^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 3\r\n<>\r\n^v^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "4 3\r\n<><>\r\n^vv\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 3\r\n<<>\r\nvv^\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 3\r\n><\r\nvv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "7 6\r\n>>><>><\r\n^vv^vv\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "2 2\r\n<<\r\nv^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 3\r\n>><\r\n^^^\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "3 3\r\n<><\r\nv^v\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "20 20\r\n><><><><><><><><><><\r\n^v^v^v^v^v^v^v^v^v^v\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "4 4\r\n<>>>\r\nvvv^\r\n",
+    "output": "YES\r\n"
+  }
+]

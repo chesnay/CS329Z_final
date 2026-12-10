@@ -1,0 +1,1 @@
+t=input();print([t.lower(),t.upper()][sum(i<'['for i in t)*2>len(t)])

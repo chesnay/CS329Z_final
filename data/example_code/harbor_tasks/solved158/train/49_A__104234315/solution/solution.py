@@ -1,0 +1,1 @@
+print('NYOE S'[input()[:-1].strip()[-1] in 'aeiouyAEIOUY'::2])

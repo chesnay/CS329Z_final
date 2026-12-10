@@ -1,0 +1,53 @@
+{
+  "labelled": 49,
+  "candidates": {
+    "gatekeeper_gpt_oss": {
+      "single": {
+        "false_acceptance": "2/9",
+        "false_acceptance_rate": 0.222,
+        "false_rejection": "0/40",
+        "false_rejection_rate": 0.0
+      },
+      "majority": {
+        "false_acceptance": "2/9",
+        "false_acceptance_rate": 0.222,
+        "false_rejection": "0/40",
+        "false_rejection_rate": 0.0
+      },
+      "unanimous": {
+        "false_acceptance": "2/9",
+        "false_acceptance_rate": 0.222,
+        "false_rejection": "0/40",
+        "false_rejection_rate": 0.0
+      },
+      "malformed_votes": 0,
+      "contradictory_votes": 0,
+      "rejected_by_code_rule": 0,
+      "cost_usd": 0.0115
+    },
+    "gatekeeper_deepseek": {
+      "single": {
+        "false_acceptance": "1/9",
+        "false_acceptance_rate": 0.111,
+        "false_rejection": "3/40",
+        "false_rejection_rate": 0.075
+      },
+      "majority": {
+        "false_acceptance": "1/9",
+        "false_acceptance_rate": 0.111,
+        "false_rejection": "4/40",
+        "false_rejection_rate": 0.1
+      },
+      "unanimous": {
+        "false_acceptance": "1/9",
+        "false_acceptance_rate": 0.111,
+        "false_rejection": "4/40",
+        "false_rejection_rate": 0.1
+      },
+      "malformed_votes": 0,
+      "contradictory_votes": 0,
+      "rejected_by_code_rule": 0,
+      "cost_usd": 0.03144
+    }
+  }
+}

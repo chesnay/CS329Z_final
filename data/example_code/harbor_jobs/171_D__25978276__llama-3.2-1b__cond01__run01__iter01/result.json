@@ -1,0 +1,39 @@
+{
+    "id": "f9a41e88-1221-429f-a1b4-4bf1ac75fd17",
+    "started_at": "2026-11-04T10:23:40.385746",
+    "updated_at": "2026-11-04T10:23:58.979929",
+    "finished_at": "2026-11-04T10:23:58.979929",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "rewrite-student__meta-llama/llama-3.2-1b-instruct__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "171_D__25978276__iSrk4jR"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 340,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 20,
+        "cost_usd": 0.0000132
+    }
+}

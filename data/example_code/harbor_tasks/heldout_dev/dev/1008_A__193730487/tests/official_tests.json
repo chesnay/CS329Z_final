@@ -1,0 +1,230 @@
+[
+  {
+    "input": "sumimasen\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "ninja\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "codeforces\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "auuaoonntanonnuewannnnpuuinniwoonennyolonnnvienonpoujinndinunnenannmuveoiuuhikucuziuhunnnmunzancenen\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "n\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "necnei\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nternn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aucunuohja\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "a\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "b\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nn\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "nnnzaaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "zn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaaaaaaaaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "aaaaaaaaab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaaaaaaaan\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "baaaaaaaaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "naaaaaaaaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "nbaaaaaaaa\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "bbaaaaaaaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "bnaaaaaaaa\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "eonwonojannonnufimiiniewuqaienokacevecinfuqihatenhunliquuyebayiaenifuexuanenuaounnboancaeowonu\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "uixinnepnlinqaingieianndeakuniooudidonnnqeaituioeneiroionxuowudiooonayenfeonuino\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nnnnnyigaveteononnnnxaalenxuiiwannntoxonyoqonlejuoxuoconnnentoinnul\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ndonneasoiunhomuunnhuitonnntunntoanerekonoupunanuauenu\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "anujemogawautiedoneobninnibonuunaoennnyoorufonxionntinimiboonununnnnnleenqunminzayoutanlalo\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "y\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "by\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "yy\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nbn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "king\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "g\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "az\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "x\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "z\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "yn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aeo\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "nb\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "npn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "kini\r\n",
+    "output": "YES\r\n"
+  },
+  {
+    "input": "pya\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "m\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "p\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaaaaaaak\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "d\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "at\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaaaaak\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaz\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aaab\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "s\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "nzzen\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "aeionnhhhn\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "h\r\n",
+    "output": "NO\r\n"
+  },
+  {
+    "input": "ny\r\n",
+    "output": "NO\r\n"
+  }
+]

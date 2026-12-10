@@ -1,0 +1,1 @@
+a,b,p=map(int,input().split());print(a//-p*(b//-p))

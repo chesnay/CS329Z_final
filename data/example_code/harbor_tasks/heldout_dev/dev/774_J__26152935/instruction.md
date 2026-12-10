@@ -1,0 +1,52 @@
+# 774/J: Stepan's Series
+
+Your Python 3 program is `/app/solution.py`. It reads standard input and writes the answer to standard output.
+
+Codeforces judged submission 26152935 as WRONG_ANSWER. It passed 22 tests. Fix the program in place. Do not change the file path.
+
+Time limit: 2.0 seconds. Memory limit: 256.0 MB.
+
+## Statement
+
+Well, the series which Stepan watched for a very long time, ended. In total, the series had n episodes. For each of them, Stepan remembers either that he definitely has watched it, or that he definitely hasn't watched it, or he is unsure, has he watched this episode or not.
+
+Stepan's dissatisfaction is the maximum number of consecutive series that Stepan did not watch.
+
+Your task is to determine according to Stepan's memories if his dissatisfaction could be exactly equal to k.
+
+## Input
+
+The first line contains two integers n and k (1 ≤ n ≤ 100, 0 ≤ k ≤ n) — the number of episodes in the series and the dissatisfaction which should be checked.
+
+The second line contains the sequence which consists of n symbols "Y", "N" and "?". If the i-th symbol equals "Y", Stepan remembers that he has watched the episode number i. If the i-th symbol equals "N", Stepan remembers that he hasn't watched the epizode number i. If the i-th symbol equals "?", Stepan doesn't exactly remember if he has watched the episode number i or not.
+
+## Output
+
+If Stepan's dissatisfaction can be exactly equal to k, then print "YES" (without qoutes). Otherwise print "NO" (without qoutes).
+
+
+## Note
+
+In the first test Stepan remembers about all the episodes whether he has watched them or not. His dissatisfaction is 2, because he hasn't watch two episodes in a row — the episode number 3 and the episode number 4. The answer is "YES", because k = 2.
+
+In the second test k = 1, Stepan's dissatisfaction is greater than or equal to 2 (because he remembers that he hasn't watch at least two episodes in a row — number 5 and number 6), even if he has watched the episodes from the first to the fourth, inclusive.
+
+## Samples
+
+Sample 1 input:
+5 2
+NYNNY
+
+Sample 1 output:
+YES
+
+Sample 2 input:
+6 1
+????NN
+
+Sample 2 output:
+NO
+
+## Teacher feedback
+
+try again

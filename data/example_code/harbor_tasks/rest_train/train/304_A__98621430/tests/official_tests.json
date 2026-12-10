@@ -1,0 +1,130 @@
+[
+  {
+    "input": "5\r\n",
+    "output": "1\r\n"
+  },
+  {
+    "input": "74\r\n",
+    "output": "35\r\n"
+  },
+  {
+    "input": "1000\r\n",
+    "output": "881\r\n"
+  },
+  {
+    "input": "586\r\n",
+    "output": "472\r\n"
+  },
+  {
+    "input": "2\r\n",
+    "output": "0\r\n"
+  },
+  {
+    "input": "362\r\n",
+    "output": "258\r\n"
+  },
+  {
+    "input": "778\r\n",
+    "output": "653\r\n"
+  },
+  {
+    "input": "194\r\n",
+    "output": "120\r\n"
+  },
+  {
+    "input": "906\r\n",
+    "output": "786\r\n"
+  },
+  {
+    "input": "659\r\n",
+    "output": "535\r\n"
+  },
+  {
+    "input": "75\r\n",
+    "output": "37\r\n"
+  },
+  {
+    "input": "787\r\n",
+    "output": "664\r\n"
+  },
+  {
+    "input": "851\r\n",
+    "output": "730\r\n"
+  },
+  {
+    "input": "563\r\n",
+    "output": "446\r\n"
+  },
+  {
+    "input": "979\r\n",
+    "output": "862\r\n"
+  },
+  {
+    "input": "395\r\n",
+    "output": "291\r\n"
+  },
+  {
+    "input": "755\r\n",
+    "output": "634\r\n"
+  },
+  {
+    "input": "171\r\n",
+    "output": "103\r\n"
+  },
+  {
+    "input": "883\r\n",
+    "output": "759\r\n"
+  },
+  {
+    "input": "400\r\n",
+    "output": "294\r\n"
+  },
+  {
+    "input": "817\r\n",
+    "output": "693\r\n"
+  },
+  {
+    "input": "177\r\n",
+    "output": "107\r\n"
+  },
+  {
+    "input": "593\r\n",
+    "output": "476\r\n"
+  },
+  {
+    "input": "305\r\n",
+    "output": "214\r\n"
+  },
+  {
+    "input": "721\r\n",
+    "output": "595\r\n"
+  },
+  {
+    "input": "785\r\n",
+    "output": "664\r\n"
+  },
+  {
+    "input": "497\r\n",
+    "output": "383\r\n"
+  },
+  {
+    "input": "913\r\n",
+    "output": "791\r\n"
+  },
+  {
+    "input": "625\r\n",
+    "output": "507\r\n"
+  },
+  {
+    "input": "334\r\n",
+    "output": "236\r\n"
+  },
+  {
+    "input": "10000\r\n",
+    "output": "12471\r\n"
+  },
+  {
+    "input": "9999\r\n",
+    "output": "12467\r\n"
+  }
+]
