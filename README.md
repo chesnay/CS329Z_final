@@ -56,7 +56,7 @@ only; Test episodes never write to memory.
 | Rebuild every result from the stored records | 1–4 | Git, uv | about 10 minutes | free |
 | Check the sandbox | 6 | + Docker | about 3 minutes | free |
 | Run one episode, or A, B, C on one problem | 5, 6, 8 | + OpenRouter key | minutes | a few cents to US$0.10 |
-| Use the Llama students | 7 | + Ollama, 9 GB of models | | free (local) |
+| Use the Llama students | 5, 7 | + Ollama, 9 GB of models | | free (local) |
 | Re-run a full experiment | 5–9 | all of the above | hours to days | US$2–39 per run |
 
 Disk space: about 3 GB, plus 9 GB for the Llama models. Mac or Linux (the
