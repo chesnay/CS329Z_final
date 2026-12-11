@@ -349,8 +349,11 @@ runner resumes); a resume with different settings is refused.
 
 Each run folder's `manifest.json` records its exact settings, the content
 hash of the starters file and of the memory snapshot, and the code version.
-Model sampling is stochastic, so a new run gives new episodes; the analyses
-of step 4 apply to it unchanged (point them to the new run folder). Every
+Model sampling is stochastic, so a new run gives new episodes.
+To analyse a new run, point `analyze_test.py` at it with `--run`
+(`analyze_pool_b.py` with `--tier1` and `--pool-b`), and give a new `--out`
+folder so that the stored results are kept; the other analysis scripts of
+step 4 read the stored runs by name. Every
 run uses R = 5 rounds, a Gatekeeper majority of 3 votes, and up to 3 teacher
 attempts per round (the defaults), and seed 20261130 unless noted.
 
