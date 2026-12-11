@@ -177,7 +177,7 @@ Check: each command overwrites a file in `outputs/`, and afterwards
 `git status` shows no changes: the rebuilt files are identical to the
 committed ones. One exception is possible: `outputs/analysis/test_v1/results.json`
 may show a change in the GEE robustness check
-(`robustness_gee_solved_A1-2_vs_A1-1`) in the 15th or 16th significant digit,
+(`robustness_gee_solved_A1-2_vs_A1-1`) in the last few digits (from about the 14th significant digit),
 because the GEE solver's floating-point results depend on the machine's
 numerical libraries. The reported values (odds ratio 1.19, 95% CI 0.91 to
 1.55, p = 0.20) and every bootstrap result are unaffected.
