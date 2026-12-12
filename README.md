@@ -13,6 +13,8 @@ the teacher writes feedback. A **Gatekeeper** screens the feedback for
 disclosure before the student sees it. An episode stops when every test
 passes or after R = 5 rounds.
 
+![Tagent: the student, Harbor verification, the teacher with its memory (PTEM), and the Gatekeeper](tagent.png)
+
 This repository holds all the code, tests, data, and run records behind the
 final report, so that:
 
