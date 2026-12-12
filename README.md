@@ -2,6 +2,8 @@
 
 CS329Z final project (Stanford, Fall 2026). Andrew Nichols and François Chesnay.
 
+**Report:** [CS329Z_Final_Report.pdf](CS329Z_Final_Report.pdf)
+
 Tagent studies whether a **teacher** agent that remembers what happened in
 earlier teaching episodes gives better feedback to a **student** agent that
 repairs faulty Python programs. Each episode starts from a real rejected
